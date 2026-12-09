@@ -1,70 +1,13 @@
-## dd 2026-03-01 https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/2026_03_01/DDKW_Ceny_ofertowe_mieszkan_2026_03_01.xlsx HTTP 200 bytes 185174
-rows 1122
-0 Forma prawna dewelopera
-1 Nr KRS
-2 Nr NIP
-3 Nr REGON
-4 Nr telefonu
-5 Adres poczty elektronicznej
-6 Nr faxu
-7 Adres strony internetowej dewelopera
-8 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-9 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera 
-10 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-11 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-12 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-13 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-14 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-15 Sposób kontaktu nabywcy z deweloperem
-16 Nr lokalu lub domu jednorodzinnego nadany przez dewelopera
-17 Rodzaj części nieruchomości będących przedmiotem umowy
-18 Oznaczenie części nieruchomości nadane przez dewelopera
-19 Rodzaj nieruchomości: lokal mieszkalny, dom jednorodzinny 
-20 Cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego [zł]
-21 Cena części nieruchomości, będących przedmiotem umowy [zł]
-22 Cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca iloczyn ceny m2 oraz powierzchni
-23 Data od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
-24 Numer lokalu
-25 Kod
-26 Nr wpisu do CEiDG
-27 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-28 Data od której cena obowiązuje cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego
-29 Data od której cena obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca i
-30 Cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczyn powierzchni oraz metrażu
-31 Data od której obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczy
-32 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-33 Oznaczenie pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-34 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
-35 Data od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia
-36 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-37 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego [zł]
-38 Data od której obowiązuje cena wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-39 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wyk
-40 Wartość innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wykonaniu umowy przen
-41 Data od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz de
-42 Adres strony internetowej, pod którym dostępny jest prospekt informacyjny
-43 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
-44 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
-45 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
-46 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
-47 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
-48 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzeda
-49 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
-50 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
-51 Dodatkowe lokalizacje, w których prowadzona jest sprzedaż
-52 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-53 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-54 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-55 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-56 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-57 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-58 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-59 Nazwa dewelopera
-60 kod_produktu
-61 Budynek
-62 Rodzaj
-['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_5_2_X_GR_106', 'None', 'None', '40000', 'None', '10-04-2024 09:06', '106', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'NULL', '31-235', 'NULL', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'NULL', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_5_2_X_GR_106', 'GÓRKA NARODOWA_5_2_X', 'Garaż']
-['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_3_3_X_GR_117', 'None', 'None', '40000', 'None', '13-06-2023 09:48', '117', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'None', '31-235', 'None', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'None', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_3_3_X_GR_117', 'GÓRKA NARODOWA_3_3_X', 'Garaż']
-['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_3_3_X_GR_96', 'None', 'None', '40000', 'None', '13-06-2023 09:48', '96', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'None', '31-235', 'None', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'None', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_3_3_X_GR_96', 'GÓRKA NARODOWA_3_3_X', 'Garaż']
-unikalne nr lokalu lub domu jednorodzin 443
-parsed units: 504
+2025-09-03 rows 410 parsed 124 DDKW_Ceny_ofertowe_mieszkan_2025_09_03.xlsx
+2025-10-11 rows 1327 parsed 560 DDKW_Ceny_ofertowe_mieszkan_2025_10_11.xlsx
+2025-11-18 rows 1165 parsed 494 DDKW_Ceny%20ofertowe%20mieszkan_2025%2011%2018.xlsx
+2025-12-26 rows 1006 parsed 435 DDKW_Ceny%20ofertowe%20mieszkan_2025%2012%2026.xlsx
+2026-02-02 rows 907 parsed 390 DDKW_Ceny_ofertowe_mieszkan_2026_02_02.xlsx
+2026-03-12 rows 1038 parsed 438 DDKW_Ceny_ofertowe_mieszkan_2026_03_12.xlsx
+2026-04-19 rows 1592 parsed 641 DDKW_Ceny_ofertowe_mieszkan_2026_04_19.xlsx
+2026-05-27 rows 1446 parsed 589 DDKW_Ceny_ofertowe_mieszkan_2026_05_27.xlsx
+2026-07-04 rows 1278 parsed 510 DDKW_Ceny_ofertowe_mieszkan_2026_07_04.xlsx
+2026-08-11 rows 1174 parsed 461 DDKW_Ceny_ofertowe_mieszkan_2026_08_11.xlsx
+2026-09-18 rows 1599 parsed 625 DDKW_Ceny_ofertowe_mieszkan_2026_09_18.xlsx
+2026-10-26 rows 1446 parsed 554 DDKW_Ceny_ofertowe_mieszkan_2026_10_26.xlsx
+2026-12-03 rows 1335 parsed 515 DDKW_Ceny_ofertowe_mieszkan_2026_12_03.xlsx
