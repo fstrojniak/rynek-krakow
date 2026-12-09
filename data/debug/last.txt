@@ -1,4 +1,32 @@
-### Imperial Capital River Park I Prosta Spółka Akcyjna w 2026 r.
-928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
-### mieszkań dewelopera Imperial Capital River Park
-928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
+cascada 304 [('2025-07-12', 'https://api.dane.gov.pl/media/resources/20250712/Dane_na_dzie%C5%84_12.07.2025_Casdada_dane_gov_plxs_YYp9kIF.xlsx')] [('2026-04-22', 'https://api.dane.gov.pl/media/resources/20260422/Cascada_dane_gov_pl_22.04.26.xlsx'), ('2026-04-23', 'https://api.dane.gov.pl/media/resources/20260423/Cascada_dane_gov_pl_23.04.26.xlsx')]
+URL https://api.dane.gov.pl/media/resources/20260423/Cascada_dane_gov_pl_23.04.26.xlsx HTTP 200 bytes 32749
+rows 159
+0 Budynek numer  
+1 Nr mieszkania
+2 Powierzchnia  mieszkania
+3 cena m2
+4 cena mieszkania
+5 Stawka VAT (%)
+6 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
+7 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
+8 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
+9 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
+10 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
+11 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzedaż
+12 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
+13 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
+14 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+15 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+16 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+17 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+18 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+19 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+20 Waluta
+21 Adres strony internetowej, pod którym dostępny jest prospekt informacyjny
+22  
+23 None
+24 None
+25 None
+['2', '1', '69.49', '12300', '854727', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Rząska', '30-199', 'PLN', 'https://imperialcascada.pl/wp-content/th', 'None', 'None', 'None', 'None']
+['8', '2', '89.44', '11490', '1027665.6', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Rząska', '30-199', 'PLN', 'https://imperialcascada.pl/wp-content/th', 'None', 'None', 'None', 'None']
+parsed units: 0
