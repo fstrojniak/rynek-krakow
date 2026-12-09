@@ -1,0 +1,145 @@
+{
+ "nowopark": {
+  "files": 394,
+  "range": [
+   "2025-11-14",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261209-09ee42bd-11/Historia-cen-mieszkan-nowo_park_strojniak_sp_k-nowo-park-id-3-2026-12-09.csv",
+  "err": null,
+  "units": 228
+ },
+ "nowedabie": {
+  "files": 73,
+  "range": [
+   "2026-09-28",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261209-60b060bd-12/Historia-cen-mieszkan-nowe_dabie_strojniak_sp_k-nowe-dabie-id-4-2026-12-09.csv",
+  "err": null,
+  "units": 46
+ },
+ "dasta3": {
+  "files": 455,
+  "range": [
+   "2025-09-11",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices/09-12-2026.csv",
+  "err": null,
+  "units": 130
+ },
+ "proins": {
+  "files": 453,
+  "range": [
+   "2025-09-11",
+   "2026-12-07"
+  ],
+  "latest": "2026-12-07",
+  "url": "https://api.dane.gov.pl/media/resources/20261207/Ceny_ofertowe_nieruchomo%C5%9Bci_dewelopera_PROINS_S.A._w_2026_-_dane_z_dnia_07.12.2026.xlsx",
+  "err": null,
+  "units": 47
+ },
+ "develia": {
+  "files": 452,
+  "range": [
+   "2025-09-11",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://develia.pl/cennik/Develia_Vita_Sp__z_o_o_/nieruchomosci_Develia_Vita_Sp__z_o_o__2026-12-09.json",
+  "err": null,
+  "units": 629
+ },
+ "symbioza": {
+  "files": 1,
+  "range": [
+   "2026-12-08",
+   "2026-12-08"
+  ],
+  "latest": "2026-12-08",
+  "url": "https://osiedlesymbioza.pl/wp-content/uploads/csv/Ceny-ofertowe-mieszkan-dewelopera-rogala-development-2026-12-08.csv",
+  "err": null,
+  "units": 20
+ },
+ "atal": {
+  "files": 451,
+  "range": [
+   "2025-09-11",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-09.xlsx",
+  "err": null,
+  "units": 6159
+ },
+ "skanska": {
+  "files": 456,
+  "range": [
+   "2025-09-10",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://saplsrdpd365products.blob.core.windows.net/products/skanska-residential-ceny-ofertowe-2026-12-09.csv",
+  "err": null,
+  "units": 770
+ },
+ "noho": {
+  "files": 456,
+  "range": [
+   "2025-09-07",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices/09-12-2026.csv",
+  "err": null,
+  "units": 417
+ },
+ "bryksy": {
+  "files": 183,
+  "range": [
+   "2026-08-13",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261209-9f160ee9-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-12-09.csv",
+  "err": null,
+  "units": 24
+ },
+ "dd": {
+  "files": 462,
+  "range": [
+   "2025-09-03",
+   "2026-12-08"
+  ],
+  "latest": "2026-12-08",
+  "url": "https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/2026_12_08/DDKW_Ceny_ofertowe_mieszkan_2026_12_08.xlsx",
+  "err": null,
+  "units": 507
+ },
+ "cyrino": {
+  "files": 17,
+  "range": [
+   "2026-11-23",
+   "2026-12-09"
+  ],
+  "latest": "2026-12-09",
+  "url": "https://trust.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261209-1ced03e3-53/Historia-cen-mieszkan-trust_investment_projekt_44_sp_z_o_o-cyrino-trust-id-26-2026-12-09.csv",
+  "err": null,
+  "units": 46
+ },
+ "home-imperial": {
+  "files": 179,
+  "range": [
+   "2026-02-09",
+   "2026-12-07"
+  ],
+  "latest": "2026-12-07",
+  "url": "https://api.dane.gov.pl/media/resources/20260114/all_770b1fcd.json",
+  "err": null,
+  "units": 0
+ }
+}

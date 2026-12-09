@@ -1,0 +1,91 @@
+{
+ "vivre ul. siedmiogrodzka 9 warszawa": {
+  "n": 4,
+  "min": 15199.92,
+  "max": 16099.56,
+  "status": {
+   "wolne": 1,
+   "zarezerwowane": 3
+  }
+ },
+ "viva cite ul. siedmiogrodzka 9 warszawa": {
+  "n": 34,
+  "min": 13449.92,
+  "max": 19849.32,
+  "status": {
+   "wolne": 24,
+   "zarezerwowane": 10
+  }
+ },
+ "vilda arte ul. siedmiogrodzka 9 warszawa": {
+  "n": 13,
+  "min": 13499.6,
+  "max": 18999.36,
+  "status": {
+   "wolne": 12,
+   "zarezerwowane": 1
+  }
+ },
+ "ptasia vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 58,
+  "min": 12949.2,
+  "max": 14899.68,
+  "status": {
+   "wolne": 53,
+   "zarezerwowane": 5
+  }
+ },
+ "m bemowo ul. siedmiogrodzka 9 warszawa": {
+  "n": 5,
+  "min": 17599.68,
+  "max": 18199.08,
+  "status": {
+   "zarezerwowane": 3,
+   "wolne": 2
+  }
+ },
+ "sochaczewska vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 2,
+  "min": 18699.12,
+  "max": 19899.0,
+  "status": {
+   "wolne": 2
+  }
+ },
+ "pilczycka vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 124,
+  "min": 10998.32,
+  "max": 16499.16,
+  "status": {
+   "wolne": 119,
+   "zarezerwowane": 5
+  }
+ },
+ "głębocka vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 63,
+  "min": 11199.4,
+  "max": 17099.64,
+  "status": {
+   "wolne": 59,
+   "zarezerwowane": 4
+  }
+ },
+ "skorosze vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 162,
+  "min": 12399.48,
+  "max": 18699.12,
+  "status": {
+   "wolne": 139,
+   "zarezerwowane": 23
+  }
+ },
+ "lewandów vita ul. siedmiogrodzka 9 warszawa": {
+  "n": 164,
+  "min": 10849.68,
+  "max": 14649.12,
+  "status": {
+   "wolne": 163,
+   "zarezerwowane": 1
+  }
+ }
+}
