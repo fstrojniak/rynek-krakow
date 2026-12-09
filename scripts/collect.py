@@ -191,5 +191,34 @@ def main(mode):
         print(key, json.dumps({k: v for k, v in rec.items() if k != "url"}, ensure_ascii=False)[:300], flush=True)
     (ROOT / "data" / f"collect_{mode}.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), "utf-8")
 
+def debug(key):
+    src = CFG["sources"][key]; files = list_files(src)
+    print(key, len(files), files[:1], files[-2:])
+    if not files: return
+    d, url = files[-1]; st, b, _ = fetch(url, timeout=180)
+    print("URL", url, "HTTP", st, "bytes", len(b) if b else 0)
+    if not b: return
+    if url.lower().split("?")[0].endswith(".json"):
+        print(decode(b)[:1500]); return
+    rows = read_rows(b, url)
+    print("rows", len(rows))
+    for i, h in enumerate(rows[0] if rows else []): print(i, str(h)[:140])
+    for r in rows[1:3]: print([str(c)[:40] for c in r])
+    print("parsed units:", len(units_from_table(rows)))
+
+def search(q):
+    from discover import search_api
+    seen = set()
+    for x in search_api(q, pages=3):
+        t = x.get("title", "")
+        if t and x.get("type") == "common" and not re.search(r"\d{2}[.-]\d{2}[.-]\d{2,4}|\d{4}-\d{2}-\d{2}", t):
+            print(x["id"], t[:120], "|", x.get("source_url") or "")
+
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "run")
+    m = sys.argv[1] if len(sys.argv) > 1 else "run"
+    if m == "debug":
+        for k in sys.argv[2:]: debug(k)
+    elif m == "search":
+        for q in sys.argv[2:]: print("###", q); search(q)
+    else:
+        main(m)

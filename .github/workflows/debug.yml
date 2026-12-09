@@ -1,0 +1,26 @@
+name: debug
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "argumenty collect.py"
+        required: true
+permissions:
+  contents: write
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install openpyxl
+      - name: Run
+        run: python scripts/collect.py ${{ github.event.inputs.args }} | tee debug_out.txt
+      - name: Save output
+        run: |
+          mkdir -p data/debug; cp debug_out.txt data/debug/last.txt
+          git config user.name "rynek-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/debug; git commit -m "debug output" || echo nic
+          git pull --rebase origin main || true
+          git push origin HEAD:main
