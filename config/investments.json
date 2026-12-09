@@ -255,7 +255,7 @@
      "https://www.domiporta.pl/nowe/inwestycja/mazowiecka_21_krakow-krowodrza_23037"
     ],
     "count_patterns": [
-     "Mazowiecka 21 - [AB]\\d{4} - Kraków"
+     "\\b[AB]\\d{4}\\s+\\d+\\s+\\d+\\s+[\\d,]+\\s*m\\s*2"
     ]
    }
   },
@@ -363,9 +363,13 @@
    "developer": "Develia",
    "source": "cityvibe",
    "match": [],
-   "verify": {
+   "full_list": true,
+   "external": {
     "urls": [
      "https://rynekpierwotny.pl/oferty/develia/city-vibe-krakow-podgorze-15916/"
+    ],
+    "patterns": [
+     "\"offerCount\":(\\d+)"
     ]
    }
   }
