@@ -1,0 +1,134 @@
+{
+ "trzcinowa vita gen. romualda traugutta 45 wrocław": {
+  "n": 33,
+  "min": 13599.36,
+  "max": 17299.44,
+  "status": {
+   "wolne": 30,
+   "zarezerwowane": 3
+  }
+ },
+ "zamojska vita gen. romualda traugutta 45 wrocław": {
+  "n": 4,
+  "min": 13200.0,
+  "max": 14899.48,
+  "status": {
+   "wolne": 4
+  }
+ },
+ "południe vita gen. romualda traugutta 45 wrocław": {
+  "n": 140,
+  "min": 8099.6,
+  "max": 12999.96,
+  "status": {
+   "wolne": 127,
+   "zarezerwowane": 13
+  }
+ },
+ "aroniowa vita gen. romualda traugutta 45 wrocław": {
+  "n": 34,
+  "min": 9699.08,
+  "max": 14399.64,
+  "status": {
+   "wolne": 28,
+   "zarezerwowane": 6
+  }
+ },
+ "aleje praskie gen. romualda traugutta 45 wrocław": {
+  "n": 14,
+  "min": 12599.28,
+  "max": 17499.24,
+  "status": {
+   "wolne": 5,
+   "zarezerwowane": 9
+  }
+ },
+ "bochenka vita gen. romualda traugutta 45 wrocław": {
+  "n": 1,
+  "min": 12099.56,
+  "max": 12099.56,
+  "status": {
+   "zarezerwowane": 1
+  }
+ },
+ "centralna vita gen. romualda traugutta 45 wrocław": {
+  "n": 267,
+  "min": 11699.64,
+  "max": 16099.56,
+  "status": {
+   "wolne": 241,
+   "zarezerwowane": 26
+  }
+ },
+ "unii lubelskiej vita gen. romualda traugutta 45 wrocław": {
+  "n": 4,
+  "min": 11750.0,
+  "max": 12249.6,
+  "status": {
+   "zarezerwowane": 2,
+   "wolne": 2
+  }
+ },
+ "słoneczne miasteczko gen. romualda traugutta 45 wrocław": {
+  "n": 7,
+  "min": 10749.32,
+  "max": 11899.92,
+  "status": {
+   "wolne": 4,
+   "zarezerwowane": 3
+  }
+ },
+ "traugutta vita gen. romualda traugutta 45 wrocław": {
+  "n": 6,
+  "min": 13199.76,
+  "max": 15449.4,
+  "status": {
+   "wolne": 5,
+   "zarezerwowane": 1
+  }
+ },
+ "jesionowa vita gen. romualda traugutta 45 wrocław": {
+  "n": 15,
+  "min": 17899.56,
+  "max": 22399.92,
+  "status": {
+   "wolne": 15
+  }
+ },
+ "kopernika 71 gen. romualda traugutta 45 wrocław": {
+  "n": 27,
+  "min": 22999.68,
+  "max": 28499.04,
+  "status": {
+   "wolne": 25,
+   "zarezerwowane": 2
+  }
+ },
+ "żabiniec vita gen. romualda traugutta 45 wrocław": {
+  "n": 35,
+  "min": 14049.2,
+  "max": 18349.2,
+  "status": {
+   "wolne": 29,
+   "zarezerwowane": 6
+  }
+ },
+ "żywiecka vita gen. romualda traugutta 45 wrocław": {
+  "n": 94,
+  "min": 15629.76,
+  "max": 21799.8,
+  "status": {
+   "wolne": 90,
+   "zarezerwowane": 4
+  }
+ },
+ "letnicka vita gen. romualda traugutta 45 wrocław": {
+  "n": 56,
+  "min": 15899.56,
+  "max": 19999.44,
+  "status": {
+   "wolne": 50,
+   "zarezerwowane": 6
+  }
+ }
+}

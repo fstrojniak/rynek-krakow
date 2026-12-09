@@ -1,20 +1,56 @@
 {
- "małopolskie | kraków | kraków | kraków | mogilska | 124 | 31-445 | małopolskie | kraków | kraków | kraków | mogilska | 126 | 31-445 | 19,980144 | 50,069719": {
+ "małopolskie | kraków | kraków | kraków | mogilska | 126 | 31-445 | 19,980144 | 50,069719": {
   "n": 200,
   "min": 18197.71,
   "max": 26962.36,
   "status": {}
  },
- "mazowieckie | warszawa | warszawa | warszawa | al. \"solidarności\" | 173 | 00-877 | mazowieckie:warszawa:warszawa:warszawa:fajansowa:5:x:02-217; mazowieckie:wars": {
-  "n": 403,
-  "min": 14477.18,
+ "mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie; mazowieckie | warszawa; warszawa; warszawa;": {
+  "n": 33,
+  "min": 23496.34,
   "max": 30840.01,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | mogilska | 124 | 31-445 | małopolskie | kraków | kraków | kraków | mazowiecka | 21 | 30-019 | 19,929781 | 50,074367": {
+ "małopolskie | kraków | kraków | kraków | mazowiecka | 21 | 30-019 | 19,929781 | 50,074367": {
   "n": 167,
   "min": 18418.58,
   "max": 33793.71,
+  "status": {}
+ },
+ "mazowieckie | warszawa | warszawa | warszawa | kolejowa | 9 | 01-217 | 20,972386 | 52,224436": {
+  "n": 1,
+  "min": 25676.66,
+  "max": 25676.66,
+  "status": {}
+ },
+ "mazowieckie; mazowieckie | warszawa; warszawa | warszawa; warszawa | warszawa; warszawa | kozienicka; kolejowa | 6b; 15 | 01-217; 01-217 | 20,973650 | 52,224500": {
+  "n": 74,
+  "min": 19512.5,
+  "max": 30159.76,
+  "status": {}
+ },
+ "mazowieckie | warszawa | warszawa | warszawa | kozieniecka | 01-217 | 20,974008 | 52,225386": {
+  "n": 153,
+  "min": 21168.85,
+  "max": 28243.86,
+  "status": {}
+ },
+ "mazowieckie; mazowieckie | warszawa; warszawa | warszawa; warszawa | warszawa; warszawa | precyzyjna; precyzyjna | 4; 6 | 03-984; 03-984 | 21,108253 | 52,230733": {
+  "n": 80,
+  "min": 15029.39,
+  "max": 21603.4,
+  "status": {}
+ },
+ "mazowieckie; mazowieckie | warszawa; warszawa | warszawa; warszawa | warszawa; warszawa | fajansowa; fajansowa | 5; 3 | 02-217; 02-217 | 20,952436 | 52,195861": {
+  "n": 16,
+  "min": 16016.09,
+  "max": 21727.5,
+  "status": {}
+ },
+ "mazowieckie; mazowieckie | warszawa; warszawa | warszawa; warszawa | warszawa; warszawa | fajansowa; fajansowa | 5; 3 | 02-217; 02-217 | 20,952181 | 52,196333": {
+  "n": 46,
+  "min": 14477.18,
+  "max": 23155.27,
   "status": {}
  }
 }

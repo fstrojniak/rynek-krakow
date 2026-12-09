@@ -1,335 +1,407 @@
 {
- "łódzkie | łódź | łódź | łódź | drewnowska | 43a | lb. 1 | 91-002 | łódzkie | łódź | łódź | łódź | pienista | 94-109 | 19.406744 | 51.733215": {
+ "łódzkie | łódź | łódź | łódź | pienista | 94-109 | 19.406744 | 51.733215": {
   "n": 1,
   "min": 8496.88,
   "max": 8496.88,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | \"40-166 katowice,\nolimpijska 9/8\" | śląskie | katowice | katowice | katowice | olimpijska": {
+ "śląskie | katowice | katowice | katowice | olimpijska | 40-166 | 19.030786 | 50.267215": {
   "n": 413,
   "min": 10681.86,
   "max": 19035.5,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | al. w.korfantego | 40-160 | 19.025763 | 50.275": {
+ "śląskie | katowice | katowice | katowice | al. w.korfantego | 40-160 | 19.025763 | 50.275554": {
   "n": 22,
   "min": 8475.91,
   "max": 11172.2,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | \"44-121 gliwice, \nulica józefa sowińskiego 102g/02\" | śląskie | gliwice | gliwice | gliwi": {
-  "n": 223,
+ "śląskie | gliwice | gliwice | gliwice | józefa sowińskiego | 44-121 | 18.630705 | 50.301600": {
+  "n": 7,
   "min": 7900.0,
-  "max": 11208.38,
+  "max": 9655.94,
   "status": {}
  },
- "pomorskie | gdański | gdańsk | gdańsk | emilii hoene | 80-041 | ul. flisykowskiego 2/26, 80-180 gdańsk, ul. kcyńska 31/103, 81-005 gdynia | pomorskie | gdańsk |": {
+ "pomorskie | gdańsk | gdańsk | gdańsk | emilii hoene | 80-041 | 18.626629 | 54.327642": {
   "n": 94,
   "min": 13152.19,
   "max": 15265.14,
   "status": {}
  },
- "pomorskie | gdynia | gdynia | gdynia | plac kaszubski | 7 | 2 | 81-350 | 80-754 gdańsk, ul. długa grobla 8/9 | pomorskie | wejherowski | reda | reda | bosmańska": {
+ "pomorskie | wejherowski | reda | reda | bosmańska | 84-240 | 18.364536 | 54.592600": {
   "n": 11,
   "min": 8750.96,
   "max": 11069.85,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | bielicowa 18/5 61-612 poznań | wielkopolskie | poznań | poznań | poznań | czarnucha ": {
+ "wielkopolskie | poznań | poznań | poznań | czarnucha | 61-612 | 16.960379 | 52.448462": {
   "n": 100,
   "min": 10327.03,
   "max": 12867.7,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | korfantego | 85,87,89,91 | 40-156 | 19.025108 ": {
+ "śląskie | katowice | katowice | katowice | korfantego | 85,87,89,91 | 40-156 | 19.025108 | 50.274497": {
   "n": 264,
   "min": 8801.63,
   "max": 14800.0,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | aleja wojciecha korfantego | 40-160 | 19.02590": {
+ "śląskie | katowice | katowice | katowice | aleja wojciecha korfantego | 40-160 | 19.025903 | 50.274826": {
   "n": 74,
   "min": 8457.06,
   "max": 12408.91,
   "status": {}
  },
- "pomorskie | gdynia | gdynia | gdynia | plac kaszubski | 7 | 2 | 81-350 | 80-754 gdańsk, ul. długa grobla 8/9 | pomorskie | gdynia | gdynia | gdynia | kcyńska | ": {
-  "n": 137,
-  "min": 10742.06,
-  "max": 17097.81,
+ "pomorskie | gdynia | gdynia | gdynia | kcyńska | 27 | 81-005 | 18.452227 | 54.541150": {
+  "n": 20,
+  "min": 12348.73,
+  "max": 13558.56,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. gustawa morcinka 13f, 13g, 13h, 13j, 13k | 3": {
+ "małopolskie | kraków | kraków | kraków | ul. gustawa morcinka 13f, 13g, 13h, 13j, 13k | 31-762 | 20.045234 | 50.109240": {
   "n": 4,
   "min": 9838.81,
   "max": 12987.29,
   "status": {}
  },
- "łódzkie | łódź | łódź | łódź | drewnowska | 43a | lb. 1 | 91-002 | łódzkie | łódź | łódź | łódź | telefoniczna | 15, 15a, 17 | 91-728 | 19.494059 | 51.782553": {
+ "łódzkie | łódź | łódź | łódź | telefoniczna | 15, 15a, 17 | 91-728 | 19.494059 | 51.782553": {
   "n": 28,
   "min": 8302.03,
   "max": 11503.37,
   "status": {}
  },
- "mazowieckie | warszawa | warszawa | warszawa | aleje jerozolimskie | 142b | 02-305 | ul. poematu 3, lok 73, 04-993 warszawa | mazowieckie | warszawa | warszawa ": {
-  "n": 186,
-  "min": 10026.12,
-  "max": 17381.92,
+ "mazowieckie | warszawa | warszawa | warszawa | bysławska | 84 | 04-993 | 21.199937 | 52.157925": {
+  "n": 1,
+  "min": 12339.84,
+  "max": 12339.84,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | bielicowa 18/5 61-612 poznań | wielkopolskie | poznański | swarzędz | swarzędz | ant": {
+ "wielkopolskie | poznański | swarzędz | swarzędz | antoniego tabaki | 17 | 62-020 | 17.067058 | 52.404221": {
   "n": 17,
   "min": 8753.91,
   "max": 10906.32,
   "status": {}
  },
- "dolnośląskie | wrocław | wrocław | wrocław | na polance | 22f | 51-109 | dolnośląskie | wrocław | wrocław | wrocław | opoczyńska | 54-034 | 16.889954 | 51.14194": {
+ "dolnośląskie | wrocław | wrocław | wrocław | opoczyńska | 54-034 | 16.889954 | 51.141949": {
   "n": 3,
   "min": 10045.61,
   "max": 12797.73,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | kolbudy | kowale | apollina | 80": {
-  "n": 46,
+ "pomorskie | gdańsk | kolbudy | kowale | apollina | 80-180 | 18.571397 | 54.305494": {
+  "n": 7,
   "min": 9853.38,
   "max": 12339.13,
   "status": {}
  },
- "dolnośląskie | wrocław | wrocław | wrocław | na polance | 22f | 51-109 | witolda lipińskiego \"szczedronia\" 37/1 wrocław 54-115 | dolnośląskie | wrocław | wrocła": {
+ "dolnośląskie | wrocław | wrocław | wrocław | witolda lipińskiego\" szczedronia,  maxa berga i jadwigi grabowskiej-hawrylak | 51-610 | 16.924881 | 51.133849": {
   "n": 6,
   "min": 11036.47,
   "max": 12817.2,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. przewóz 42 | 30-716 | 19.998280 | 50.041502": {
+ "małopolskie | kraków | kraków | kraków | ul. przewóz 42 | 30-716 | 19.998280 | 50.041502": {
   "n": 6,
   "min": 15000.0,
   "max": 16699.0,
   "status": {}
  },
- "łódzkie | łódź | łódź | łódź | drewnowska | 43a | lb. 1 | 91-002 | łódzkie | łódź | łódź | łódź | geyera | 93-034 | 19.459874 | 51.742371": {
+ "śląskie | gliwice | gliwice | gliwice | sowińskiego i okulickiego | 44-121 | 18.629124 | 50.301266": {
+  "n": 69,
+  "min": 8586.67,
+  "max": 11208.38,
+  "status": {}
+ },
+ "łódzkie | łódź | łódź | łódź | geyera | 93-034 | 19.459874 | 51.742371": {
   "n": 254,
   "min": 8669.75,
   "max": 15519.42,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | gdańsk | gdańsk | alfonsa flisyk": {
-  "n": 25,
-  "min": 10647.11,
-  "max": 13023.01,
+ "pomorskie | gdańsk | gdańsk | gdańsk | alfonsa flisykowskiego | 80-180 | 18.563615 | 54.321293": {
+  "n": 1,
+  "min": 13019.0,
+  "max": 13019.0,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | bielicowa 18/5 61-612 poznań | wielkopolskie | poznań | poznań | poznań | bielicowa ": {
+ "wielkopolskie | poznań | poznań | poznań | bielicowa | 61-612 | 16.959987 | 52.446661": {
   "n": 191,
   "min": 10301.89,
   "max": 12435.2,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.029271 | 50.242348": {
+ "śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.029271 | 50.242348": {
   "n": 73,
   "min": 9013.44,
   "max": 13447.96,
   "status": {}
  },
- "mazowieckie | warszawa | warszawa | warszawa | aleje jerozolimskie | 142b | 02-305 | ul. poematu 3, lok 53, 04-993 warszawa | mazowieckie | warszawa | warszawa ": {
+ "pomorskie | gdańsk | gdańsk | gdańsk | alfonsa flisykowskiego | 80-180 | 18.563979 | 54.322275": {
+  "n": 4,
+  "min": 11713.9,
+  "max": 13023.01,
+  "status": {}
+ },
+ "mazowieckie | warszawa | warszawa | warszawa | poezji | 19 | 04-994 | 21.201518 | 52.158043": {
+  "n": 33,
+  "min": 11741.88,
+  "max": 17381.92,
+  "status": {}
+ },
+ "mazowieckie | warszawa | warszawa | warszawa | ul. płosa | 8 | 03-531 | 21.048495 | 52.282482": {
+  "n": 10,
+  "min": 16503.68,
+  "max": 17368.51,
+  "status": {}
+ },
+ "mazowieckie | warszawa | warszawa | warszawa | warszawska | 58a | 02-496 | 20.863773 | 52.196517": {
   "n": 7,
   "min": 15304.21,
   "max": 18057.56,
   "status": {}
  },
- "dolnośląskie | wrocław | wrocław | wrocław | na polance | 22f | 51-109 | witolda lipińskiego 37/1 wrocław 54-115 | dolnośląskie | wrocław | wrocław | wrocław | ": {
-  "n": 331,
-  "min": 10881.37,
-  "max": 14113.66,
+ "dolnośląskie | wrocław | wrocław | wrocław | al. architektów | 54-115 | 16.926672 | 51.133231": {
+  "n": 124,
+  "min": 11036.35,
+  "max": 13354.46,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | gdańsk | gdańsk | galaktyczna | ": {
+ "pomorskie | gdańsk | gdańsk | gdańsk | galaktyczna | 80-299 | 18.485589 | 54.423200": {
   "n": 13,
   "min": 10063.1,
   "max": 13825.93,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | gdańsk | gdańsk | zawiślańska | ": {
+ "pomorskie | gdynia | gdynia | gdynia | kcyńska | 27 | 81-005 | 18.452766 | 54.540953": {
+  "n": 117,
+  "min": 10742.06,
+  "max": 17097.81,
+  "status": {}
+ },
+ "pomorskie | gdańsk | gdańsk | gdańsk | zawiślańska | 80-634 | 18.721949 | 54.359492": {
   "n": 56,
   "min": 13712.75,
   "max": 19999.0,
   "status": {}
  },
- "zachodniopomorskie | szczecin | szczecin | szczecin | zbożowa | 4 | 4 | 70-653 | zachodniopomorskie | szczecin | szczecin | szczecin | leona heyki | 70-631 | 14": {
+ "dolnośląskie | wrocław | wrocław | wrocław | strachowicka | 40 | 54-512 | 16.915380 | 51.120545": {
+  "n": 23,
+  "min": 10881.37,
+  "max": 12946.78,
+  "status": {}
+ },
+ "zachodniopomorskie | szczecin | szczecin | szczecin | leona heyki | 70-631 | 14.557608 | 53.418974": {
   "n": 308,
   "min": 12252.04,
   "max": 20122.83,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. przewóz 42a | 30-716 | 19.998438 | 50.042160": {
+ "małopolskie | kraków | kraków | kraków | ul. przewóz 42a | 30-716 | 19.998438 | 50.042160": {
   "n": 3,
   "min": 15000.0,
   "max": 16699.0,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.029373 | 50.243134": {
+ "śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.029373 | 50.243134": {
   "n": 223,
   "min": 8649.76,
   "max": 11842.47,
   "status": {}
  },
- "łódzkie | łódź | łódź | łódź | drewnowska | 43a | lb. 1 | 91-002 | łódzkie | łódź | łódź | łódź | smugowa | 10 | 91-433 | 19.462561 | 51.782163": {
+ "łódzkie | łódź | łódź | łódź | smugowa | 10 | 91-433 | 19.462561 | 51.782163": {
   "n": 172,
   "min": 8652.52,
   "max": 15177.82,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.028080 | 50.242969": {
+ "pomorskie | gdańsk | kolbudy | kowale | apollina | 80-180 | 18.571209 | 54.306352": {
+  "n": 39,
+  "min": 9976.39,
+  "max": 10950.23,
+  "status": {}
+ },
+ "śląskie | katowice | katowice | katowice | szybowcowa | 40-502 | 19.028080 | 50.242969": {
   "n": 156,
   "min": 8986.34,
   "max": 13480.24,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. akacjowa 14, 16, 18, 20 | 31-466 | 19.981086": {
+ "małopolskie | kraków | kraków | kraków | ul. akacjowa 14, 16, 18, 20 | 31-466 | 19.981086 | 50.085581": {
   "n": 32,
   "min": 14879.77,
   "max": 18399.0,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | bielicowa 18/5 61-612 poznań | wielkopolskie | poznański | swarzędz | swarzędz | tab": {
+ "dolnośląskie | wrocław | wrocław | wrocław | w. lipińskiego oraz m. berga | 51-610 | 16.924661 | 51.133191": {
+  "n": 184,
+  "min": 11057.02,
+  "max": 14113.66,
+  "status": {}
+ },
+ "pomorskie | gdańsk | gdańsk | gdańsk | alfonsa flisykowskiego | 80-180 | 18.564178 | 54.323430": {
+  "n": 5,
+  "min": 10962.52,
+  "max": 13019.28,
+  "status": {}
+ },
+ "wielkopolskie | poznański | swarzędz | swarzędz | tabaki | 62-020 | 17.065389 | 52.404308": {
   "n": 136,
   "min": 9714.01,
   "max": 12393.79,
   "status": {}
  },
- "łódzkie | łódź | łódź | łódź | drewnowska | 43a | lb. 1 | 91-002 | łódzkie | łódź | łódź | łódź | hipoteczna | 2026-09-07 00:00:00 | 91-335 | 19.431838 | 51.792": {
+ "pomorskie | gdańsk | gdańsk | gdańsk | alfonsa flisykowskiego | 80-180 | 18.564196 | 54.324011": {
+  "n": 15,
+  "min": 10647.11,
+  "max": 12815.52,
+  "status": {}
+ },
+ "łódzkie | łódź | łódź | łódź | hipoteczna | 2026-09-07 00:00:00 | 91-335 | 19.431838 | 51.792129": {
   "n": 154,
   "min": 8455.23,
   "max": 11840.46,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. półłanki | 30-858 | 20.042763 | 50.040063": {
+ "małopolskie | kraków | kraków | kraków | ul. półłanki | 30-858 | 20.042763 | 50.040063": {
   "n": 168,
   "min": 9873.67,
   "max": 13480.77,
   "status": {}
  },
- "zachodniopomorskie | szczecin | szczecin | szczecin | zbożowa | 4 | 70-653 | zachodniopomorskie | szczecin | szczecin | szczecin | wiesława maniaka | 1, 3, 5, 7": {
+ "zachodniopomorskie | szczecin | szczecin | szczecin | wiesława maniaka | 1, 3, 5, 7, 9, 11, 1 | 70-901 | 14.509788 | 53.452544": {
   "n": 143,
   "min": 12459.24,
   "max": 14119.08,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | gustawa morcinka | 13 | 31-762 | 20.045339 | 50.": {
+ "małopolskie | kraków | kraków | kraków | gustawa morcinka | 13 | 31-762 | 20.045339 | 50.109169": {
   "n": 64,
   "min": 10868.47,
   "max": 13184.84,
   "status": {}
  },
- "pomorskie | gdynia | gdynia | gdynia | plac kaszubski | 7 | 2 | 81-350 | 80-754 gdańsk, ul. długa grobla 8/9 | pomorskie | wejherowo | reda | reda | bosmańska |": {
+ "pomorskie | wejherowo | reda | reda | bosmańska | 84-240 | 18.363425 | 54.592444": {
   "n": 119,
   "min": 8954.97,
   "max": 11859.19,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | gdańsk | gdańsk | stężycka | 80-": {
+ "śląskie | gliwice | gliwice | gliwice | sowińskiego | 44-121 | 18.631050 | 50.302639": {
+  "n": 147,
+  "min": 8757.39,
+  "max": 10405.36,
+  "status": {}
+ },
+ "pomorskie | gdańsk | gdańsk | gdańsk | stężycka | 80-174 | 18.545739 | 54.331057": {
   "n": 19,
   "min": 10535.4,
   "max": 14158.16,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | bielicowa 18/5 61-612 poznań | wielkopolskie | poznań | poznań | poznań | mogileńska": {
+ "wielkopolskie | poznań | poznań | poznań | mogileńska | 24, 26 i 28 | 61-043 | 16.996343 | 52.411246": {
   "n": 169,
   "min": 10563.9,
   "max": 14244.49,
   "status": {}
  },
- "dolnośląskie | wrocław | wrocław | wrocław | na polance | 22f | 51-109 | dolnośląskie | wrocław | wrocław | wrocław | ul. grochowa | 17, 19-21 | 53-423 | 17.004": {
+ "dolnośląskie | wrocław | wrocław | wrocław | ul. grochowa | 17, 19-21 | 53-423 | 17.004489 | 51.097286": {
   "n": 36,
   "min": 13798.45,
   "max": 16662.85,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | 81-350 gdynia, plac kaszubski 7/2 | pomorskie | gdańsk | gdańsk | gdańsk | narcyzowa | 14": {
+ "mazowieckie | warszawa | warszawa | warszawa | płochocińska | 101 | 03-044 | 21.027584 | 52.338279": {
+  "n": 142,
+  "min": 10026.12,
+  "max": 13544.76,
+  "status": {}
+ },
+ "pomorskie | gdańsk | gdańsk | gdańsk | narcyzowa | 14 | 80-690 | 18.889303 | 54.338405": {
   "n": 22,
   "min": 14288.54,
   "max": 17219.32,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986145 | 50.05": {
+ "małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986145 | 50.051826": {
   "n": 86,
   "min": 13121.29,
   "max": 17793.28,
   "status": {}
  },
- "wielkopolskie | poznań | poznań | poznań | chwaliszewo | 62 | u1 | 61-105 | wielkopolskie | poznań | poznań | poznań | leśnych skrzatów | 60-193 | 16.842774 | 5": {
+ "wielkopolskie | poznań | poznań | poznań | leśnych skrzatów | 60-193 | 16.842774 | 52.409667": {
   "n": 28,
   "min": 12944.29,
   "max": 13651.21,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. starego dębu 70, 72, 74, 76, 78, 80, 82, 84,": {
+ "małopolskie | kraków | kraków | kraków | ul. starego dębu 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100 | 31-355 | 19.875245 | 50.101607": {
   "n": 171,
   "min": 14650.69,
   "max": 16717.86,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. obozowa 110e, 110f | 110e, 110f | 30-383 | 1": {
+ "małopolskie | kraków | kraków | kraków | ul. obozowa 110e, 110f | 110e, 110f | 30-383 | 19.916350 | 50.018903": {
   "n": 124,
   "min": 13622.44,
   "max": 16561.99,
   "status": {}
  },
- "śląskie | katowice | katowice | katowice | porcelanowa | 10 | 40-246 | 44-121 gliwice ul. sowińskiego 104b/1 | śląskie | gliwice | gliwice | gliwice | józefa so": {
+ "śląskie | gliwice | gliwice | gliwice | józefa sowińskiego | 102j-102s | 44-121 | 18.632339 | 50.302202": {
   "n": 200,
   "min": 8948.02,
   "max": 11285.8,
   "status": {}
  },
- "mazowieckie | m. st. warszawa | warszawa | warszawa | al. jerozolimskie | 142b | parter | 02-305 | mazowieckie | pruszkowski | piastów | piastów | haliny pipiór": {
+ "mazowieckie | pruszkowski | piastów | piastów | haliny pipiórskiej | 3 | 05-820 | 20.865636 | 52.183596": {
   "n": 107,
   "min": 12140.81,
   "max": 13755.39,
   "status": {}
  },
- "zachodniopomorskie | szczecin | szczecin | szczecin | zbożowa | 4 | 70-653 | zachodniopomorskie | szczecin | szczecin | szczecin | św floriana | 2001-03-05 00:0": {
+ "zachodniopomorskie | szczecin | szczecin | szczecin | św floriana | 2001-03-05 00:00:00 | 71-522 | 14.563046 | 53.418977": {
   "n": 147,
   "min": 11050.0,
   "max": 12300.0,
   "status": {}
  },
- "dolnośląskie | wrocławski | wrocław | wrocław | krakowska | 35 | 1 | 50-424 | ul. witolda lipińskiego \"szczedronia\" 37/1 54-115 wrocław; ul. macieja przybyły 48": {
+ "dolnośląskie | wrocław | wrocław | wrocław | kosmonautów | 297 | 54-032 | 16.881406 | 51.146067": {
   "n": 14,
   "min": 13600.0,
   "max": 14600.0,
   "status": {}
  },
- "wielkopolskie | poznański | poznań | poznań | chwaliszewo 62 | 62/u1 | 61-105 | antoniego tabaki 17b/2 62-020 swarzędz  ; bielicowa 18/5 61-612 poznań | wielkop": {
+ "wielkopolskie | poznań | poznań | poznań | heleny tadeuszak | 4 | 61-369 | 16.953590 | 52.375762": {
   "n": 278,
   "min": 10837.5,
   "max": 13252.64,
   "status": {}
  },
- "małopolskie | kraków | kraków | kraków | zabłocie | 23 | 18 | 30-701 | małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986128 | 50.05": {
+ "małopolskie | kraków | kraków | kraków | ul. na zakolu wisły | 30-729 | 19.986128 | 50.052100": {
   "n": 29,
   "min": 14174.52,
   "max": 17041.39,
   "status": {}
  },
- "pomorskie | gdańsk | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | ul. flisykowskiego 2/26, 80-180 gdańsk, ul. kcyńska 31/103, 81-005 gdynia | pomorskie | g": {
+ "pomorskie | gdański | gdański | gdańsk | stężycka | 80-180 | 18.543877 | 54.330628": {
   "n": 66,
   "min": 10544.15,
   "max": 13000.0,
   "status": {}
  },
- "mazowieckie | m.st. warszawa | m.st. warszawa | warszawa | al. jerozolimskie | 142b | parter | 02-305 | ul. warszawska 58a lok 3; warszawa | mazowieckie | warsz": {
+ "mazowieckie | warszawa | warszawa | warszawa | warszawska | 21 | 02-495 | 20.870724 | 52.197976": {
   "n": 53,
   "min": 14789.02,
   "max": 16920.46,
   "status": {}
  },
- "pomorskie | gdański | gdańsk | gdańsk | długa grobla | 8 | 9 | 80-754 | ul. flisykowskiego 2/26, 80-180 gdańsk, ul. kcyńska 31/103, 81-005 gdynia | pomorskie | ": {
+ "pomorskie | gdańsk | gdańsk | gdańsk | malachitowa | 2,4,6,8 | 80-298 | 18.499182 | 54.349102": {
   "n": 261,
   "min": 11547.22,
   "max": 13634.06,
   "status": {}
  },
- "dolnośląskie | wrocławski | wrocław | wrocław | krakowska | 35 | 1 | 50-424 | 54-115 wrocław ul. witolda lipińskiego \"szczedronia\" 37/1 | dolnośląskie | wrocław": {
+ "dolnośląskie | wrocław | wrocław | wrocław | ul. sycowska | 64 | 51-319 | 17.106297 | 51.146221": {
   "n": 86,
   "min": 11568.36,
   "max": 13631.46,
