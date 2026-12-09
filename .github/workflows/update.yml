@@ -23,12 +23,14 @@ jobs:
       - run: pip install openpyxl
       - name: Pobierz nowe dane
         run: python scripts/collect.py run
+      - name: Dostępność z portali (Dasta, Skanska Mogilska)
+        run: python scripts/external.py || true
       - name: Policz statystyki
         run: python scripts/build.py
       - name: Zapisz dane w repozytorium
         run: |
           git config user.name "rynek-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/snapshots data/collect_run.json site/data.json
+          git add data/snapshots data/external data/collect_run.json site/data.json
           git commit -m "Aktualizacja danych $(date -u +%F)" || echo "brak zmian"
           git pull --rebase origin main || true
           git push origin HEAD:main || true

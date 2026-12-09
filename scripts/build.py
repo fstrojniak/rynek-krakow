@@ -78,6 +78,48 @@ def diff(prev, cur):
     return sold, added
 
 
+def apply_external(inv, res, warn):
+    """Plik dewelopera obejmuje cały budynek (też sprzedane) – dostępność i sprzedaż bierzemy z portalu."""
+    res["full_list"] = True
+    f = ROOT / "data" / "external" / f"{inv['id']}.json"
+    ext = json.loads(f.read_text("utf-8")) if f.exists() else {}
+    dates = sorted(ext)
+    res["available"]["count"] = ext[dates[-1]] if dates else None
+    res["available"]["area"] = None
+    for b in res["available_by_size"].values():
+        b["count"] = None
+    res["external_since"] = dates[0] if dates else None
+    drops, ledger = [], []
+    for a, b in zip(dates, dates[1:]):
+        d = ext[a] - ext[b]
+        if d > 0:
+            ledger.append((b, d))
+    have = {h["date"] for h in res["history"]}
+    for h in res["history"]:
+        h["available"] = ext.get(h["date"])
+        h["sold_cum"] = sum(x for dd, x in ledger if dd <= h["date"]) if dates and h["date"] >= dates[0] else None
+        h.pop("sold", None); h.pop("added", None)
+    for d in dates:
+        if d not in have:
+            res["history"].append({"date": d, "available": ext[d], "avg_ppm2": None, "sold_cum": sum(x for dd, x in ledger if dd <= d)})
+    res["history"].sort(key=lambda h: h["date"])
+    monthly = defaultdict(int)
+    for d, x in ledger:
+        monthly[d[:7]] += x
+    total = sum(x for _, x in ledger)
+    res["sold"] = {"count": total, "area": None, "avg_ppm2": None, "added_to_offer": 0, "returned_to_offer": 0,
+                   "by_size": {k: {"count": None, "avg_ppm2": None, "area": None} for k in ("small", "medium", "large")}}
+    last = date.fromisoformat(dates[-1]).toordinal() - 30 if dates else 0
+    res["sold_last_30d"] = sum(x for d, x in ledger if date.fromisoformat(d).toordinal() > last)
+    res["monthly"] = [{"month": m, "sold": v, "avg_ppm2": None} for m, v in sorted(monthly.items())]
+    res["data_since_file"] = res["data_since"]
+    if dates:
+        res["data_since"] = dates[0]
+    res["avg_note"] = "Ceny za m² z cennika całego budynku (łącznie ze sprzedanymi) – to nie jest średnia z oferty bieżącej."
+    warn[:] = [w for w in warn if not w.startswith("Skład oferty")]
+    warn.append("Plik dewelopera zawiera cały budynek (także sprzedane lokale). Dostępność i sprzedaż liczymy ze strony portalu od "
+                + (dates[0] if dates else "– (brak odczytu)") + "; średnie ceny za m² dotyczą całego cennika.")
+
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
     base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own"))}
@@ -145,6 +187,8 @@ def build_investment(inv):
         warn.append("Skład oferty nie zmienia się od początku danych – deweloper może nie usuwać sprzedanych lokali, więc sprzedaż może być niewidoczna.")
     if (date.today() - date.fromisoformat(last)).days > 21:
         warn.append("Dane starsze niż 3 tygodnie – deweloper mógł przestać publikować.")
+    if inv.get("full_list"):
+        apply_external(inv, res, warn)
     res["warnings"] = warn
     return res
 
@@ -161,8 +205,8 @@ def main():
     for i in items:
         if i["status"] != "ok":
             print(i["id"], i["status"]); continue
-        print(f"{i['id']:22} od {i['data_since']} migawek {i['snapshots']:3} dostępne {i['available']['count']:4} "
-              f"śr {i['available']['avg_ppm2']} sprzedane {i['sold']['count']:4} {i['warnings']}")
+        print(f"{i['id']:22} od {i['data_since']} migawek {i['snapshots']:3} dostępne {i['available']['count']} "
+              f"śr {i['available']['avg_ppm2']} sprzedane {i['sold']['count']} {i['warnings']}")
 
 
 if __name__ == "__main__":

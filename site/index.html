@@ -62,7 +62,7 @@
 <main>
   <div id="err" hidden></div>
   <section>
-    <h2>Zestawienie inwestycji <span class="muted small">(kliknij nagłówek, aby sortować; kliknij wiersz, aby zobaczyć szczegóły)</span></h2>
+    <h2>Zestawienie inwestycji (stan na dziś) <span class="muted small">(kliknij nagłówek, aby sortować; kliknij wiersz, aby zobaczyć szczegóły)</span></h2>
     <div class="scroll"><table id="tbl"></table></div>
   </section>
   <section id="detail" hidden></section>
@@ -82,6 +82,8 @@
       <li>Źródło: jawność cen mieszkań (ustawa o ujawnianiu cen, dane.gov.pl i pliki publikowane przez deweloperów). To <b>ceny ofertowe</b>, nie transakcyjne – rabaty i negocjacje nie są widoczne.</li>
       <li><b>Sprzedane</b> = lokal, który zniknął z oferty między kolejnymi migawkami (co ok. tydzień). Mogą się tu trafić lokale wycofane z oferty lub zarezerwowane długoterminowo, a nowe etapy pojawiają się jako „dodane”. Traktuj jako dobre przybliżenie tempa sprzedaży, nie jako księgowy stan umów.</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
+      <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
+      <li>* Dasta Dąbska i Skanska Mogilska publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
       <li>Historia sięga tak daleko, jak pozwalają archiwalne pliki dewelopera (kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
       <li>Dane odświeżają się automatycznie we wtorki i czwartki rano.</li>
@@ -109,6 +111,7 @@ const COLS = [
   {k:'mdc',    t:'szt.', v:i=>i.available_by_size?.medium.count},
   {k:'lg',     t:'>55 m²: zł/m²', v:i=>i.available_by_size?.large.avg_ppm2, g:1},
   {k:'lgc',    t:'szt.', v:i=>i.available_by_size?.large.count},
+  {k:'disc',   t:'Sprzedane vs oferta', v:i=>(i.sold&&i.sold.avg_ppm2&&i.available&&i.available.avg_ppm2&&!i.full_list)?Math.round((i.sold.avg_ppm2/i.available.avg_ppm2-1)*1000)/10:null, g:1},
   {k:'since',  t:'Dane od', v:i=>i.data_since, str:true, g:1},
 ];
 
@@ -129,7 +132,9 @@ function renderTable(){
     if(!ok){ h += `<td colspan="${COLS.length-1}" class="muted" style="text-align:left">brak danych</td></tr>`; continue; }
     h += COLS.slice(1).map(c=>{
       const v = c.v(i);
-      return `<td class="${c.g&&['sm','md','lg','since'].includes(c.k)?'grp':''}">${c.k==='since'?(v||'–'):fmt(v)}</td>`;
+      const star = i.full_list && ['ppm','sm','md','lg'].includes(c.k) && v!=null ? '*' : '';
+      const txt = c.k==='since' ? (v||'–') : c.k==='disc' ? (v==null?'–':(v>0?'+':'')+String(v).replace('.',',')+'%') : fmt(v)+star;
+      return `<td class="${c.g&&['sm','md','lg','since','disc'].includes(c.k)?'grp':''}">${txt}</td>`;
     }).join('') + '</tr>';
   }
   $('#tbl').innerHTML = h + '</tbody>';
@@ -178,7 +183,7 @@ function renderDetail(){
   box.hidden=false;
   const a=i.available, b=i.available_by_size, s=i.sold;
   const card=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
-  const sz=(k,l)=>card(`${fmt(b[k].avg_ppm2)} zł/m²`, `${l}: ${b[k].count} szt. dostępnych · sprzedanych ${s.by_size[k].count}${s.by_size[k].avg_ppm2?` (śr. ${fmt(s.by_size[k].avg_ppm2)} zł/m²)`:''}`);
+  const sz=(k,l)=>card(`${fmt(b[k].avg_ppm2)} zł/m²`, `${l}: ${b[k].count==null?'–':b[k].count} szt. dostępnych · sprzedanych ${s.by_size[k].count==null?'–':s.by_size[k].count}${s.by_size[k].avg_ppm2?` (śr. ${fmt(s.by_size[k].avg_ppm2)} zł/m²)`:''}`);
   const mo=i.monthly.slice(-12);
   box.innerHTML = `<h2>${i.name} <span class="muted small">· ${i.developer||''} · dane od ${i.data_since}, ostatnia migawka ${i.last_date}</span></h2>
   <div class="cards">
@@ -200,7 +205,7 @@ function renderDetail(){
 
 function renderHeat(){
   const ok = DATA.investments.filter(i=>i.status==='ok');
-  const months = [...new Set(ok.flatMap(i=>i.monthly.map(m=>m.month)))].sort().slice(-13);
+  const months = [...new Set(ok.flatMap(i=>i.monthly.map(m=>m.month)))].sort().filter(m=>m>=START.slice(0,7)).slice(-16);
   if(!months.length){ $('#heat').innerHTML='<tr><td class="muted">Brak jeszcze danych o sprzedaży.</td></tr>'; return; }
   let max=1; for(const i of ok) for(const m of i.monthly) max=Math.max(max,m.sold);
   let h='<thead><tr><th>Inwestycja</th>'+months.map(m=>`<th>${mlabel(m)}</th>`).join('')+'<th>Razem</th></tr></thead><tbody>';
@@ -218,37 +223,51 @@ function renderHeat(){
 }
 
 const PAL=['#1f77b4','#2ca02c','#d62728','#9467bd','#8c564b','#e377c2','#17becf','#bcbd22','#7f7f7f','#393b79','#637939','#ad494a','#a55194','#6b6ecf','#b5cf6b','#ce6dbd','#843c39','#5254a3'];
-let METRIC='avg_ppm2', OFF=new Set();
-const METRICS={avg_ppm2:['Średnia cena oferty (zł/m²)',v=>fmt(Math.round(v))],available:['Dostępne lokale (szt.)',v=>fmt(Math.round(v))],sold_cum:['Sprzedaż narastająco od początku danych (szt.)',v=>fmt(Math.round(v))]};
+let METRIC='index', OFF=new Set(), START='2026-01-01';
+const STARTS=[['2025-09-01','od IX 2025'],['2026-01-01','od I 2026'],['2026-04-01','od IV 2026'],['2026-11-11','od 11.11.2026']];
+const METRICS={
+  index:['Indeks ceny oferty (początek okresu = 100)',v=>v.toFixed(1)],
+  avg_ppm2:['Średnia cena oferty (zł/m²)',v=>fmt(Math.round(v))],
+  sold_win:['Sprzedaż narastająco w okresie (szt.)',v=>fmt(Math.round(v))],
+  available:['Dostępne lokale (szt.)',v=>fmt(Math.round(v))]};
+function seriesFor(i){
+  const H=i.history.filter(h=>h.date>=START);
+  if(METRIC==='index'){ const f=H.find(h=>h.avg_ppm2!=null); if(!f) return []; return H.filter(h=>h.avg_ppm2!=null).map(h=>[h.date,h.avg_ppm2/f.avg_ppm2*100]); }
+  if(METRIC==='sold_win'){ const pts=H.filter(h=>h.sold_cum!=null); if(pts.length<2) return []; const b=pts[0].sold_cum; return pts.map(h=>[h.date,h.sold_cum-b]); }
+  return H.filter(h=>h[METRIC]!=null).map(h=>[h.date,h[METRIC]]);
+}
 function renderCmp(){
   const ok=DATA.investments.filter(i=>i.status==='ok');
   const col=Object.fromEntries(ok.map((i,k)=>[i.id,i.own?'#e08a00':PAL[k%PAL.length]]));
-  $('#cmpctl').innerHTML='<span class="seg">'+Object.entries(METRICS).map(([k,m])=>`<button class="${k===METRIC?'on':''}" data-m="${k}">${m[0]}</button>`).join('')+'</span>';
-  $('#cmpctl').querySelectorAll('button').forEach(b=>b.onclick=()=>{METRIC=b.dataset.m;renderCmp()});
+  $('#cmpctl').innerHTML='<span class="seg">'+Object.entries(METRICS).map(([k,m])=>`<button class="${k===METRIC?'on':''}" data-m="${k}">${m[0]}</button>`).join('')+'</span> &nbsp; <span class="seg">'+STARTS.map(([d,l])=>`<button class="${d===START?'on':''}" data-s="${d}">${l}</button>`).join('')+'</span>';
+  $('#cmpctl').querySelectorAll('button[data-m]').forEach(b=>b.onclick=()=>{METRIC=b.dataset.m;renderCmp()});
+  $('#cmpctl').querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{START=b.dataset.s;renderCmp();renderHeat()});
   $('#cmpchips').innerHTML=ok.map(i=>`<span class="chip ${OFF.has(i.id)?'off':''}" data-id="${i.id}"><i style="background:${col[i.id]}"></i>${i.name}</span>`).join('')+'<span class="chip" data-all="1">wszystkie / żadne</span>';
   $('#cmpchips').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
     if(c.dataset.all){ OFF = OFF.size ? new Set() : new Set(ok.map(i=>i.id)); }
     else { const id=c.dataset.id; OFF.has(id)?OFF.delete(id):OFF.add(id); }
     renderCmp();
   });
-  const shown=ok.filter(i=>!OFF.has(i.id)&&i.history.length>1);
+  const S=ok.filter(i=>!OFF.has(i.id)).map(i=>({i,pts:seriesFor(i)})).filter(x=>x.pts.length>0);
   const W=1000,H=360,p={l:58,r:12,t:12,b:26};
   const t=d=>Date.parse(d);
-  const pts=shown.flatMap(i=>i.history.filter(h=>h[METRIC]!=null).map(h=>[t(h.date),h[METRIC]]));
-  if(!pts.length){ $('#cmp').innerHTML='<p class="muted">Zaznacz co najmniej jedną inwestycję.</p>'; return; }
-  const t0=Math.min(...pts.map(q=>q[0])), t1=Math.max(...pts.map(q=>q[0]));
-  let lo=Math.min(...pts.map(q=>q[1])), hi=Math.max(...pts.map(q=>q[1])); if(METRIC!=='avg_ppm2') lo=0; const pad=(hi-lo)*0.06||1; hi+=pad; if(METRIC==='avg_ppm2') lo-=pad;
+  const all=S.flatMap(x=>x.pts);
+  if(!all.length){ $('#cmp').innerHTML='<p class="muted">Brak danych dla wybranych inwestycji w tym okresie.</p>'; return; }
+  const t0=Math.min(Date.parse(START),...all.map(q=>t(q[0]))), t1=Math.max(...all.map(q=>t(q[0])));
+  let lo=Math.min(...all.map(q=>q[1])), hi=Math.max(...all.map(q=>q[1])); if(METRIC==='sold_win'||METRIC==='available') lo=0; const pad=(hi-lo)*0.06||1; hi+=pad; if(lo>0) lo-=pad;
   const X=v=>p.l+(W-p.l-p.r)*(v-t0)/Math.max(1,t1-t0), Y=v=>H-p.b-(H-p.t-p.b)*(v-lo)/(hi-lo);
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:420px">`;
   for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;s+=`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#eef1f4"/><text x="${p.l-6}" y="${Y(v)+3}" text-anchor="end">${METRICS[METRIC][1](v)}</text>`;}
+  if(METRIC==='index') s+=`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(100)}" y2="${Y(100)}" stroke="#b8c0ca" stroke-dasharray="4 3"/>`;
   const d0=new Date(t0), d1=new Date(t1);
   for(let d=new Date(d0.getFullYear(),d0.getMonth()+1,1);d<=d1;d.setMonth(d.getMonth()+1)){ if((d.getMonth()%2)) continue; const x=X(+d); s+=`<line x1="${x}" x2="${x}" y1="${p.t}" y2="${H-p.b}" stroke="#f3f5f7"/><text x="${x}" y="${H-8}" text-anchor="middle">${MONTHS[d.getMonth()]} ${String(d.getFullYear()).slice(2)}</text>`; }
-  for(const i of shown){
-    const q=i.history.filter(h=>h[METRIC]!=null).map(h=>`${X(t(h.date)).toFixed(1)},${Y(h[METRIC]).toFixed(1)}`).join(' ');
+  for(const {i,pts} of S){
+    const q=pts.map(a=>`${X(t(a[0])).toFixed(1)},${Y(a[1]).toFixed(1)}`).join(' ');
     s+=`<polyline fill="none" stroke="${col[i.id]}" stroke-width="${i.own?3.5:1.8}" stroke-linejoin="round" points="${q}"><title>${i.name}</title></polyline>`;
-    const last=i.history[i.history.length-1]; if(last[METRIC]!=null) s+=`<circle cx="${X(t(last.date))}" cy="${Y(last[METRIC])}" r="3" fill="${col[i.id]}"><title>${i.name}: ${METRICS[METRIC][1](last[METRIC])} (${last.date})</title></circle>`;
+    const l=pts[pts.length-1]; s+=`<circle cx="${X(t(l[0]))}" cy="${Y(l[1])}" r="3" fill="${col[i.id]}"><title>${i.name}: ${METRICS[METRIC][1](l[1])} (${l[0]})</title></circle>`;
   }
-  $('#cmp').innerHTML=s+'</svg><div class="muted small">Pogrubiona pomarańczowa linia = nasze inwestycje. Inwestycje z krótką historią (np. od listopada 2026) mają krótsze linie.</div>';
+  const note={index:'Każda linia startuje od 100 w pierwszym dostępnym punkcie okresu (inwestycje z krótszą historią startują później). Powyżej 100 = ceny w górę. Skoki bywają efektem wprowadzenia nowego etapu (inna struktura lokali), nie zmiany cen.',sold_win:'Liczba lokali, które zniknęły z oferty od początku wybranego okresu – porównanie tempa sprzedaży w tym samym czasie.',avg_ppm2:'Dasta Dąbska i Skanska Mogilska: cennik całego budynku (z lokalami sprzedanymi).',available:'Dasta i Skanska Mogilska – liczba z portalu (od pierwszego odczytu).'}[METRIC];
+  $('#cmp').innerHTML=s+`</svg><div class="muted small">Pogrubiona pomarańczowa linia = nasze inwestycje. ${note}</div>`;
 }
 
 fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{

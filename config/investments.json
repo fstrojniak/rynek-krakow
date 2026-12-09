@@ -131,7 +131,20 @@
       "developer": "Dasta Investment",
       "own": false,
       "source": "dasta3",
-      "match": []
+      "match": [],
+      "full_list": true,
+      "external": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/dasta-invest-sp-z-oo/dabska-pools-krakow-grzegorzki-17033/",
+          "https://www.otodom.pl/pl/inwestycja/dabska-pools-ID4qztg"
+        ],
+        "patterns": [
+          "aktualnie dostępnych jest (\\d+)",
+          "Mieszkania w inwestycji \\((\\d+)\\)",
+          "w sprzedaży jeszcze (\\d+)",
+          "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
+        ]
+      }
     },
     {
       "id": "proins-centralna",
@@ -177,7 +190,19 @@
       "source": "skanska",
       "match": [
         "mogilsk"
-      ]
+      ],
+      "full_list": true,
+      "external": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/skanska-residential-development-poland-sp-z-oo/awangarda-mogilska-krakow-pradnik-czerwony-18656/"
+        ],
+        "patterns": [
+          "aktualnie dostępnych jest (\\d+)",
+          "Mieszkania w inwestycji \\((\\d+)\\)",
+          "w sprzedaży jeszcze (\\d+)",
+          "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
+        ]
+      }
     },
     {
       "id": "skanska-mazowiecka",
