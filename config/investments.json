@@ -252,10 +252,10 @@
    ],
    "verify": {
     "urls": [
-     "https://mieszkaj.skanska.pl/en/nasze-projekty/mazowiecka-21/"
+     "https://www.domiporta.pl/nowe/inwestycja/mazowiecka_21_krakow-krowodrza_23037"
     ],
     "count_patterns": [
-     "Available\\s+\\d+\\s+[\\d.]+\\s*m2"
+     "Mazowiecka 21 - [AB]\\d{4} - Kraków"
     ]
    }
   },
@@ -371,6 +371,9 @@
   }
  ],
  "verify_patterns": [
-  "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)"
+  "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)",
+  "aktualnie dostępn\\w+ (?:jest|są) (\\d+)",
+  "Na sprzedaż pozostaje (\\d+)",
+  "w sprzedaży jest (\\d+) now"
  ]
 }
