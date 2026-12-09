@@ -169,6 +169,45 @@ def apply_internal(inv, res, cur, warn):
     warn[:] = [w for w in warn if not w.startswith("Skład oferty")]
     warn.append("Sprzedaż i rezerwacje z wewnętrznych wykazów umów (stan z " + json.loads(f.read_text("utf-8")).get("as_of", "?") + "), nie z plików publicznych. Do aktualizacji potrzebny jest ponowny odczyt wykazów.")
 
+def apply_verify(inv, res):
+    """Porównanie liczby lokali dostępnych z pliku dewelopera (lub z naszego przeliczenia) z odczytem z portali."""
+    f = ROOT / "data" / ("external" if inv.get("external") else "verify") / f"{inv['id']}.json"
+    vf = ROOT / "data" / "verify" / f"{inv['id']}.json"
+    data = json.loads(vf.read_text("utf-8")) if vf.exists() else {}
+    if not data:
+        res["verify"] = {"status": "none", "note": "Brak niezależnego źródła do porównania." if not (inv.get("verify") or inv.get("external"))
+                         else "Odczyt z portalu jeszcze nie wykonany (pierwszy po najbliższej aktualizacji)."}
+        return
+    days = sorted(data)
+    d = days[-1]; e = data[d]
+    parts = list(e.get("parts", {}).items())
+    ours = res["available"]["count"]
+    portal = e["total"]
+    v = {"date": d, "portal": portal, "ours": ours, "parts": [{"url": u, "n": n} for u, n in parts],
+         "history": [{"date": x, "portal": data[x]["total"]} for x in days[-8:]], "file_date": res["last_date"]}
+    if inv.get("external"):
+        vals = [n for _, n in parts]
+        if len(vals) >= 2:
+            spread = max(vals) - min(vals)
+            tol = max(3, round(0.1 * max(vals)))
+            v.update(status="ok" if spread <= tol else "warn", mode="portals",
+                     note=f"Dostępność pochodzi z portalu (plik zawiera cały budynek). Dwa portale: {', '.join(map(str, vals))}.")
+        else:
+            v.update(status="single", mode="portal",
+                     note="Dostępność pochodzi z portalu (plik dewelopera zawiera cały budynek); brak drugiego portalu do porównania.")
+    else:
+        diff = ours - portal if ours is not None else None
+        tol_ok = max(3, round(0.10 * portal)); tol_warn = max(6, round(0.25 * portal))
+        if diff is None: st = "none"
+        elif abs(diff) <= tol_ok: st = "ok"
+        elif abs(diff) <= tol_warn: st = "warn"
+        else: st = "bad"
+        v.update(status=st, mode="file", diff=diff)
+        if len(parts) > 1: v["note"] = "Portal: suma etapów (" + " + ".join(str(n) for _, n in parts) + ")."
+    if e.get("errors"): v["errors"] = len(e["errors"])
+    res["verify"] = v
+
+
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
     base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own"))}
@@ -241,6 +280,7 @@ def build_investment(inv):
     elif inv.get("full_list"):
         apply_external(inv, res, warn)
     res["warnings"] = warn
+    apply_verify(inv, res)
     return res
 
 

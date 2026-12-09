@@ -1,283 +1,356 @@
 {
-  "size_thresholds_m2": {
-    "small_max": 35,
-    "medium_max": 55
+ "size_thresholds_m2": {
+  "small_max": 35,
+  "medium_max": 55
+ },
+ "first_date": "2025-09-01",
+ "sources": {
+  "nowopark": {
+   "kind": "catalog",
+   "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
+   "ext": [
+    ".csv"
+   ]
   },
-  "first_date": "2025-09-01",
-  "sources": {
-    "nowopark": {
-      "kind": "catalog",
-      "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "nowedabie": {
-      "kind": "catalog",
-      "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "dasta3": {
-      "kind": "catalog",
-      "url": "https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "proins": {
-      "kind": "api",
-      "datasets": [
-        21828,
-        6510
-      ]
-    },
-    "symbioza": {
-      "kind": "catalog",
-      "url": "https://osiedlesymbioza.pl/wp-content/uploads/osiedlesymbioza.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "atal": {
-      "kind": "catalog",
-      "url": "https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna.xml",
-      "ext": [
-        ".xlsx"
-      ]
-    },
-    "skanska": {
-      "kind": "catalog",
-      "url": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "noho": {
-      "kind": "catalog",
-      "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "bryksy": {
-      "kind": "catalog",
-      "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "dd": {
-      "kind": "catalog",
-      "url": "https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/jawnoscCen.xml",
-      "ext": [
-        ".xlsx"
-      ]
-    },
-    "cyrino": {
-      "kind": "catalog",
-      "url": "https://trust.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-26.xml",
-      "ext": [
-        ".csv"
-      ]
-    },
-    "develia-sa": {
-      "kind": "catalog",
-      "url": "https://develia.pl/cennik/DEVELIA/DEVELIA_SA_UOJC.xml",
-      "ext": [
-        ".json",
-        ".csv",
-        ".xlsx"
-      ]
-    },
-    "imperial": {
-      "kind": "catalog",
-      "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml",
-      "ext": [
-        ".csv",
-        ".xlsx"
-      ]
-    },
-    "cascada": {
-      "kind": "catalog",
-      "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/ed106b8a-f63e-4811-b45e-1260064f4809/prices.xml",
-      "ext": [
-        ".csv",
-        ".xlsx"
-      ]
-    }
+  "nowedabie": {
+   "kind": "catalog",
+   "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
+   "ext": [
+    ".csv"
+   ]
   },
-  "investments": [
-    {
-      "id": "nowopark",
-      "name": "Nowopark (Sołtysowska)",
-      "developer": "Semaco",
-      "own": true,
-      "source": "nowopark",
-      "match": [],
-      "internal": true
-    },
-    {
-      "id": "nowe-dabie",
-      "name": "Nowe Dąbie (Dąbska)",
-      "developer": "Semaco",
-      "own": true,
-      "source": "nowedabie",
-      "match": [],
-      "internal": true
-    },
-    {
-      "id": "dasta-dabska",
-      "name": "Dasta Dąbska",
-      "developer": "Dasta Investment",
-      "own": false,
-      "source": "dasta3",
-      "match": [],
-      "full_list": true,
-      "external": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/dasta-invest-sp-z-oo/dabska-pools-krakow-grzegorzki-17033/",
-          "https://www.otodom.pl/pl/inwestycja/dabska-pools-ID4qztg"
-        ],
-        "patterns": [
-          "aktualnie dostępnych jest (\\d+)",
-          "Mieszkania w inwestycji \\((\\d+)\\)",
-          "w sprzedaży jeszcze (\\d+)",
-          "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
-        ]
-      }
-    },
-    {
-      "id": "proins-centralna",
-      "name": "Proins Centralna 51c",
-      "developer": "Proins",
-      "own": false,
-      "source": "proins",
-      "match": []
-    },
-    {
-      "id": "centralna-vita",
-      "name": "Centralna Vita (Develia)",
-      "developer": "Develia",
-      "own": false,
-      "source": "develia-sa",
-      "match": [
-        "centralna vita"
-      ]
-    },
-    {
-      "id": "symbioza",
-      "name": "Symbioza (Sołtysowska)",
-      "developer": "Rogala Development",
-      "own": false,
-      "source": "symbioza",
-      "match": []
-    },
-    {
-      "id": "atal-zakole",
-      "name": "Atal Zakole Wisły",
-      "developer": "Atal",
-      "own": false,
-      "source": "atal",
-      "match": [
-        "na zakolu wisły"
-      ]
-    },
-    {
-      "id": "skanska-mogilska",
-      "name": "Skanska Mogilska (Awangarda)",
-      "developer": "Skanska",
-      "own": false,
-      "source": "skanska",
-      "match": [
-        "mogilsk"
-      ],
-      "full_list": true,
-      "external": {
-        "urls": [
-          "https://rynekpierwotny.pl/oferty/skanska-residential-development-poland-sp-z-oo/awangarda-mogilska-krakow-pradnik-czerwony-18656/"
-        ],
-        "patterns": [
-          "aktualnie dostępnych jest (\\d+)",
-          "Mieszkania w inwestycji \\((\\d+)\\)",
-          "w sprzedaży jeszcze (\\d+)",
-          "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
-        ]
-      }
-    },
-    {
-      "id": "skanska-mazowiecka",
-      "name": "Skanska Mazowiecka",
-      "developer": "Skanska",
-      "own": false,
-      "source": "skanska",
-      "match": [
-        "mazowiecka"
-      ]
-    },
-    {
-      "id": "noho-mogilska",
-      "name": "Noho Mogilska",
-      "developer": "NOHO Investment",
-      "own": false,
-      "source": "noho",
-      "match": []
-    },
-    {
-      "id": "bryksy-bluszcz",
-      "name": "Bryksy Bluszcz Apartamenty",
-      "developer": "Bryksy Goszczyńskiego",
-      "own": false,
-      "source": "bryksy",
-      "match": []
-    },
-    {
-      "id": "imperial-lavie",
-      "name": "Imperial Lavie (Łagiewnicka 41)",
-      "developer": "Imperial Capital",
-      "own": false,
-      "source": "imperial",
-      "match": []
-    },
-    {
-      "id": "dd-przystanek-pradnik",
-      "name": "Dom Development – Przystanek Prądnik",
-      "developer": "Dom Development",
-      "own": false,
-      "source": "dd",
-      "match": [
-        "50.1004",
-        "przystanek pr"
-      ]
-    },
-    {
-      "id": "dd-wielicka",
-      "name": "Dom Development – Osiedle przy Wielickiej",
-      "developer": "Dom Development",
-      "own": false,
-      "source": "dd",
-      "match": [
-        "50.0114",
-        "przy wielickiej",
-        "marii orwid"
-      ]
-    },
-    {
-      "id": "cyrino-trust",
-      "name": "Cyrino Trust",
-      "developer": "Trust Investment",
-      "own": false,
-      "source": "cyrino",
-      "match": []
-    },
-    {
-      "id": "imperial-cascada",
-      "name": "Imperial Cascada House",
-      "developer": "Imperial Capital",
-      "own": false,
-      "source": "cascada",
-      "match": []
-    }
-  ]
+  "dasta3": {
+   "kind": "catalog",
+   "url": "https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "proins": {
+   "kind": "api",
+   "datasets": [
+    21828,
+    6510
+   ]
+  },
+  "symbioza": {
+   "kind": "catalog",
+   "url": "https://osiedlesymbioza.pl/wp-content/uploads/osiedlesymbioza.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "atal": {
+   "kind": "catalog",
+   "url": "https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna.xml",
+   "ext": [
+    ".xlsx"
+   ]
+  },
+  "skanska": {
+   "kind": "catalog",
+   "url": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "noho": {
+   "kind": "catalog",
+   "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "bryksy": {
+   "kind": "catalog",
+   "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "dd": {
+   "kind": "catalog",
+   "url": "https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/jawnoscCen.xml",
+   "ext": [
+    ".xlsx"
+   ]
+  },
+  "cyrino": {
+   "kind": "catalog",
+   "url": "https://trust.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-26.xml",
+   "ext": [
+    ".csv"
+   ]
+  },
+  "develia-sa": {
+   "kind": "catalog",
+   "url": "https://develia.pl/cennik/DEVELIA/DEVELIA_SA_UOJC.xml",
+   "ext": [
+    ".json",
+    ".csv",
+    ".xlsx"
+   ]
+  },
+  "imperial": {
+   "kind": "catalog",
+   "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml",
+   "ext": [
+    ".csv",
+    ".xlsx"
+   ]
+  },
+  "cascada": {
+   "kind": "catalog",
+   "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/ed106b8a-f63e-4811-b45e-1260064f4809/prices.xml",
+   "ext": [
+    ".csv",
+    ".xlsx"
+   ]
+  }
+ },
+ "investments": [
+  {
+   "id": "nowopark",
+   "name": "Nowopark (Sołtysowska)",
+   "developer": "Semaco",
+   "own": true,
+   "source": "nowopark",
+   "match": [],
+   "internal": true,
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/semaco/nowopark-krakow-czyzyny-20590/"
+    ]
+   }
+  },
+  {
+   "id": "nowe-dabie",
+   "name": "Nowe Dąbie (Dąbska)",
+   "developer": "Semaco",
+   "own": true,
+   "source": "nowedabie",
+   "match": [],
+   "internal": true
+  },
+  {
+   "id": "dasta-dabska",
+   "name": "Dasta Dąbska",
+   "developer": "Dasta Investment",
+   "own": false,
+   "source": "dasta3",
+   "match": [],
+   "full_list": true,
+   "external": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/dasta-invest-sp-z-oo/dabska-pools-krakow-grzegorzki-17033/",
+     "https://www.otodom.pl/pl/inwestycja/dabska-pools-ID4qztg"
+    ],
+    "patterns": [
+     "aktualnie dostępnych jest (\\d+)",
+     "Mieszkania w inwestycji \\((\\d+)\\)",
+     "w sprzedaży jeszcze (\\d+)",
+     "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
+    ]
+   }
+  },
+  {
+   "id": "proins-centralna",
+   "name": "Proins Centralna 51c",
+   "developer": "Proins",
+   "own": false,
+   "source": "proins",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/grupa-proins/centralna-ii-krakow-czyzyny-18103/"
+    ]
+   }
+  },
+  {
+   "id": "centralna-vita",
+   "name": "Centralna Vita (Develia)",
+   "developer": "Develia",
+   "own": false,
+   "source": "develia-sa",
+   "match": [
+    "centralna vita"
+   ],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/develia/centralna-vita-krakow-czyzyny-16983/"
+    ]
+   }
+  },
+  {
+   "id": "symbioza",
+   "name": "Symbioza (Sołtysowska)",
+   "developer": "Rogala Development",
+   "own": false,
+   "source": "symbioza",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/rogala-development-sp-z-oo/osiedle-symbioza-krakow-czyzyny-15079/"
+    ]
+   }
+  },
+  {
+   "id": "atal-zakole",
+   "name": "Atal Zakole Wisły",
+   "developer": "Atal",
+   "own": false,
+   "source": "atal",
+   "match": [
+    "na zakolu wisły"
+   ],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-19878/",
+     "https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-20764/"
+    ]
+   }
+  },
+  {
+   "id": "skanska-mogilska",
+   "name": "Skanska Mogilska (Awangarda)",
+   "developer": "Skanska",
+   "own": false,
+   "source": "skanska",
+   "match": [
+    "mogilsk"
+   ],
+   "full_list": true,
+   "external": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/skanska-residential-development-poland-sp-z-oo/awangarda-mogilska-krakow-pradnik-czerwony-18656/"
+    ],
+    "patterns": [
+     "aktualnie dostępnych jest (\\d+)",
+     "Mieszkania w inwestycji \\((\\d+)\\)",
+     "w sprzedaży jeszcze (\\d+)",
+     "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
+    ]
+   }
+  },
+  {
+   "id": "skanska-mazowiecka",
+   "name": "Skanska Mazowiecka",
+   "developer": "Skanska",
+   "own": false,
+   "source": "skanska",
+   "match": [
+    "mazowiecka"
+   ],
+   "verify": {
+    "urls": [
+     "https://mieszkaj.skanska.pl/en/nasze-projekty/mazowiecka-21/"
+    ],
+    "count_patterns": [
+     "Available\\s+\\d+\\s+[\\d.]+\\s*m2"
+    ]
+   }
+  },
+  {
+   "id": "noho-mogilska",
+   "name": "Noho Mogilska",
+   "developer": "NOHO Investment",
+   "own": false,
+   "source": "noho",
+   "match": [],
+   "full_list": true,
+   "external": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/noho-investment-sp-z-oo/mlyny-mogilska-krakow-pradnik-czerwony-14108/"
+    ],
+    "patterns": [
+     "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)"
+    ]
+   }
+  },
+  {
+   "id": "bryksy-bluszcz",
+   "name": "Bryksy Bluszcz Apartamenty",
+   "developer": "Bryksy Goszczyńskiego",
+   "own": false,
+   "source": "bryksy",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/bryksy/bluszcz-apartamenty-krakow-podgorze-18597/"
+    ]
+   }
+  },
+  {
+   "id": "imperial-lavie",
+   "name": "Imperial Lavie (Łagiewnicka 41)",
+   "developer": "Imperial Capital",
+   "own": false,
+   "source": "imperial",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/la-vie-house-krakow-podgorze-17541/"
+    ]
+   }
+  },
+  {
+   "id": "dd-przystanek-pradnik",
+   "name": "Dom Development – Przystanek Prądnik",
+   "developer": "Dom Development",
+   "own": false,
+   "source": "dd",
+   "match": [
+    "50.1004",
+    "przystanek pr"
+   ],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-krakow-pradnik-bialy-20183/",
+     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-etap-2-krakow-pradnik-bialy-20747/"
+    ]
+   }
+  },
+  {
+   "id": "dd-wielicka",
+   "name": "Dom Development – Osiedle przy Wielickiej",
+   "developer": "Dom Development",
+   "own": false,
+   "source": "dd",
+   "match": [
+    "50.0114",
+    "przy wielickiej",
+    "marii orwid"
+   ],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/dom-development-sa/osiedle-przy-wielickiej-krakow-biezanow-prokocim-19540/",
+     "https://rynekpierwotny.pl/oferty/dom-development-sa/osiedle-przy-wielickiej-etap-12-krakow-biezanow-prokocim-20222/"
+    ]
+   }
+  },
+  {
+   "id": "cyrino-trust",
+   "name": "Cyrino Trust",
+   "developer": "Trust Investment",
+   "own": false,
+   "source": "cyrino",
+   "match": []
+  },
+  {
+   "id": "imperial-cascada",
+   "name": "Imperial Cascada House",
+   "developer": "Imperial Capital",
+   "own": false,
+   "source": "cascada",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/cascada-house-krakowski-rzaska-19213/"
+    ]
+   }
+  }
+ ],
+ "verify_patterns": [
+  "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)"
+ ]
 }

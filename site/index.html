@@ -31,6 +31,7 @@
   .muted{color:var(--mute)}
   .small{font-size:12px}
   .warn{color:var(--warn);cursor:help}
+.vok{color:#1a7f37;font-weight:600}.vwarn{color:#b35c00;font-weight:600}.vbad{color:#c62828;font-weight:700}.vsg{color:#5b6672}
   .grp{border-left:1px solid var(--line)}
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
   .card{border:1px solid var(--line);border-radius:8px;padding:9px 11px}
@@ -83,7 +84,8 @@
       <li><b>Sprzedane</b> = lokal, który zniknął z oferty między kolejnymi migawkami (co ok. tydzień). Mogą się tu trafić lokale wycofane z oferty lub zarezerwowane długoterminowo, a nowe etapy pojawiają się jako „dodane”. Traktuj jako dobre przybliżenie tempa sprzedaży, nie jako księgowy stan umów.</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
-      <li>* Dasta Dąbska i Skanska Mogilska publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
+      <li>* Dasta Dąbska, Skanska Mogilska i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
+      <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – ze strony dewelopera). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
       <li>Historia sięga tak daleko, jak pozwalają archiwalne pliki dewelopera (kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
       <li>Dane odświeżają się automatycznie we wtorki i czwartki rano.</li>
@@ -101,6 +103,7 @@ let DATA, SORT = {key:'name', dir:1}, SEL = null;
 const COLS = [
   {k:'name',   t:'Inwestycja', v:i=>i.name, str:true},
   {k:'avail',  t:'Dostępne', v:i=>i.available?.count},
+  {k:'ver',   t:'Weryfikacja (portal)', v:i=>i.verify?({ok:3,single:2,warn:1,bad:0,none:-1}[i.verify.status]??null):null, g:1},
   {k:'s30',    t:'Sprzedane 30 dni', v:i=>i.sold_last_30d},
   {k:'sold',   t:'Sprzedane łącznie', v:i=>i.sold?.count},
   {k:'resv',   t:'Zarezerwowane', v:i=>i.reserved?i.reserved.count:null},
@@ -116,6 +119,19 @@ const COLS = [
   {k:'since',  t:'Dane od', v:i=>i.data_since, str:true, g:1},
 ];
 
+const VSTAT = {ok:['vok','✓'], warn:['vwarn','⚠'], bad:['vbad','✗'], single:['vsg','◷']};
+function verTitle(v){
+  if(!v) return '';
+  if(v.status==='none') return v.note||'';
+  const src = v.mode==='file' ? `W pliku dewelopera: ${v.ours}; wg portalu: ${v.portal} (odczyt ${v.date}).` : `Dostępność z portalu: ${v.portal} (odczyt ${v.date}).`;
+  return src + (v.note?' '+v.note:'');
+}
+function verBadge(i){
+  const v=i.verify; if(!v||v.status==='none') return '<span class="muted" title="'+(v?verTitle(v):'')+'">–</span>';
+  const [cl,ic]=VSTAT[v.status]||['',''];
+  const txt = v.mode==='file' ? `${ic} ${v.ours} / ${v.portal}` : `${ic} portal ${v.portal}`;
+  return `<span class="${cl}" title="${verTitle(v).replace(/"/g,'&quot;')}">${txt}</span>`;
+}
 function renderTable(){
   const items = DATA.investments.slice();
   const c = COLS.find(c=>c.k===SORT.key);
@@ -134,6 +150,7 @@ function renderTable(){
     h += COLS.slice(1).map(c=>{
       const v = c.v(i);
       const star = i.full_list && ['ppm','sm','md','lg'].includes(c.k) && v!=null ? '*' : '';
+      if(c.k==='ver') return `<td class="grp">${verBadge(i)}</td>`;
       const txt = c.k==='since' ? (v||'–') : c.k==='disc' ? (v==null?'–':(v>0?'+':'')+String(v).replace('.',',')+'%') : fmt(v)+star;
       return `<td class="${c.g&&['sm','md','lg','since','disc'].includes(c.k)?'grp':''}">${txt}</td>`;
     }).join('') + '</tr>';
@@ -196,6 +213,7 @@ function renderDetail(){
     ${card(s.avg_ppm2?pln(s.avg_ppm2)+' zł/m²':'–','średnia cena sprzedanych')}
   </div>
   <div class="cards">${sz('small','małe ≤35 m²')}${sz('medium','średnie 35–55 m²')}${sz('large','duże >55 m²')}</div>
+  ${i.verify&&i.verify.status!=='none'?`<p class="small"><b>Weryfikacja z drugim źródłem:</b> <span class="${(VSTAT[i.verify.status]||[''])[0]}">${verTitle(i.verify)}</span> ${(i.verify.parts||[]).map((p,k)=>`<a href="${p.url}" target="_blank" rel="noopener">[portal ${k+1}: ${p.n}]</a>`).join(' ')}${i.verify.status==='bad'?'<br><span class="vbad">Duża rozbieżność – nie opieraj się na liczbie z pliku, dopóki nie wyjaśnimy przyczyny (np. plik zawiera sprzedane lokale albo inny etap).</span>':''}</p>`:(i.verify?`<p class="small muted">Weryfikacja: ${i.verify.note||''}</p>`:'')}
   ${i.warnings.length?`<p class="warn small">⚠ ${i.warnings.join(' ')}</p>`:''}
   <div class="charts">
     <div><h3>Sprzedaż w miesiącach (szt.)</h3>${mo.length?bars(mo.map(m=>m.sold),mo.map(m=>mlabel(m.month)),'#2f7de1'):'<span class="muted">brak historii sprzedaży</span>'}</div>
