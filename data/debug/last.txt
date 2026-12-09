@@ -1,15 +1,13 @@
-## dd 2026-12-03 515
-230 50.100423 | 19.972170
-91 50.011451 | 20.004673
-67 małopolskie | krakowski | kraków | kraków | marii orwid | 1 | 30-663 | 50.011451 | 20.004673
-32 50.036877 | 19.937430
-20 małopolskie | krakowski | kraków | kraków | rydlówka | 5f | 30-363 | 50.036877 | 19.937430
-15 małopolskie | krakowski | kraków | kraków | rydlówka | 5a | 30-363 | 50.036877 | 19.937430
-15 małopolskie | krakowski | kraków | kraków | rydlówka | 5d | 30-363 | 50.036877 | 19.937430
-14 małopolskie | krakowski | kraków | kraków | rydlówka | 5b | 30-363 | 50.036877 | 19.937430
-11 małopolskie | krakowski | kraków | kraków | rydlówka | 5c | 30-363 | 50.036877 | 19.937430
-6 małopolskie | krakowski | kraków | kraków | malborska | 145 | 30-624 | 50.020501 | 19.962384
-6 małopolskie | krakowski | kraków | kraków | prandoty | 10f | 31-435 | 50.078984 | 19.950802
-4 małopolskie | krakowski | kraków | kraków | rydlówka | 5e | 30-363 | 50.036877 | 19.937430
-2 małopolskie | krakowski | kraków | kraków | rydlówka | 5g | 30-363 | 50.036877 | 19.937430
-2 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | 50.101250 | 19.954413
+### Imperial Capital Stawowa
+6931 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością Residence Stawowa V spółka jawna | 
+82749 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością Residence Stawowa V spółka jawna | 
+31416 Ceny ofertowe mieszkań dewelopera Imperial Capital Sp. z o.o. Residence Stawowa V sp.J w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/6aed269e-af17-48c6-8e4b-bc68ba9c8f02/prices.xml
+### Cascada House
+5061 Ceny ofertowe mieszkań dewelopera Imperial Capital Sp. z o.o. Rząska Sp. jawna - inwestycja CASCADA House w 2026 r. | https://imperial.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-1.xml
+### River Park
+7085 River Towers - ceny ofertowe mieszkań (2025r.) | 
+928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
+### Imperial Capital Cascada
+### Imperial Capital Quadra
+23158 Ceny ofertowe Imperial Capital Spółka z ograniczoną odpowiedzialnością  Quadra I  spółka jawna | 
+1330900 Ceny ofertowe  Imperial Capital Spółka z ograniczoną odpowiedzialnością Quadra I spółka jawna 2802.26 | 
