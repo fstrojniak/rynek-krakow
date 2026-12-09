@@ -254,6 +254,19 @@ def locs_at(key, day):
     print("##", key, d, len(units))
     for l, n in sorted(c.items(), key=lambda x: -x[1]): print(n, l)
 
+def raw(key):
+    src = CFG["sources"][key]
+    if src["kind"] == "catalog":
+        st, b, ct = fetch(src["url"], timeout=120)
+        print(key, "HTTP", st, ct, len(b) if b else 0); print((b or b"")[:700].decode("utf-8", "ignore"))
+        print("parsed", len(parse_catalog(b)) if b else 0, [r["url"] for r in (parse_catalog(b) if b else [])[:3]])
+    else:
+        for ds in src["datasets"]:
+            st, b, ct = fetch(f"https://api.dane.gov.pl/1.4/datasets/{ds}/resources?per_page=3&sort=-data_date", timeout=90)
+            print(key, ds, "HTTP", st, ct); print((b or b"")[:1500].decode("utf-8", "ignore"))
+            st, b, ct = fetch(f"https://api.dane.gov.pl/1.4/datasets/{ds}", timeout=90)
+            print("DATASET", st); print((b or b"")[:800].decode("utf-8", "ignore"))
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -270,6 +283,8 @@ if __name__ == "__main__":
         rowcounts(sys.argv[2], sys.argv[3])
     elif m == "locs":
         locs_at(sys.argv[2], sys.argv[3])
+    elif m == "raw":
+        for k in sys.argv[2:]: raw(k)
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
     elif m == "search":
