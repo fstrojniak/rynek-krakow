@@ -106,6 +106,15 @@
     ".csv",
     ".xlsx"
    ]
+  },
+  "cityvibe": {
+   "kind": "catalog",
+   "url": "https://rev2.start.com.pl/api/fis/v1/gov/256/otwartedane.xml",
+   "ext": [
+    ".csv",
+    ".xlsx",
+    ".json"
+   ]
   }
  },
  "investments": [
@@ -305,8 +314,7 @@
    ],
    "verify": {
     "urls": [
-     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-krakow-pradnik-bialy-20183/",
-     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-etap-2-krakow-pradnik-bialy-20747/"
+     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-krakow-pradnik-bialy-20183/"
     ]
    }
   },
@@ -346,6 +354,18 @@
    "verify": {
     "urls": [
      "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/cascada-house-krakowski-rzaska-19213/"
+    ]
+   }
+  },
+  {
+   "id": "city-vibe",
+   "name": "City Vibe (Develia, Myśliwska 68)",
+   "developer": "Develia",
+   "source": "cityvibe",
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/develia/city-vibe-krakow-podgorze-15916/"
     ]
    }
   }
