@@ -1,4 +1,16 @@
-bryksy HTTP 200 text/xml 291676
-<?xml version="1.0" encoding="UTF-8"?>
-<ns2:datasets xmlns:ns2="urn:otwarte-dane:harvester:1.13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dataset status="published"><extIdent>7</extIdent><title><polish>Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO sp. z o.o. - inwestycja Bluszcz Apartamenty w 2026 r.</polish><english>Offer prices of apartments of developer BRYKSY GOSZCZYŃSKIEGO sp. z o.o. - investment Bluszcz Apartamenty in 2026.</english></title><description><polish>Zbiór danych zawiera informacje o cenach ofertowych mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO sp. z o.o. - inwestycja Bluszcz Apartamenty udostępniane zgodnie z art. 19b ust. 1 ustawy z dnia 20 maj
-parsed 184 ['https://bryksy.voxdeveloper.com/files/dane_gov_pl/prospectus/d497ba94-7/353ba2072cef6afa/bluszcz_apartamenty_prospekt_informacyjny.pdf', 'https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20260813-7cd97fef-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-08-13.csv', 'https://bryksy.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20260813-7cd97fef-7/Historia-cen-mieszkan-bryksy_goszczynskiego_sp_z_o_o-bluszcz-apartamenty-id-4-2026-08-13_poprawiony_bryksy.csv']
+## develia-sa 2026-12-08 739
+267 centralna vita gen. romualda traugutta 45 wrocław
+140 południe vita gen. romualda traugutta 45 wrocław
+94 żywiecka vita gen. romualda traugutta 45 wrocław
+56 letnicka vita gen. romualda traugutta 45 wrocław
+35 żabiniec vita gen. romualda traugutta 45 wrocław
+34 trzcinowa vita gen. romualda traugutta 45 wrocław
+34 aroniowa vita gen. romualda traugutta 45 wrocław
+27 kopernika 71 gen. romualda traugutta 45 wrocław
+16 jesionowa vita gen. romualda traugutta 45 wrocław
+14 aleje praskie gen. romualda traugutta 45 wrocław
+7 słoneczne miasteczko gen. romualda traugutta 45 wrocław
+6 traugutta vita gen. romualda traugutta 45 wrocław
+4 zamojska vita gen. romualda traugutta 45 wrocław
+4 unii lubelskiej vita gen. romualda traugutta 45 wrocław
+1 bochenka vita gen. romualda traugutta 45 wrocław
