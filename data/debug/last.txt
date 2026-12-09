@@ -1,54 +1,70 @@
-## nowopark 2026-12-06 https://semaco.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261206-151d740c-11/Historia-cen-mieszkan-nowo_park_strojniak_sp_k-nowo-park-id-3-2026-12-06.csv HTTP 200 bytes 252897
-rows 596
-0 Firma
-1 Numer identyfikacji podatkowej (NIP)
-2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
-11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
-12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
-13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
-14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
-15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
-16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
-17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
-18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
-19 Sposób kontaktu nabywcy z podmiotem obowiązanym
-20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycy
-28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwesty
-29 Rodzaj nieruchomości
-30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
-31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
-34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
-35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lo
-37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czer
-39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
-40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
-41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
-42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinne
-43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
-44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowią
-45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonani
-46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rze
-47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
-['Nowo Park Strojniak Sp. K.', '6793240592', 'małopolskie', 'X', 'Kraków', 'Kraków', 'Saska', '9', '6', '30-715', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Saska', '9', '6', '30-715', 'X', 'tel. 122905306, biuro@semaco-i', 'małopolskie', 'Kraków', 'KRAKÓW', 'Kraków', 'Bp. Piotra Tomickiego/Sołtysow', 'X', '31-982', '20.023869', '50.064387', 'lokal mieszkalny', '1_09b9b896-9bad-473f-b623-5347', '13300.00', '2026-05-21 14:08:44', '790685.00', '2026-05-21 14:08:44', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
-['Nowo Park Strojniak Sp. K.', '6793240592', 'małopolskie', 'X', 'Kraków', 'Kraków', 'Saska', '9', '6', '30-715', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Saska', '9', '6', '30-715', 'X', 'tel. 122905306, biuro@semaco-i', 'małopolskie', 'Kraków', 'KRAKÓW', 'Kraków', 'Bp. Piotra Tomickiego/Sołtysow', 'X', '31-982', '20.023869', '50.064387', 'lokal mieszkalny', '2_247c7324-d62b-43ce-8c52-50e7', '14200.00', '2026-05-21 14:08:44', '1267208.00', '2026-05-21 14:08:44', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
-['Nowo Park Strojniak Sp. K.', '6793240592', 'małopolskie', 'X', 'Kraków', 'Kraków', 'Saska', '9', '6', '30-715', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Saska', '9', '6', '30-715', 'X', 'tel. 122905306, biuro@semaco-i', 'małopolskie', 'Kraków', 'KRAKÓW', 'Kraków', 'Bp. Piotra Tomickiego/Sołtysow', 'X', '31-982', '20.023869', '50.064387', 'lokal mieszkalny', '3_a96414a4-dbd5-49cc-a1e3-4285', '14300.00', '2026-05-21 14:08:44', '740597.00', '2026-05-21 14:08:44', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
-parsed units: 228
+## dd 2026-03-01 https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/2026_03_01/DDKW_Ceny_ofertowe_mieszkan_2026_03_01.xlsx HTTP 200 bytes 185174
+rows 1122
+0 Forma prawna dewelopera
+1 Nr KRS
+2 Nr NIP
+3 Nr REGON
+4 Nr telefonu
+5 Adres poczty elektronicznej
+6 Nr faxu
+7 Adres strony internetowej dewelopera
+8 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+9 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera 
+10 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+11 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+12 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+13 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+14 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+15 Sposób kontaktu nabywcy z deweloperem
+16 Nr lokalu lub domu jednorodzinnego nadany przez dewelopera
+17 Rodzaj części nieruchomości będących przedmiotem umowy
+18 Oznaczenie części nieruchomości nadane przez dewelopera
+19 Rodzaj nieruchomości: lokal mieszkalny, dom jednorodzinny 
+20 Cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego [zł]
+21 Cena części nieruchomości, będących przedmiotem umowy [zł]
+22 Cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca iloczyn ceny m2 oraz powierzchni
+23 Data od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
+24 Numer lokalu
+25 Kod
+26 Nr wpisu do CEiDG
+27 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+28 Data od której cena obowiązuje cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego
+29 Data od której cena obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca i
+30 Cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczyn powierzchni oraz metrażu
+31 Data od której obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczy
+32 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+33 Oznaczenie pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+34 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
+35 Data od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia
+36 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+37 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego [zł]
+38 Data od której obowiązuje cena wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+39 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wyk
+40 Wartość innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wykonaniu umowy przen
+41 Data od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz de
+42 Adres strony internetowej, pod którym dostępny jest prospekt informacyjny
+43 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
+44 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
+45 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
+46 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
+47 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
+48 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzeda
+49 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
+50 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
+51 Dodatkowe lokalizacje, w których prowadzona jest sprzedaż
+52 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+53 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+54 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+55 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+56 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+57 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+58 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+59 Nazwa dewelopera
+60 kod_produktu
+61 Budynek
+62 Rodzaj
+['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_5_2_X_GR_106', 'None', 'None', '40000', 'None', '10-04-2024 09:06', '106', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'NULL', '31-235', 'NULL', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'NULL', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_5_2_X_GR_106', 'GÓRKA NARODOWA_5_2_X', 'Garaż']
+['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_3_3_X_GR_117', 'None', 'None', '40000', 'None', '13-06-2023 09:48', '117', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'None', '31-235', 'None', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'None', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_3_3_X_GR_117', 'GÓRKA NARODOWA_3_3_X', 'Garaż']
+['Spółka z ograniczoną odpowiedz', '0000952695', '5252895335', '521214597', '12 312 37 00', 'pocztaddkw@domd.pl', '-', 'www.domd.pl/pl-pl/krakow', 'Małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Wadowicka', '3A', '30-347', 'Kmail, telefon, formularz WWW', 'None', 'Garaż', 'GÓRKA NARODOWA_3_3_X_GR_96', 'None', 'None', '40000', 'None', '13-06-2023 09:48', '96', 'GR', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'https://prdddstructure.blob.co', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Andrzeja Zauchy', '7', 'None', '31-235', 'None', 'małopolskie', 'krakowski', 'Kraków', 'Kraków', 'Papierni Prądnickich', 'None', '31-234', 'Dom Development Kraków Sp. z o', 'GÓRKA NARODOWA_3_3_X_GR_96', 'GÓRKA NARODOWA_3_3_X', 'Garaż']
+unikalne nr lokalu lub domu jednorodzin 443
+parsed units: 504
