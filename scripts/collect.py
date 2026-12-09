@@ -73,7 +73,7 @@ def units_from_table(rows):
     if ppm2 is None or price is None:
         names = [norm(h) for h in hdr]
         ac = next((i for i, n in enumerate(names) if n.startswith("powierzchnia")), None)
-        pc = next((i for i, n in enumerate(names) if n in ("cena", "cena mieszkania") or n.startswith("cena mieszkania")), None)
+        pc = next((i for i, n in enumerate(names) if n in ("cena", "cena mieszkania") or n.startswith("cena mieszkania") or n.startswith("cena brutto")), None)
         if ac is not None and pc is not None and "cena m2" in names:
             area_col, ppm2, price = ac, names.index("cena m2"), pc
             locs = [i for i, n in enumerate(names) if re.search(r"lokalizacji przedsięwzięcia|^la vie house", n)]
