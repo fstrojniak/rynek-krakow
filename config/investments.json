@@ -1,242 +1,237 @@
 {
- "size_thresholds_m2": {
-  "small_max": 35,
-  "medium_max": 55
- },
- "first_date": "2025-09-01",
- "sources": {
-  "nowopark": {
-   "kind": "catalog",
-   "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
-   "ext": [
-    ".csv"
-   ]
+  "size_thresholds_m2": {
+    "small_max": 35,
+    "medium_max": 55
   },
-  "nowedabie": {
-   "kind": "catalog",
-   "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
-   "ext": [
-    ".csv"
-   ]
+  "first_date": "2025-09-01",
+  "sources": {
+    "nowopark": {
+      "kind": "catalog",
+      "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "nowedabie": {
+      "kind": "catalog",
+      "url": "https://semaco.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "dasta3": {
+      "kind": "catalog",
+      "url": "https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "proins": {
+      "kind": "api",
+      "datasets": [
+        21828,
+        6510
+      ]
+    },
+    "symbioza": {
+      "kind": "catalog",
+      "url": "https://osiedlesymbioza.pl/wp-content/uploads/osiedlesymbioza.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "atal": {
+      "kind": "catalog",
+      "url": "https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna.xml",
+      "ext": [
+        ".xlsx"
+      ]
+    },
+    "skanska": {
+      "kind": "catalog",
+      "url": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "noho": {
+      "kind": "catalog",
+      "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "bryksy": {
+      "kind": "catalog",
+      "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "dd": {
+      "kind": "catalog",
+      "url": "https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/jawnoscCen.xml",
+      "ext": [
+        ".xlsx"
+      ]
+    },
+    "cyrino": {
+      "kind": "catalog",
+      "url": "https://trust.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-26.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "develia-sa": {
+      "kind": "catalog",
+      "url": "https://develia.pl/cennik/DEVELIA/DEVELIA_SA_UOJC.xml",
+      "ext": [
+        ".json",
+        ".csv",
+        ".xlsx"
+      ]
+    },
+    "imperial": {
+      "kind": "catalog",
+      "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml",
+      "ext": [
+        ".csv",
+        ".xlsx"
+      ]
+    }
   },
-  "dasta3": {
-   "kind": "catalog",
-   "url": "https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "proins": {
-   "kind": "api",
-   "datasets": [
-    21828,
-    6510
-   ]
-  },
-  "symbioza": {
-   "kind": "catalog",
-   "url": "https://osiedlesymbioza.pl/wp-content/uploads/osiedlesymbioza.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "atal": {
-   "kind": "catalog",
-   "url": "https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna.xml",
-   "ext": [
-    ".xlsx"
-   ]
-  },
-  "skanska": {
-   "kind": "catalog",
-   "url": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "noho": {
-   "kind": "catalog",
-   "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "bryksy": {
-   "kind": "catalog",
-   "url": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "dd": {
-   "kind": "catalog",
-   "url": "https://ddjawnosccen.dfs.core.windows.net/jawnosccen/ddkw/jawnoscCen.xml",
-   "ext": [
-    ".xlsx"
-   ]
-  },
-  "cyrino": {
-   "kind": "catalog",
-   "url": "https://trust.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-26.xml",
-   "ext": [
-    ".csv"
-   ]
-  },
-  "home-imperial": {
-   "kind": "api",
-   "datasets": [
-    15450
-   ],
-   "diagnostic_only": true
-  },
-  "develia-sa": {
-   "kind": "catalog",
-   "url": "https://develia.pl/cennik/DEVELIA/DEVELIA_SA_UOJC.xml",
-   "ext": [
-    ".json",
-    ".csv",
-    ".xlsx"
-   ]
-  },
-  "imperial": {
-   "kind": "api",
-   "datasets": [
-    6936
-   ]
-  }
- },
- "investments": [
-  {
-   "id": "nowopark",
-   "name": "Nowopark (Sołtysowska)",
-   "developer": "Semaco",
-   "own": true,
-   "source": "nowopark",
-   "match": []
-  },
-  {
-   "id": "nowe-dabie",
-   "name": "Nowe Dąbie (Dąbska)",
-   "developer": "Semaco",
-   "own": true,
-   "source": "nowedabie",
-   "match": []
-  },
-  {
-   "id": "dasta-dabska",
-   "name": "Dasta Dąbska",
-   "developer": "Dasta Investment",
-   "own": false,
-   "source": "dasta3",
-   "match": []
-  },
-  {
-   "id": "proins-centralna",
-   "name": "Proins Centralna 51c",
-   "developer": "Proins",
-   "own": false,
-   "source": "proins",
-   "match": []
-  },
-  {
-   "id": "centralna-vita",
-   "name": "Centralna Vita (Develia)",
-   "developer": "Develia",
-   "own": false,
-   "source": "develia-sa",
-   "match": [
-    "centralna"
-   ]
-  },
-  {
-   "id": "symbioza",
-   "name": "Symbioza (Sołtysowska)",
-   "developer": "Rogala Development",
-   "own": false,
-   "source": "symbioza",
-   "match": []
-  },
-  {
-   "id": "atal-zakole",
-   "name": "Atal Zakole Wisły",
-   "developer": "Atal",
-   "own": false,
-   "source": "atal",
-   "match": [
-    "__todo__"
-   ]
-  },
-  {
-   "id": "skanska-mogilska",
-   "name": "Skanska Mogilska (Awangarda)",
-   "developer": "Skanska",
-   "own": false,
-   "source": "skanska",
-   "match": [
-    "mogilsk"
-   ]
-  },
-  {
-   "id": "skanska-mazowiecka",
-   "name": "Skanska Mazowiecka",
-   "developer": "Skanska",
-   "own": false,
-   "source": "skanska",
-   "match": [
-    "mazowieck"
-   ]
-  },
-  {
-   "id": "noho-mogilska",
-   "name": "Noho Mogilska",
-   "developer": "NOHO Investment",
-   "own": false,
-   "source": "noho",
-   "match": []
-  },
-  {
-   "id": "bryksy-bluszcz",
-   "name": "Bryksy Bluszcz Apartamenty",
-   "developer": "Bryksy Goszczyńskiego",
-   "own": false,
-   "source": "bryksy",
-   "match": []
-  },
-  {
-   "id": "imperial-lavie",
-   "name": "Imperial Lavie (Łagiewnicka 41)",
-   "developer": "Imperial Capital",
-   "own": false,
-   "source": "imperial",
-   "match": []
-  },
-  {
-   "id": "dd-przystanek-pradnik",
-   "name": "Dom Development – Przystanek Prądnik",
-   "developer": "Dom Development",
-   "own": false,
-   "source": "dd",
-   "match": [
-    "50.1004"
-   ]
-  },
-  {
-   "id": "dd-wielicka",
-   "name": "Dom Development – Osiedle przy Wielickiej",
-   "developer": "Dom Development",
-   "own": false,
-   "source": "dd",
-   "match": [
-    "50.0114"
-   ]
-  },
-  {
-   "id": "cyrino-trust",
-   "name": "Cyrino Trust",
-   "developer": "Trust Investment",
-   "own": false,
-   "source": "cyrino",
-   "match": []
-  }
- ]
+  "investments": [
+    {
+      "id": "nowopark",
+      "name": "Nowopark (Sołtysowska)",
+      "developer": "Semaco",
+      "own": true,
+      "source": "nowopark",
+      "match": []
+    },
+    {
+      "id": "nowe-dabie",
+      "name": "Nowe Dąbie (Dąbska)",
+      "developer": "Semaco",
+      "own": true,
+      "source": "nowedabie",
+      "match": []
+    },
+    {
+      "id": "dasta-dabska",
+      "name": "Dasta Dąbska",
+      "developer": "Dasta Investment",
+      "own": false,
+      "source": "dasta3",
+      "match": []
+    },
+    {
+      "id": "proins-centralna",
+      "name": "Proins Centralna 51c",
+      "developer": "Proins",
+      "own": false,
+      "source": "proins",
+      "match": []
+    },
+    {
+      "id": "centralna-vita",
+      "name": "Centralna Vita (Develia)",
+      "developer": "Develia",
+      "own": false,
+      "source": "develia-sa",
+      "match": [
+        "centralna vita"
+      ]
+    },
+    {
+      "id": "symbioza",
+      "name": "Symbioza (Sołtysowska)",
+      "developer": "Rogala Development",
+      "own": false,
+      "source": "symbioza",
+      "match": []
+    },
+    {
+      "id": "atal-zakole",
+      "name": "Atal Zakole Wisły",
+      "developer": "Atal",
+      "own": false,
+      "source": "atal",
+      "match": [
+        "na zakolu wisły"
+      ]
+    },
+    {
+      "id": "skanska-mogilska",
+      "name": "Skanska Mogilska (Awangarda)",
+      "developer": "Skanska",
+      "own": false,
+      "source": "skanska",
+      "match": [
+        "mogilsk"
+      ]
+    },
+    {
+      "id": "skanska-mazowiecka",
+      "name": "Skanska Mazowiecka",
+      "developer": "Skanska",
+      "own": false,
+      "source": "skanska",
+      "match": [
+        "mazowieck"
+      ]
+    },
+    {
+      "id": "noho-mogilska",
+      "name": "Noho Mogilska",
+      "developer": "NOHO Investment",
+      "own": false,
+      "source": "noho",
+      "match": []
+    },
+    {
+      "id": "bryksy-bluszcz",
+      "name": "Bryksy Bluszcz Apartamenty",
+      "developer": "Bryksy Goszczyńskiego",
+      "own": false,
+      "source": "bryksy",
+      "match": []
+    },
+    {
+      "id": "imperial-lavie",
+      "name": "Imperial Lavie (Łagiewnicka 41)",
+      "developer": "Imperial Capital",
+      "own": false,
+      "source": "imperial",
+      "match": []
+    },
+    {
+      "id": "dd-przystanek-pradnik",
+      "name": "Dom Development – Przystanek Prądnik",
+      "developer": "Dom Development",
+      "own": false,
+      "source": "dd",
+      "match": [
+        "50.1004"
+      ]
+    },
+    {
+      "id": "dd-wielicka",
+      "name": "Dom Development – Osiedle przy Wielickiej",
+      "developer": "Dom Development",
+      "own": false,
+      "source": "dd",
+      "match": [
+        "50.0114"
+      ]
+    },
+    {
+      "id": "cyrino-trust",
+      "name": "Cyrino Trust",
+      "developer": "Trust Investment",
+      "own": false,
+      "source": "cyrino",
+      "match": []
+    }
+  ]
 }
