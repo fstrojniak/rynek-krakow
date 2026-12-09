@@ -322,8 +322,8 @@ if __name__ == "__main__":
         import re as _re, html as _h, urllib.request as _u
         req = _u.Request(sys.argv[2], headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36", "Accept-Language": "pl-PL,pl;q=0.9"})
         t = _u.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
-        t = _re.sub(r"<(script|style)[^>]*>.*?</\\1>", " ", t, flags=_re.S)
-        t = _h.unescape(_re.sub(r"\\s+", " ", _re.sub(r"<[^>]+>", " ", t)))
+        t = _re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=_re.S)
+        t = _h.unescape(_re.sub(r"\s+", " ", _re.sub(r"<[^>]+>", " ", t)))
         print("LEN", len(t))
         for kw in sys.argv[3:]:
             for mm in list(_re.finditer(kw, t, _re.I))[:6]:
