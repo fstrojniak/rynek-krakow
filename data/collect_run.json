@@ -215,51 +215,19 @@
    }
   }
  },
- "stawowa": {
-  "files": 233,
-  "range": [
-   "2026-04-21",
-   "2026-12-09"
-  ],
-  "todo": 0,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "imperial-stawowa": {
-    "snapshots": 34,
-    "latest_units": 1
-   }
-  }
- },
  "cascada": {
   "files": 233,
   "range": [
    "2026-04-21",
    "2026-12-09"
   ],
-  "todo": 34,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
    "imperial-cascada": {
     "snapshots": 34,
     "latest_units": 47
-   }
-  }
- },
- "riverpark": {
-  "files": 134,
-  "range": [
-   "2025-12-16",
-   "2026-04-28"
-  ],
-  "todo": 0,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "imperial-river-park": {
-    "snapshots": 20,
-    "latest_units": 63
    }
   }
  }
