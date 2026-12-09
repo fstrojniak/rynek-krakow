@@ -1,0 +1,39 @@
+name: update
+on:
+  schedule:
+    - cron: "0 5 * * 2,4"   # wtorek i czwartek, ok. 6:00-7:00 czasu polskiego (nigdy w poniedziałek)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install openpyxl
+      - name: Pobierz nowe dane
+        run: python scripts/collect.py run
+      - name: Policz statystyki
+        run: python scripts/build.py
+      - name: Zapisz dane w repozytorium
+        run: |
+          git config user.name "rynek-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/snapshots data/collect_run.json site/data.json
+          git commit -m "Aktualizacja danych $(date -u +%F)" || echo "brak zmian"
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v4

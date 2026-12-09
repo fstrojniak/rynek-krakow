@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rynek Kraków – monitoring inwestycji</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#6b7685;--line:#e3e7ec;--accent:#1f5fbf;--own:#fff6e0;--own-line:#e7b13a;--bar:#2f7de1;--warn:#b25e00}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:18px 20px 6px;max-width:1280px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 2px}
+  .sub{color:var(--mute);font-size:13px}
+  main{max-width:1280px;margin:0 auto;padding:8px 20px 40px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:14px 0;padding:14px 16px}
+  h2{font-size:15px;margin:0 0 10px}
+  .scroll{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+  th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  th{font-size:12px;color:var(--mute);font-weight:600;cursor:pointer;user-select:none;vertical-align:bottom}
+  th.sorted::after{content:" ▾";color:var(--accent)}
+  th.asc::after{content:" ▴"}
+  tbody tr{cursor:pointer}
+  tbody tr:hover{background:#f1f5fb}
+  tr.own{background:var(--own);box-shadow:inset 3px 0 0 var(--own-line)}
+  tr.own:hover{background:#ffefc7}
+  tr.sel{outline:2px solid var(--accent);outline-offset:-2px}
+  .dev{color:var(--mute);font-size:12px}
+  .muted{color:var(--mute)}
+  .small{font-size:12px}
+  .warn{color:var(--warn);cursor:help}
+  .grp{border-left:1px solid var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+  .card{border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+  .card b{display:block;font-size:19px}
+  .card span{color:var(--mute);font-size:12px}
+  .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .charts h3{font-size:13px;margin:0 0 4px}
+  svg text{font-size:10px;fill:var(--mute)}
+  .heat td{text-align:center;min-width:44px}
+  .legend span{display:inline-block;margin-right:12px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  ul.notes{margin:0;padding-left:18px;color:var(--mute);font-size:12.5px}
+  ul.notes li{margin:3px 0}
+  #err{color:#b00020;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Rynek Kraków – konkurencyjne inwestycje mieszkaniowe</h1>
+  <div class="sub" id="meta">Ładowanie danych…</div>
+</header>
+<main>
+  <div id="err" hidden></div>
+  <section>
+    <h2>Zestawienie inwestycji <span class="muted small">(kliknij nagłówek, aby sortować; kliknij wiersz, aby zobaczyć szczegóły)</span></h2>
+    <div class="scroll"><table id="tbl"></table></div>
+  </section>
+  <section id="detail" hidden></section>
+  <section>
+    <h2>Sprzedaż miesięczna (liczba lokali, które zniknęły z oferty)</h2>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+  </section>
+  <section>
+    <h2>Jak czytać te dane</h2>
+    <ul class="notes">
+      <li>Źródło: jawność cen mieszkań (ustawa o ujawnianiu cen, dane.gov.pl i pliki publikowane przez deweloperów). To <b>ceny ofertowe</b>, nie transakcyjne – rabaty i negocjacje nie są widoczne.</li>
+      <li><b>Sprzedane</b> = lokal, który zniknął z oferty między kolejnymi migawkami (co ok. tydzień). Mogą się tu trafić lokale wycofane z oferty lub zarezerwowane długoterminowo, a nowe etapy pojawiają się jako „dodane”. Traktuj jako dobre przybliżenie tempa sprzedaży, nie jako księgowy stan umów.</li>
+      <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
+      <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
+      <li>Historia sięga tak daleko, jak pozwalają archiwalne pliki dewelopera (kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
+      <li>Dane odświeżają się automatycznie we wtorki i czwartki rano.</li>
+    </ul>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const fmt = n => n == null ? '–' : Number(n).toLocaleString('pl-PL');
+const pln = n => n == null ? '–' : fmt(n);
+const MONTHS = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
+const mlabel = m => MONTHS[+m.slice(5,7)-1] + ' ' + m.slice(2,4);
+let DATA, SORT = {key:'name', dir:1}, SEL = null;
+
+const COLS = [
+  {k:'name',   t:'Inwestycja', v:i=>i.name, str:true},
+  {k:'avail',  t:'Dostępne', v:i=>i.available?.count},
+  {k:'s30',    t:'Sprzedane 30 dni', v:i=>i.sold_last_30d},
+  {k:'sold',   t:'Sprzedane łącznie', v:i=>i.sold?.count},
+  {k:'ppm',    t:'Śr. zł/m² oferta', v:i=>i.available?.avg_ppm2},
+  {k:'ppms',   t:'Śr. zł/m² sprzedane', v:i=>i.sold?.avg_ppm2},
+  {k:'sm',     t:'≤35 m²: zł/m²', v:i=>i.available_by_size?.small.avg_ppm2, g:1},
+  {k:'smc',    t:'szt.', v:i=>i.available_by_size?.small.count},
+  {k:'md',     t:'35–55 m²: zł/m²', v:i=>i.available_by_size?.medium.avg_ppm2, g:1},
+  {k:'mdc',    t:'szt.', v:i=>i.available_by_size?.medium.count},
+  {k:'lg',     t:'>55 m²: zł/m²', v:i=>i.available_by_size?.large.avg_ppm2, g:1},
+  {k:'lgc',    t:'szt.', v:i=>i.available_by_size?.large.count},
+  {k:'since',  t:'Dane od', v:i=>i.data_since, str:true, g:1},
+];
+
+function renderTable(){
+  const items = DATA.investments.slice();
+  const c = COLS.find(c=>c.k===SORT.key);
+  items.sort((a,b)=>{
+    let x=c.v(a), y=c.v(b);
+    if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1;
+    return (c.str ? String(x).localeCompare(String(y),'pl') : x-y) * SORT.dir;
+  });
+  let h = '<thead><tr>' + COLS.map(c=>`<th data-k="${c.k}" class="${c.g?'grp':''} ${SORT.key===c.k?'sorted '+(SORT.dir>0?'asc':''):''}">${c.t}</th>`).join('') + '</tr></thead><tbody>';
+  for(const i of items){
+    const ok = i.status==='ok';
+    const w = ok && i.warnings.length ? ` <span class="warn" title="${i.warnings.join(' ')}">⚠</span>` : '';
+    h += `<tr data-id="${i.id}" class="${i.own?'own':''} ${SEL===i.id?'sel':''}">`;
+    h += `<td><b>${i.name}</b>${w}<br><span class="dev">${i.developer||''}${i.own?' · nasza inwestycja':''}</span></td>`;
+    if(!ok){ h += `<td colspan="${COLS.length-1}" class="muted" style="text-align:left">brak danych</td></tr>`; continue; }
+    h += COLS.slice(1).map(c=>{
+      const v = c.v(i);
+      return `<td class="${c.g&&['sm','md','lg','since'].includes(c.k)?'grp':''}">${c.k==='since'?(v||'–'):fmt(v)}</td>`;
+    }).join('') + '</tr>';
+  }
+  $('#tbl').innerHTML = h + '</tbody>';
+  document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{
+    const k = th.dataset.k; SORT = {key:k, dir: SORT.key===k ? -SORT.dir : (COLS.find(c=>c.k===k).str?1:-1)}; renderTable();
+  });
+  document.querySelectorAll('#tbl tbody tr').forEach(tr=>tr.onclick=()=>{SEL=tr.dataset.id; renderTable(); renderDetail();});
+}
+
+function bars(vals, labels, color){
+  const W=320,H=150,p={l:28,r:6,t:8,b:22}, n=vals.length, max=Math.max(1,...vals);
+  const bw=(W-p.l-p.r)/Math.max(n,1);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  s+=`<line x1="${p.l}" y1="${H-p.b}" x2="${W-p.r}" y2="${H-p.b}" stroke="#d6dbe1"/>`;
+  s+=`<text x="${p.l-4}" y="${p.t+4}" text-anchor="end">${max}</text><text x="${p.l-4}" y="${H-p.b}" text-anchor="end">0</text>`;
+  vals.forEach((v,i)=>{
+    const h=(H-p.t-p.b)*v/max, x=p.l+i*bw+bw*0.15;
+    s+=`<rect x="${x}" y="${H-p.b-h}" width="${bw*0.7}" height="${h}" fill="${color}" rx="2"><title>${labels[i]}: ${v}</title></rect>`;
+    if(v) s+=`<text x="${x+bw*0.35}" y="${H-p.b-h-2}" text-anchor="middle">${v}</text>`;
+    if(n<=14 || i%2===0) s+=`<text x="${x+bw*0.35}" y="${H-6}" text-anchor="middle">${labels[i]}</text>`;
+  });
+  return s+'</svg>';
+}
+
+function lines(series, dates, fmtY){
+  const W=320,H=150,p={l:40,r:8,t:8,b:22};
+  const all=series.flatMap(s=>s.v).filter(v=>v!=null);
+  if(!all.length) return '<span class="muted">brak danych</span>';
+  let lo=Math.min(...all), hi=Math.max(...all); if(lo===hi){lo-=1;hi+=1}
+  const pad=(hi-lo)*0.08; lo-=pad; hi+=pad;
+  const X=i=>p.l+(W-p.l-p.r)*(dates.length<2?0.5:i/(dates.length-1)), Y=v=>H-p.b-(H-p.t-p.b)*(v-lo)/(hi-lo);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="${p.l}" y1="${H-p.b}" x2="${W-p.r}" y2="${H-p.b}" stroke="#d6dbe1"/>`;
+  s+=`<text x="${p.l-4}" y="${p.t+8}" text-anchor="end">${fmtY(hi-pad)}</text><text x="${p.l-4}" y="${H-p.b}" text-anchor="end">${fmtY(lo+pad)}</text>`;
+  for(const se of series){
+    const pts=se.v.map((v,i)=>v==null?null:[X(i),Y(v)]).filter(Boolean);
+    s+=`<polyline fill="none" stroke="${se.c}" stroke-width="2" points="${pts.map(q=>q.join(',')).join(' ')}"/>`;
+    if(pts.length===1) s+=`<circle cx="${pts[0][0]}" cy="${pts[0][1]}" r="3" fill="${se.c}"/>`;
+  }
+  s+=`<text x="${p.l}" y="${H-6}" text-anchor="start">${dates[0].slice(2)}</text><text x="${W-p.r}" y="${H-6}" text-anchor="end">${dates[dates.length-1].slice(2)}</text>`;
+  return s+'</svg>';
+}
+
+function renderDetail(){
+  const i = DATA.investments.find(x=>x.id===SEL), box = $('#detail');
+  if(!i || i.status!=='ok'){ box.hidden=true; return; }
+  box.hidden=false;
+  const a=i.available, b=i.available_by_size, s=i.sold;
+  const card=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
+  const sz=(k,l)=>card(`${fmt(b[k].avg_ppm2)} zł/m²`, `${l}: ${b[k].count} szt. dostępnych · sprzedanych ${s.by_size[k].count}${s.by_size[k].avg_ppm2?` (śr. ${fmt(s.by_size[k].avg_ppm2)} zł/m²)`:''}`);
+  const mo=i.monthly.slice(-12);
+  box.innerHTML = `<h2>${i.name} <span class="muted small">· ${i.developer||''} · dane od ${i.data_since}, ostatnia migawka ${i.last_date}</span></h2>
+  <div class="cards">
+    ${card(fmt(a.count),'dostępnych lokali')}
+    ${card(fmt(i.sold_last_30d),'sprzedanych w ostatnich 30 dniach')}
+    ${card(fmt(s.count),'sprzedanych od początku danych')}
+    ${card(pln(a.avg_ppm2)+' zł/m²','średnia cena oferty (cała inwestycja)')}
+    ${card(s.avg_ppm2?pln(s.avg_ppm2)+' zł/m²':'–','średnia cena sprzedanych')}
+  </div>
+  <div class="cards">${sz('small','małe ≤35 m²')}${sz('medium','średnie 35–55 m²')}${sz('large','duże >55 m²')}</div>
+  ${i.warnings.length?`<p class="warn small">⚠ ${i.warnings.join(' ')}</p>`:''}
+  <div class="charts">
+    <div><h3>Sprzedaż w miesiącach (szt.)</h3>${mo.length?bars(mo.map(m=>m.sold),mo.map(m=>mlabel(m.month)),'#2f7de1'):'<span class="muted">brak historii sprzedaży</span>'}</div>
+    <div><h3>Średnia cena oferty (zł/m²)</h3>${lines([{v:i.history.map(h=>h.avg_ppm2),c:'#1f5fbf'}],i.history.map(h=>h.date),v=>fmt(Math.round(v/100)*100))}</div>
+    <div><h3>Liczba dostępnych lokali</h3>${lines([{v:i.history.map(h=>h.available),c:'#d9822b'}],i.history.map(h=>h.date),v=>fmt(Math.round(v)))}</div>
+  </div>`;
+  box.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+function renderHeat(){
+  const ok = DATA.investments.filter(i=>i.status==='ok');
+  const months = [...new Set(ok.flatMap(i=>i.monthly.map(m=>m.month)))].sort().slice(-13);
+  if(!months.length){ $('#heat').innerHTML='<tr><td class="muted">Brak jeszcze danych o sprzedaży.</td></tr>'; return; }
+  let max=1; for(const i of ok) for(const m of i.monthly) max=Math.max(max,m.sold);
+  let h='<thead><tr><th>Inwestycja</th>'+months.map(m=>`<th>${mlabel(m)}</th>`).join('')+'<th>Razem</th></tr></thead><tbody>';
+  for(const i of ok){
+    const map=Object.fromEntries(i.monthly.map(m=>[m.month,m.sold]));
+    let tot=0;
+    h+=`<tr class="${i.own?'own':''}"><td>${i.name}</td>`+months.map(m=>{
+      const first = i.data_since.slice(0,7);
+      if(m<first) return '<td class="muted">·</td>';
+      const v=map[m]||0; tot+=v;
+      return `<td style="background:rgba(47,125,225,${(v/max*0.55).toFixed(2)})">${v||''}</td>`;
+    }).join('')+`<td><b>${tot}</b></td></tr>`;
+  }
+  $('#heat').innerHTML = h+'</tbody>';
+}
+
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  DATA=d;
+  const t=new Date(d.generated_at);
+  $('#meta').textContent = `Ostatnia aktualizacja: ${t.toLocaleString('pl-PL',{dateStyle:'long',timeStyle:'short'})} · odświeżanie: wtorek i czwartek · ${d.investments.length} inwestycji (nasze podświetlone)`;
+  renderTable(); renderHeat();
+}).catch(e=>{ $('#err').hidden=false; $('#err').textContent='Nie udało się wczytać danych: '+e; $('#meta').textContent=''; });
+</script>
+</body>
+</html>
