@@ -1,25 +1,6 @@
-31426 Ceny ofertowe mieszkań Hanza Grupa Inwestycyjna Sp. z o.o. | None | 2026-04-23T13:53:15Z
-31427 Ceny ofertowe mieszkań dewelopera MTBS w Gostyninie Sp. z o.o. w 2026r. | None | 2026-04-23T14:17:58Z
-31428 Ceny ofertowe nieruchomości dewelopera Maison Sp. z o.o. w 2026r. | None | 2026-04-23T14:25:07Z
-31429 Ceny ofertowe mieszkań dewelopera AMD DEVELOPMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ | None | 2026-04-23T14:35:17Z
-31430 Ceny ofertowe mieszkań dewelopera Arutim Sp. z o.o. 24.04.2026 | None | 2026-04-24T00:06:56Z
-31431 HTTP 404
-31432 Ceny ofertowe lokali dewelopera WAWA INVESTMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ w 2026 r. | https://prostacena.pl/developer/3272c673-17f0-438e-b511-375d35a40b37/exports.xml | 2026-04-24T03:01:59Z
-31433 HTTP 404
-31434 Ceny ofertowe mieszkań dewelopera WR INVEST DOM 2 SP. Z O.O. w 2026 r. | https://wrinvestdom.pl/xml2/ceny_nieruchomosci_wrinvest_2.xml | 2026-04-24T03:04:30Z
-31435 HTTP 404
-31436 HTTP 404
-31437 HTTP 404
-31438 HTTP 404
-31439 HTTP 404
-31440 HTTP 404
-31441 HTTP 404
-31442 HTTP 404
-31443 HTTP 404
-31444 HTTP 404
-31445 HTTP 404
-31446 HTTP 404
-31447 HTTP 404
-31448 HTTP 404
-31449 HTTP 404
-31450 HTTP 404
+## institutions/6027/datasets?per_page=10 HTTP 200
+{"links": {"self": "https://api.dane.gov.pl/1.4/institutions/6027/datasets?per_page=10&sort=id&page=1"}, "jsonapi": {"version": "1.4"}, "meta": {"params": {"per_page": "10", "sort": "id"}, "server_time": "2026-12-09T12:46:25Z", "language": "pl", "count": 2, "relative_uri": "/1.4/institutions/6027/datasets?per_page=10", "aggregations": {}, "path": "/1.4/institutions/6027/datasets"}, "data": [{"id": "20751", "links": {"self": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta"}, "type": "dataset", "attributes": {"url": "https://imperialriverpark.pl/", "regions": [{"hierarchy_label": "Polska", "region_id": "85633723", "name": "Polska"}], "supplements": [], "source": {"last_import_timestamp": null, "url": null, "type": null, "title": null, "update_frequency": "[]"}, "views_count": 11, "license_name": "CC0 1.0", "license_condition_personal_data": null, "image_alt": "", "license_condition_timestamp": null, "is_promoted": false, "license_condition_default_cc40": false, "likes_count": 0, "has_high_value_data_from_ec_list": false, "license_condition_db_or_copyrighted": "", "has_research_data": false, "license_condition_custom_description": "", "license_description": "", "has_high_value_data": true, "title": "Ceny ofertowe Imperial Capital River Park I Prosta Sp\u00f3\u0142ka Akcyjna", "downloads_count": 356, "category": {"id": null, "title": "[]"}, "has_dynamic_data": false, "keywords": ["deweloper Imperial Capital"], "license_condition_original": null, "categories": [{"id": "145", "title": "Gospodarka i finanse", "code": "ECON"}], "formats": ["xlsx"], "visualization_types": [], "types": ["file"], "is_liked_by_current_user": false, "modified": "2025-12-16T15:19:55Z", "image_url": "", "slug": "ceny-ofertowe-imperial-capital-river-park-i
+REL "relationships": {"showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta/showcases"}, "meta": {"count": 0}}, "institution": {"links": {"related": "https://api.dane.gov.pl/1.4/institutions/6027,imperial-capital-river-park-i-prosta-spolka-akcyjn"}, "data": {"id": "6027", "type": "institution"}}, "resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta/resources"}, "meta": {"count": 134}}}}, {"id": "31866", "links": {"self": "https://api.dane.gov.pl/1.4/datasets/31866,ceny-ofertowe-mieszkan-dewelopera-imperial-capital-spoka-z-ograniczona-odpowiedzia
+## datasets?q=imperial%20capital%20river&per_page=10&sort=-modified HTTP 200
+{"links": {"self": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=1", "last": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=20", "next": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=2"}, "jsonapi": {"version": "1.4"}, "meta": {"path": "/1.4/datasets", "language": "pl", "aggregations": {}, "relative_uri": "/1.4/datasets?q=imperial%20capital%20river&per_page=10&sort=-modified", "count": 198, "server_time": "2026-12-09T12:46:26Z", "params": {"q": "imperial capital river", "per_page": "10", "sort": "-modified"}}, "data": [{"attributes": {"license_name": "CC0 1.0", "has_high_value_data_from_ec_list": false, "license_condition_personal_data": null, "categories": [{"code": "ECON", "id": "145", "title": "Gospodarka i finanse"}], "license_condition_db_or_copyrighted": null, "image_alt": "", "created": "2026-10-23T06:20:28Z", "openness_scores": [3], "notes": "Dzienny wykaz cen ofertowych mieszka\u0144 i miejsc parkingowych w inwestycji Kili\u0144skiego 11.", "category": {"id": null, "title": "[]"}, "regions": [{"region_id": "85633723", "hierarchy_label": "Polska", "name": "Polska"}], "title": "Ceny ofertowe mieszka\u0144 <mark>Capital</mark> Towers Residence \u2013 Kili\u0144skiego 11</mark>", "license_chosen": null, "resource_modified": "2026-12-08T04:23:52Z", "supplements": [], "visualization_types": [], "likes_count": 0, "license_condition_timestamp": null, "license_condition_custom_description": "", "modified": "2026-12-08T04:23:49Z", "license_condition_default_cc40": false, "source": {"type": "xml", "last_import_timestamp": "2026-12-08T04:23:43Z", "title": "Capital Towers Residence Sp\u00f3\u0142ka z ograniczon\u0105 o
+REL "relationships": {"resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/42343,ceny-ofertowe-mieszkan-dewelopera-capital-towers-residence-kilinskiego/resources"}, "meta": {"count": 49}}, "showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/42343,ceny-ofertowe-mieszkan-dewelopera-capital-towers-residence-kilinskiego/showcases"}, "meta": {"count": 0}}, "institution": {"links": {"related": "https://api.dane.gov.pl/1.4/institutions/2927,capital-towers-residence-spolka-z-ograniczona-odpo"}, "data": {"type": "institution", "id": "2927"}}}}, {"attributes": {"license_name": "CC0 1.0", "has_high_value_data_from_ec_list": false, "license_condition_personal_data": 
