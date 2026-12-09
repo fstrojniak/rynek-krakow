@@ -1,23 +1,15 @@
-## dd 2026-03-12 438
-76 małopolskie | krakowski | kraków | kraków | marii orwid | 1 | 30-663 | osiedle przy wielickiej_1_1_a
-52 apartamenty park matecznego_2_2_h
-47 małopolskie | krakowski | kraków | kraków | prandoty | 10e | 31-435 | 29. aleja_2_2_c
-37 małopolskie | krakowski | kraków | kraków | prandoty | 10f | 31-435 | 29. aleja_2_1_e
-35 małopolskie | krakowski | kraków | kraków | rydlówka | 5a | 30-363 | apartamenty park matecznego_1_3_d
-34 małopolskie | krakowski | kraków | kraków | rydlówka | 5f | 30-363 | apartamenty park matecznego_2_1_f
-27 apartamenty park matecznego_2_2_i
-26 małopolskie | krakowski | kraków | kraków | rydlówka | 5d | 30-363 | apartamenty park matecznego_1_2_b
-19 małopolskie | krakowski | kraków | kraków | malborska | 145 | 30-624 | osiedle przy malborskiej_2_1_b
-18 małopolskie | krakowski | kraków | kraków | rydlówka | 5c | 30-363 | apartamenty park matecznego_1_2_c
-15 małopolskie | krakowski | kraków | kraków | rydlówka | 5b | 30-363 | apartamenty park matecznego_1_3_e
-13 małopolskie | krakowski | kraków | kraków | rydlówka | 5g | 30-363 | apartamenty park matecznego_2_1_g
-9 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 65 | 31-234 | górka narodowa_5_1_b
-7 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 65 | 31-234 | górka narodowa_5_1_a
-6 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 69 | 31-234 | górka narodowa_5_3_f
-5 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | górka narodowa_5_2_c
-4 małopolskie | krakowski | kraków | kraków | rydlówka | 5e | 30-363 | apartamenty park matecznego_1_1_a
-3 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 69 | 31-234 | górka narodowa_5_3_e
-2 małopolskie | krakowski | kraków | kraków | białoruska | 69 | 30-638 | osiedle przy malborskiej_1_1_a
-1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 74 | 31-234 | górka narodowa_3_3_f
-1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 72 | 31-234 | górka narodowa_3_3_e
-1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | górka narodowa_5_2_d
+## dd 2026-12-03 515
+230 50.100423 | 19.972170
+91 50.011451 | 20.004673
+67 małopolskie | krakowski | kraków | kraków | marii orwid | 1 | 30-663 | 50.011451 | 20.004673
+32 50.036877 | 19.937430
+20 małopolskie | krakowski | kraków | kraków | rydlówka | 5f | 30-363 | 50.036877 | 19.937430
+15 małopolskie | krakowski | kraków | kraków | rydlówka | 5a | 30-363 | 50.036877 | 19.937430
+15 małopolskie | krakowski | kraków | kraków | rydlówka | 5d | 30-363 | 50.036877 | 19.937430
+14 małopolskie | krakowski | kraków | kraków | rydlówka | 5b | 30-363 | 50.036877 | 19.937430
+11 małopolskie | krakowski | kraków | kraków | rydlówka | 5c | 30-363 | 50.036877 | 19.937430
+6 małopolskie | krakowski | kraków | kraków | malborska | 145 | 30-624 | 50.020501 | 19.962384
+6 małopolskie | krakowski | kraków | kraków | prandoty | 10f | 31-435 | 50.078984 | 19.950802
+4 małopolskie | krakowski | kraków | kraków | rydlówka | 5e | 30-363 | 50.036877 | 19.937430
+2 małopolskie | krakowski | kraków | kraków | rydlówka | 5g | 30-363 | 50.036877 | 19.937430
+2 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | 50.101250 | 19.954413
