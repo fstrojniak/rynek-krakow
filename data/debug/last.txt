@@ -1,16 +1,25 @@
-## develia-sa 2026-12-08 739
-267 centralna vita gen. romualda traugutta 45 wrocław
-140 południe vita gen. romualda traugutta 45 wrocław
-94 żywiecka vita gen. romualda traugutta 45 wrocław
-56 letnicka vita gen. romualda traugutta 45 wrocław
-35 żabiniec vita gen. romualda traugutta 45 wrocław
-34 trzcinowa vita gen. romualda traugutta 45 wrocław
-34 aroniowa vita gen. romualda traugutta 45 wrocław
-27 kopernika 71 gen. romualda traugutta 45 wrocław
-16 jesionowa vita gen. romualda traugutta 45 wrocław
-14 aleje praskie gen. romualda traugutta 45 wrocław
-7 słoneczne miasteczko gen. romualda traugutta 45 wrocław
-6 traugutta vita gen. romualda traugutta 45 wrocław
-4 zamojska vita gen. romualda traugutta 45 wrocław
-4 unii lubelskiej vita gen. romualda traugutta 45 wrocław
-1 bochenka vita gen. romualda traugutta 45 wrocław
+### City
+11372 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11383 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCF w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11381 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCH w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11377 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCE w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11376 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCC w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11375 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCD w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11379 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCI w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11378 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCG w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11384 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCJ w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11374 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCB w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+11373 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCA w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
+19458 Ceny ofertowe mieszkań dewelopera MM CITY INVEST | https://jakubikpremiumspa.pl/wp-content/uploads/xls-xml/cennik.xml
+32460 Ceny ofertowe dewelopera MDG INVEST DEVELOPMENT (Nowiak City). | https://mdginvest.pl/wp-content/uploads/public_data/1181988339/dataset.xml
+6939 Ceny ofertowe mieszkań dewelopera City Development Group w 2025 r. | 
+42601 Ceny ofertowe mieszkań dewelopera City Development GF w 2026 r. | 
+22368 Ceny ofertowe mieszkań dewelopera City Development Group w 2026 r. | 
+42682 Ceny ofertowe mieszkań dewelopera CITY DEVELOPMENT GF w 2026 r. | https://citydevelopment.pl/wp-content/uploads/dane-gov/hcp/hcp-feed.xml
+9162 Ceny ofertowe mieszkań dewelopera Silver City Sp. z o.o. w 2025 r | 
+5934 Ceny ofertowe mieszkań dewelopera Helvetia City sp. z o.o. w 2025 r. | https://helvetia-panel.azurewebsites.net/api/reports/daneGov/kTOvQJ7OqvczoPaJbLBE8RDcSDbAGJqX7zEKmka6fgr6n98Qrl-iacOd08JeHpG7/data-source.xml
+22184 Ceny ofertowe mieszkań dewelopera Helvetia City sp. z o.o. w 2026 r. | https://helvetia-panel.azurewebsites.net/api/reports/daneGov/kTOvQJ7OqvczoPaJbLBE8RDcSDbAGJqX7zEKmka6fgr6n98Qrl-iacOd08JeHpG7/data-source.xml
+### Vibe
+### Myśliwska
+32176 Ceny mieszkań - Apartamenty Myśliwska | https://www.mysliwskaapartamenty.pl/wp-content/uploads/cennik_inwestycji_neotrop_spolka_z_ograniczona_odpowiedzialnoscia.xml
+30875 Ceny ofertowe mieszkań dewelopera Myśliwska 68 sp.zoo | https://rev2.start.com.pl/api/fis/v1/gov/256/otwartedane.xml
