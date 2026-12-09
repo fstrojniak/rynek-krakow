@@ -101,7 +101,7 @@
    "2025-09-10",
    "2026-12-09"
   ],
-  "todo": 66,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -214,5 +214,29 @@
     "latest_units": 123
    }
   }
+ },
+ "stawowa": {
+  "files": 233,
+  "range": [
+   "2026-04-21",
+   "2026-12-09"
+  ],
+  "todo": 34,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "imperial-stawowa": {
+    "snapshots": 34,
+    "latest_units": 1
+   }
+  }
+ },
+ "cascada": {
+  "files": 0,
+  "range": null
+ },
+ "riverpark": {
+  "files": 0,
+  "range": null
  }
 }
