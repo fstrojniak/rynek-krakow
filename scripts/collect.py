@@ -276,6 +276,14 @@ def api(path):
     i = t.find('"relationships"')
     if i >= 0: print("REL", t[i:i + 700])
 
+def ds(*ids):
+    for i in ids:
+        st, b, ct = fetch(f"https://api.dane.gov.pl/1.4/datasets/{i}", timeout=60)
+        try:
+            a = json.loads(b)["data"]["attributes"]
+            print(i, a.get("title", "")[:130], "|", (a.get("source") or {}).get("url"), "|", a.get("modified"))
+        except Exception: print(i, "HTTP", st)
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -296,6 +304,8 @@ if __name__ == "__main__":
         for k in sys.argv[2:]: raw(k)
     elif m == "api":
         for k in sys.argv[2:]: api(k)
+    elif m == "ds":
+        ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
     elif m == "search":
