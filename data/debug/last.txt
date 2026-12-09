@@ -1,42 +1,56 @@
-## riverpark 2026-04-20 https://api.dane.gov.pl/media/resources/20260420/River_Park_dane_gov_pl_20.04.26.xlsx HTTP 200 bytes 22446013
-rows 134
-0 River Park Tetmajera
-1 Segment / numer
-2 Numer mieszkania
-3 piętro
-4 liczba pomieszczeń
-5 Powierzchnia , poziom pierwszy + poziom drugi łącznie
-6 CENA brutto
-7 cena m2
-8 Stawka VAT (%)
-9 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
-10 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
-11 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
-12 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
-13 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
-14 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzedaż
-15 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
-16 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
-17 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-18 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-19 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-20 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-21 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-22 Waluta
-23 None
-24 None
-25 None
-26 None
-27 None
-28 None
-29 None
-30 None
-31 None
-32 None
-33 None
-34 None
-35 None
-['Mieszkanie', '1', '1', '0', '6', '100.26', '1483848', '14800', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
-['Mieszkanie', '3', '1', '0', '6', '100.26', '1453770', '14500', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
-['Mieszkanie', '9', '1', '0', '4', '71.23', '1054204', '14800', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+## cascada 2026-04-20 https://api.dane.gov.pl/media/resources/20260420/Historia-cen-mieszkan-imperial_capital_sp_z_o_o_rzaska_sp_jawna-cascada-house-id-1-2026-04-20_efb35acb.csv HTTP 200 bytes 216123
+rows 393
+0 Id nieruchomości
+1 Nazwa dewelopera
+2 Nr KRS
+3 Nr wpisu do CEiDG
+4 Nr NIP
+5 Nr REGON
+6 Nr telefonu
+7 Adres poczty elektronicznej
+8 Nr faxu
+9 Adres strony internetowej dewelopera
+10 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+11 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera 
+12 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+13 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+14 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+15 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+16 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+17 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+18 Nazwa inwestycji
+19 Adres strony internetowej inwestycji
+20 Województwo adresu lokalu w którym prowadzona jest sprzedaż
+21 Powiat adresu lokalu w którym prowadzona jest sprzedaż
+22 Gmina adresu lokalu w którym prowadzona jest sprzedaż
+23 Miejscowość adresu lokalu w którym prowadzona jest sprzedaż
+24 Ulica adresu lokalu w którym prowadzona jest sprzedaż
+25 Nr nieruchomości adresu lokalu w którym prowadzona jest sprzedaż
+26 Nr lokalu adresu lokalu w którym prowadzona jest sprzedaż
+27 Kod pocztowy adresu lokalu w którym prowadzona jest sprzedaż
+28 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+30 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+31 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+32 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+33 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+34 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+35 Rodzaj nieruchomości: lokal mieszkalny dom jednorodzinny
+36 Nr nieruchomości nadany przez dewelopera
+37 Powierzchnia
+38 Piętro nieruchomości
+39 Liczba pokoi
+40 Stawka VAT (%)
+41 Waluta
+42 Cena za m2 nieruchomości
+43 Data od której obowiązuje cena za m2 nieruchomości
+44 Cena nieruchomości
+45 Data od której obowiązuje cena nieruchomości
+46 Adres strony internetowej pod którym dostępny jest prospekt informacyjny
+47 Inne świadczenia pieniężne
+['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.25', '0', '4', '8', 'PLN', '12300.00', '2025-09-02 00:00', '851775.00', '2025-09-02 00:00', 'https://imperialcascada.pl/wp-', 'X']
+['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.25', '0', '4', '8', 'PLN', '11800.00', '2025-09-02 10:00', '817150.00', '2025-09-02 10:00', 'https://imperialcascada.pl/wp-', 'X']
+['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.49', '0', '4', '8', 'PLN', '12300.00', '2025-10-28 16:47', '854727.00', '2025-10-28 16:47', 'https://imperialcascada.pl/wp-', 'X']
+unikalne id nieruchomości 164
+unikalne nr nieruchomości nadany przez  164
 parsed units: 0
