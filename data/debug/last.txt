@@ -1,13 +1,23 @@
-2025-09-03 rows 410 parsed 124 DDKW_Ceny_ofertowe_mieszkan_2025_09_03.xlsx
-2025-10-11 rows 1327 parsed 560 DDKW_Ceny_ofertowe_mieszkan_2025_10_11.xlsx
-2025-11-18 rows 1165 parsed 494 DDKW_Ceny%20ofertowe%20mieszkan_2025%2011%2018.xlsx
-2025-12-26 rows 1006 parsed 435 DDKW_Ceny%20ofertowe%20mieszkan_2025%2012%2026.xlsx
-2026-02-02 rows 907 parsed 390 DDKW_Ceny_ofertowe_mieszkan_2026_02_02.xlsx
-2026-03-12 rows 1038 parsed 438 DDKW_Ceny_ofertowe_mieszkan_2026_03_12.xlsx
-2026-04-19 rows 1592 parsed 641 DDKW_Ceny_ofertowe_mieszkan_2026_04_19.xlsx
-2026-05-27 rows 1446 parsed 589 DDKW_Ceny_ofertowe_mieszkan_2026_05_27.xlsx
-2026-07-04 rows 1278 parsed 510 DDKW_Ceny_ofertowe_mieszkan_2026_07_04.xlsx
-2026-08-11 rows 1174 parsed 461 DDKW_Ceny_ofertowe_mieszkan_2026_08_11.xlsx
-2026-09-18 rows 1599 parsed 625 DDKW_Ceny_ofertowe_mieszkan_2026_09_18.xlsx
-2026-10-26 rows 1446 parsed 554 DDKW_Ceny_ofertowe_mieszkan_2026_10_26.xlsx
-2026-12-03 rows 1335 parsed 515 DDKW_Ceny_ofertowe_mieszkan_2026_12_03.xlsx
+## dd 2026-03-12 438
+76 małopolskie | krakowski | kraków | kraków | marii orwid | 1 | 30-663 | osiedle przy wielickiej_1_1_a
+52 apartamenty park matecznego_2_2_h
+47 małopolskie | krakowski | kraków | kraków | prandoty | 10e | 31-435 | 29. aleja_2_2_c
+37 małopolskie | krakowski | kraków | kraków | prandoty | 10f | 31-435 | 29. aleja_2_1_e
+35 małopolskie | krakowski | kraków | kraków | rydlówka | 5a | 30-363 | apartamenty park matecznego_1_3_d
+34 małopolskie | krakowski | kraków | kraków | rydlówka | 5f | 30-363 | apartamenty park matecznego_2_1_f
+27 apartamenty park matecznego_2_2_i
+26 małopolskie | krakowski | kraków | kraków | rydlówka | 5d | 30-363 | apartamenty park matecznego_1_2_b
+19 małopolskie | krakowski | kraków | kraków | malborska | 145 | 30-624 | osiedle przy malborskiej_2_1_b
+18 małopolskie | krakowski | kraków | kraków | rydlówka | 5c | 30-363 | apartamenty park matecznego_1_2_c
+15 małopolskie | krakowski | kraków | kraków | rydlówka | 5b | 30-363 | apartamenty park matecznego_1_3_e
+13 małopolskie | krakowski | kraków | kraków | rydlówka | 5g | 30-363 | apartamenty park matecznego_2_1_g
+9 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 65 | 31-234 | górka narodowa_5_1_b
+7 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 65 | 31-234 | górka narodowa_5_1_a
+6 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 69 | 31-234 | górka narodowa_5_3_f
+5 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | górka narodowa_5_2_c
+4 małopolskie | krakowski | kraków | kraków | rydlówka | 5e | 30-363 | apartamenty park matecznego_1_1_a
+3 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 69 | 31-234 | górka narodowa_5_3_e
+2 małopolskie | krakowski | kraków | kraków | białoruska | 69 | 30-638 | osiedle przy malborskiej_1_1_a
+1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 74 | 31-234 | górka narodowa_3_3_f
+1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 72 | 31-234 | górka narodowa_3_3_e
+1 małopolskie | krakowski | kraków | kraków | papierni prądnickich | 67 | 31-234 | górka narodowa_5_2_d
