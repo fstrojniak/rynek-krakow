@@ -126,6 +126,8 @@ def build_investment(inv):
         m["count"] += 1
         m["area"] += u[0]
         m["value"] += u[0] * u[1]
+    for h in history:
+        h["sold_cum"] = sum(1 for d, _ in ledger if d <= h["date"])
     su = [u for _, u in ledger]
     res["sold"] = {**stats(su), "by_size": by_bucket(su), "added_to_offer": added_total, "returned_to_offer": returned_total}
     cutoff = date.fromisoformat(last).toordinal() - 30
