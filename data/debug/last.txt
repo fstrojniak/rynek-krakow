@@ -1,3 +1,42 @@
-## resources/928500 HTTP 200
-{"links": {"self": "http://api.dane.gov.pl/1.4/resources/928500"}, "jsonapi": {"version": "1.4"}, "meta": {"path": "/1.4/resources/928500", "language": "pl", "relative_uri": "/1.4/resources/928500", "server_time": "2026-12-09T12:28:41Z", "params": {}}, "data": {"attributes": {"has_high_value_data_from_ec_list": false, "description": "<p style=\"margin-left:0cm; margin-right:0cm;\">Dane dotycz\u0105ce cen ofertowych mieszka\u0144 dewelopera\u00a0\u00a0Imperial Capital River Park I Prosta Sp\u00f3\u0142ka Akcyjna udost\u0119pnione zgodnie z art. 19b. ust. 1 Ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695).</p>", "jsonld_file_size": null, "created": "2025-12-16T15:19:54Z", "is_chart_creation_blocked": false, "category": null, "regions": [{"is_additional": false, "region_id": "85633723", "hierarchy_label": "Polska", "name": "Polska"}], "openness_score": 2, "file_url": "https://api.dane.gov.pl/media/resources/20251216/River_Park_dane_gov_pl_16.12..25.xlsx", "title": "Ceny ofertowe Imperial Capital River Park I Prosta Sp\u00f3\u0142ka Akcyjna", "special_signs": [{"symbol": "X", "description": "Wype\u0142nienie pozycji jest niemo\u017cliwe lub niecelowe.", "name": "Iks"}], "supplements": [], "visualization_types": [], "modified": "2025-12-16T15:19:54Z", "jsonld_file_url": null, "data_date": "2025-12-16", "csv_file_url": null, "has_research_data": false, "jsonld_download_url": null, "has_dynamic_data": false, "download_url": "https://api.dane.gov.pl/resources/928500,ceny-ofertowe-imperial-capital-river-park-i-prosta-spoka-akcyjna/file", "views_count": 12, "contains_protected_data": false, "verified": "2025-12-16T15:20:19Z", "csv_download_url": null, "has_high_v
-REL "relationships": {"dataset": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta"}, "data": {"type": "dataset", "id": "20751"}}, "institution": {"links": {"related": "https://api.dane.gov.pl/1.4/institutions/6027,imperial-capital-river-park-i-prosta-spolka-akcyjn"}, "data": {"type": "institution", "id": "6027"}}}}}
+## riverpark 2026-04-20 https://api.dane.gov.pl/media/resources/20260420/River_Park_dane_gov_pl_20.04.26.xlsx HTTP 200 bytes 22446013
+rows 134
+0 River Park Tetmajera
+1 Segment / numer
+2 Numer mieszkania
+3 piętro
+4 liczba pomieszczeń
+5 Powierzchnia , poziom pierwszy + poziom drugi łącznie
+6 CENA brutto
+7 cena m2
+8 Stawka VAT (%)
+9 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
+10 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
+11 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
+12 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
+13 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
+14 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzedaż
+15 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
+16 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
+17 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+18 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+19 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+20 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+21 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+22 Waluta
+23 None
+24 None
+25 None
+26 None
+27 None
+28 None
+29 None
+30 None
+31 None
+32 None
+33 None
+34 None
+35 None
+['Mieszkanie', '1', '1', '0', '6', '100.26', '1483848', '14800', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+['Mieszkanie', '3', '1', '0', '6', '100.26', '1453770', '14500', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+['Mieszkanie', '9', '1', '0', '4', '71.23', '1054204', '14800', '8', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Truszkowskiego', 'PLN', 'chrome-extension://efaidnbmnnn', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
+parsed units: 0
