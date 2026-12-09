@@ -1,56 +1,21 @@
-## cascada 2026-04-20 https://api.dane.gov.pl/media/resources/20260420/Historia-cen-mieszkan-imperial_capital_sp_z_o_o_rzaska_sp_jawna-cascada-house-id-1-2026-04-20_efb35acb.csv HTTP 200 bytes 216123
-rows 393
-0 Id nieruchomości
-1 Nazwa dewelopera
-2 Nr KRS
-3 Nr wpisu do CEiDG
-4 Nr NIP
-5 Nr REGON
-6 Nr telefonu
-7 Adres poczty elektronicznej
-8 Nr faxu
-9 Adres strony internetowej dewelopera
-10 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-11 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera 
-12 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-13 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-14 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-15 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-16 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-17 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-18 Nazwa inwestycji
-19 Adres strony internetowej inwestycji
-20 Województwo adresu lokalu w którym prowadzona jest sprzedaż
-21 Powiat adresu lokalu w którym prowadzona jest sprzedaż
-22 Gmina adresu lokalu w którym prowadzona jest sprzedaż
-23 Miejscowość adresu lokalu w którym prowadzona jest sprzedaż
-24 Ulica adresu lokalu w którym prowadzona jest sprzedaż
-25 Nr nieruchomości adresu lokalu w którym prowadzona jest sprzedaż
-26 Nr lokalu adresu lokalu w którym prowadzona jest sprzedaż
-27 Kod pocztowy adresu lokalu w którym prowadzona jest sprzedaż
-28 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-29 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-30 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-31 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-32 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-33 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-34 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-35 Rodzaj nieruchomości: lokal mieszkalny dom jednorodzinny
-36 Nr nieruchomości nadany przez dewelopera
-37 Powierzchnia
-38 Piętro nieruchomości
-39 Liczba pokoi
-40 Stawka VAT (%)
-41 Waluta
-42 Cena za m2 nieruchomości
-43 Data od której obowiązuje cena za m2 nieruchomości
-44 Cena nieruchomości
-45 Data od której obowiązuje cena nieruchomości
-46 Adres strony internetowej pod którym dostępny jest prospekt informacyjny
-47 Inne świadczenia pieniężne
-['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.25', '0', '4', '8', 'PLN', '12300.00', '2025-09-02 00:00', '851775.00', '2025-09-02 00:00', 'https://imperialcascada.pl/wp-', 'X']
-['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.25', '0', '4', '8', 'PLN', '11800.00', '2025-09-02 10:00', '817150.00', '2025-09-02 10:00', 'https://imperialcascada.pl/wp-', 'X']
-['6202', 'Imperial Capital Sp. z o.o. Rz', '0001169803', 'X', '6793329412', '541555472', '+48 12 395 70 97', 'biuro@imperialcapital.pl', 'X', 'https://www.imperialcapital.pl', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'CASCADA House', 'https://imperialcascada.pl/', 'małopolskie', 'krakowski', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'krakowski', 'Zabierzów', 'Rząska', 'Piaski', '45AB', '30-199', 'Mieszkanie', '1_1', '69.49', '0', '4', '8', 'PLN', '12300.00', '2025-10-28 16:47', '854727.00', '2025-10-28 16:47', 'https://imperialcascada.pl/wp-', 'X']
-unikalne id nieruchomości 164
-unikalne nr nieruchomości nadany przez  164
-parsed units: 0
+31405 Ceny ofertowe mieszkań dewelopera LUKPOL Łukasz Ćwil w 2026 r. | https://lukpol.nextnest.pl/wp-content/uploads/autodeweloper/ceny-ofertowe-lukpol-lukasz-cwil.xml | 2026-04-23T10:19:33Z
+31406 Ceny ofertowe mieszkań dewelopera Forest Home Development Sp. z o.o. w 2026 r. | https://foresthome.nextnest.pl/wp-content/uploads/autodeweloper/ceny-ofertowe-forest-home-development-sp-z-oo.xml | 2026-04-23T10:26:31Z
+31407 Ceny ofertowe mieszkań dewelopera SPRAVIA - JELENIOGÓRSKA SP Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Jeleniogorska.xml | 2026-04-23T10:33:56Z
+31408 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIA RZĄSKA SPÓŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/ed106b8a-f63e-4811-b45e-1260064f4809/prices.xml | 2026-04-23T11:17:40Z
+31409 zbiór danych dotyczących inwestycji Oaza Opatkowice | None | 2026-04-23T11:18:05Z
+31410 Winogronowa | None | 2026-04-23T11:22:29Z
+31411 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ QUADRA I SPOŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/5a65fa19-e071-4142-aba2-524aea04e36b/prices.xml | 2026-04-23T11:28:17Z
+31412 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ LA VIE SPÓŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml | 2026-04-23T11:33:09Z
+31413 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL KOBI HOUSE II PROSTA SPÓŁKA AKCYJNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/a821e628-8b7d-4260-b3dc-5594fca4fb19/prices.xml | 2026-04-23T11:42:34Z
+31414 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ KOBI HOUSE SPÓŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/4e7f60ef-1b58-401d-adb8-4231437644d4/prices.xml | 2026-04-23T11:46:20Z
+31415 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL LOOK UP HOUSE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/8692c533-be70-493c-a895-bc49e0d83bf8/prices.xml | 2026-04-23T11:51:11Z
+31416 Ceny ofertowe mieszkań dewelopera Imperial Capital Sp. z o.o. Residence Stawowa V sp.J w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/6aed269e-af17-48c6-8e4b-bc68ba9c8f02/prices.xml | 2026-04-23T11:54:21Z
+31417 Ceny ofertowe mieszkań dewelopera BMPINVEST w 2026 r. | https://bmpinvest.pl/wp-content/uploads/price-exports/datasets.xml | 2026-04-23T11:57:05Z
+31418 Ceny ofertowe mieszkań dewelopera ALEJAWOLNOSCI.PL GÓRALCZYK SPÓŁKA KOMANDYTOWA w inwestycji Wadowice Park. | https://wadowicepark.pl/wp-content/uploads/wadowice-park/dataset.xml | 2026-04-23T11:59:32Z
+31419 Ceny ofertowe mieszkań dewelopera  OSTASIEWICZ DEVELOPMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ w 2026 r. | None | 2026-04-23T12:33:33Z
+31420 Ceny ofertowe mieszkań dewelopera ALLY GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SP. KOMANDYTOWA w 2026 r. | https://www.allygroup.pl/wp-content/uploads/ceny-mieszkan/datasets/latest-v2.xml | 2026-04-23T12:44:07Z
+31421 Ceny ofertowe mieszkań dewelopera Galadeweloper II Sp. z o. o.  dotyczące inwestycji Urzecze Góra Kalwaria | https://galadeweloper.pl/rcm/GALADEWELOPER.xml | 2026-04-23T12:51:07Z
+31422 Ceny ofertowe mieszkań - Inwestycja Cypryjska - dewelopera Red Forest Development sp. z o.o. w 2026r. | None | 2026-04-23T13:24:27Z
+31423 Ceny ofertowe mieszkań dewelopera Fasterm Dom w 2026r. | None | 2026-04-23T13:37:21Z
+31424 Ceny ofertowe inwestycji Sierakowskiego 1 i Sierakowskiego 3 deweloper Port Praski w Warszawie | None | 2026-04-23T13:42:16Z
+31425 Ceny ofertowe inwestycji Okrzei 8 Port Praski w Warszawie | None | 2026-04-23T13:43:12Z
