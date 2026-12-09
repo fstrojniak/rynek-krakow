@@ -222,6 +222,18 @@ def debug(key):
     for r in rows[1:3]: print([str(c)[:40] for c in r])
     print("parsed units:", len(units_from_table(rows)))
 
+def peek(key, day):
+    files = list_files(CFG["sources"][key])
+    d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
+    st, b, _ = fetch(url, timeout=180)
+    print("##", key, d, url, "HTTP", st, "bytes", len(b) if b else 0)
+    if not b: return
+    rows = read_rows(b, url)
+    print("rows", len(rows))
+    for i, h in enumerate(rows[0] if rows else []): print(i, str(h)[:120])
+    for r in rows[1:3]: print([str(c)[:30] for c in r])
+    print("parsed units:", len(units_from_table(rows)))
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -234,6 +246,8 @@ if __name__ == "__main__":
     m = sys.argv[1] if len(sys.argv) > 1 else "run"
     if m == "debug":
         for k in sys.argv[2:]: debug(k)
+    elif m == "peek":
+        peek(sys.argv[2], sys.argv[3])
     elif m == "search":
         for q in sys.argv[2:]: print("###", q); search(q)
     else:
