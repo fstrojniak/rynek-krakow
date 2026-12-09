@@ -101,7 +101,7 @@
    "2025-09-10",
    "2026-12-09"
   ],
-  "todo": 0,
+  "todo": 66,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -110,8 +110,8 @@
     "latest_units": 200
    },
    "skanska-mazowiecka": {
-    "snapshots": 0,
-    "latest_units": 0
+    "snapshots": 66,
+    "latest_units": 167
    }
   }
  },
