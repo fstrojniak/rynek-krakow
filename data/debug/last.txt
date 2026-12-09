@@ -1,6 +1,54 @@
-## institutions/6027/datasets?per_page=10 HTTP 200
-{"links": {"self": "https://api.dane.gov.pl/1.4/institutions/6027/datasets?per_page=10&sort=id&page=1"}, "jsonapi": {"version": "1.4"}, "meta": {"params": {"per_page": "10", "sort": "id"}, "server_time": "2026-12-09T12:46:25Z", "language": "pl", "count": 2, "relative_uri": "/1.4/institutions/6027/datasets?per_page=10", "aggregations": {}, "path": "/1.4/institutions/6027/datasets"}, "data": [{"id": "20751", "links": {"self": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta"}, "type": "dataset", "attributes": {"url": "https://imperialriverpark.pl/", "regions": [{"hierarchy_label": "Polska", "region_id": "85633723", "name": "Polska"}], "supplements": [], "source": {"last_import_timestamp": null, "url": null, "type": null, "title": null, "update_frequency": "[]"}, "views_count": 11, "license_name": "CC0 1.0", "license_condition_personal_data": null, "image_alt": "", "license_condition_timestamp": null, "is_promoted": false, "license_condition_default_cc40": false, "likes_count": 0, "has_high_value_data_from_ec_list": false, "license_condition_db_or_copyrighted": "", "has_research_data": false, "license_condition_custom_description": "", "license_description": "", "has_high_value_data": true, "title": "Ceny ofertowe Imperial Capital River Park I Prosta Sp\u00f3\u0142ka Akcyjna", "downloads_count": 356, "category": {"id": null, "title": "[]"}, "has_dynamic_data": false, "keywords": ["deweloper Imperial Capital"], "license_condition_original": null, "categories": [{"id": "145", "title": "Gospodarka i finanse", "code": "ECON"}], "formats": ["xlsx"], "visualization_types": [], "types": ["file"], "is_liked_by_current_user": false, "modified": "2025-12-16T15:19:55Z", "image_url": "", "slug": "ceny-ofertowe-imperial-capital-river-park-i
-REL "relationships": {"showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta/showcases"}, "meta": {"count": 0}}, "institution": {"links": {"related": "https://api.dane.gov.pl/1.4/institutions/6027,imperial-capital-river-park-i-prosta-spolka-akcyjn"}, "data": {"id": "6027", "type": "institution"}}, "resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/20751,ceny-ofertowe-imperial-capital-river-park-i-prosta/resources"}, "meta": {"count": 134}}}}, {"id": "31866", "links": {"self": "https://api.dane.gov.pl/1.4/datasets/31866,ceny-ofertowe-mieszkan-dewelopera-imperial-capital-spoka-z-ograniczona-odpowiedzia
-## datasets?q=imperial%20capital%20river&per_page=10&sort=-modified HTTP 200
-{"links": {"self": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=1", "last": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=20", "next": "https://api.dane.gov.pl/1.4/datasets?per_page=10&q=imperial%20capital%20river&sort=-modified&page=2"}, "jsonapi": {"version": "1.4"}, "meta": {"path": "/1.4/datasets", "language": "pl", "aggregations": {}, "relative_uri": "/1.4/datasets?q=imperial%20capital%20river&per_page=10&sort=-modified", "count": 198, "server_time": "2026-12-09T12:46:26Z", "params": {"q": "imperial capital river", "per_page": "10", "sort": "-modified"}}, "data": [{"attributes": {"license_name": "CC0 1.0", "has_high_value_data_from_ec_list": false, "license_condition_personal_data": null, "categories": [{"code": "ECON", "id": "145", "title": "Gospodarka i finanse"}], "license_condition_db_or_copyrighted": null, "image_alt": "", "created": "2026-10-23T06:20:28Z", "openness_scores": [3], "notes": "Dzienny wykaz cen ofertowych mieszka\u0144 i miejsc parkingowych w inwestycji Kili\u0144skiego 11.", "category": {"id": null, "title": "[]"}, "regions": [{"region_id": "85633723", "hierarchy_label": "Polska", "name": "Polska"}], "title": "Ceny ofertowe mieszka\u0144 <mark>Capital</mark> Towers Residence \u2013 Kili\u0144skiego 11</mark>", "license_chosen": null, "resource_modified": "2026-12-08T04:23:52Z", "supplements": [], "visualization_types": [], "likes_count": 0, "license_condition_timestamp": null, "license_condition_custom_description": "", "modified": "2026-12-08T04:23:49Z", "license_condition_default_cc40": false, "source": {"type": "xml", "last_import_timestamp": "2026-12-08T04:23:43Z", "title": "Capital Towers Residence Sp\u00f3\u0142ka z ograniczon\u0105 o
-REL "relationships": {"resources": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/42343,ceny-ofertowe-mieszkan-dewelopera-capital-towers-residence-kilinskiego/resources"}, "meta": {"count": 49}}, "showcases": {"links": {"related": "https://api.dane.gov.pl/1.4/datasets/42343,ceny-ofertowe-mieszkan-dewelopera-capital-towers-residence-kilinskiego/showcases"}, "meta": {"count": 0}}, "institution": {"links": {"related": "https://api.dane.gov.pl/1.4/institutions/2927,capital-towers-residence-spolka-z-ograniczona-odpo"}, "data": {"type": "institution", "id": "2927"}}}}, {"attributes": {"license_name": "CC0 1.0", "has_high_value_data_from_ec_list": false, "license_condition_personal_data": 
+## dasta3 2026-12-01 https://dastainvest.onebutton.pl/integrations/gov-pl/transparent-pricing/dda592cf-0f5f-49d5-8fed-edb081c8fef4/prices/01-12-2026.csv HTTP 200 bytes 157254
+rows 374
+0 Firma
+1 Numer identyfikacji podatkowej (NIP)
+2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+19 Sposób kontaktu nabywcy z podmiotem obowiązanym
+20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycy
+28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwesty
+29 Rodzaj nieruchomości
+30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
+34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
+35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lo
+37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czer
+39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pomieszczenia przynależnego
+40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinne
+43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego
+44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowią
+45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonani
+46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rze
+47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia
+['Dasta Investment spółka z ogra', '6772380141', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'X', 'tel. (12) 633 29 15, biuro@das', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Dąbska', '21C', '31-572', 'X', 'X', 'lokal mieszkalny', '126', '18756.00', '2024-01-03 10:03:35', '1518673.00', '2024-01-03 10:03:35', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Dasta Investment spółka z ogra', '6772380141', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'X', 'tel. (12) 633 29 15, biuro@das', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Dąbska', '21C', '31-572', 'X', 'X', 'lokal mieszkalny', '127', '18600.00', '2026-07-29 12:08:37', '837930.00', '2026-07-29 12:08:37', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Dasta Investment spółka z ogra', '6772380141', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Lubelska', '10', '1', '30-003', 'X', 'tel. (12) 633 29 15, biuro@das', 'małopolskie', 'kraków', 'Kraków', 'Kraków', 'Dąbska', '21C', '31-572', 'X', 'X', 'lokal mieszkalny', '128', '18600.00', '2026-07-29 12:09:16', '836628.00', '2026-07-29 12:09:16', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+parsed units: 130
