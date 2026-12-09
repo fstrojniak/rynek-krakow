@@ -250,7 +250,8 @@
    "match": [
     "mazowiecka"
    ],
-   "verify": {
+   "full_list": true,
+   "external": {
     "urls": [
      "https://www.domiporta.pl/nowe/inwestycja/mazowiecka_21_krakow-krowodrza_23037"
     ],
