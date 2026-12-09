@@ -115,7 +115,8 @@
       "developer": "Semaco",
       "own": true,
       "source": "nowopark",
-      "match": []
+      "match": [],
+      "internal": true
     },
     {
       "id": "nowe-dabie",
@@ -123,7 +124,8 @@
       "developer": "Semaco",
       "own": true,
       "source": "nowedabie",
-      "match": []
+      "match": [],
+      "internal": true
     },
     {
       "id": "dasta-dabska",

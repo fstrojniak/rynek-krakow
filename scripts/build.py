@@ -7,7 +7,7 @@ Sprzedaż = lokal, który zniknął z oferty między dwoma kolejnymi snapshotami
 """
 import json, statistics
 from collections import defaultdict
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -120,6 +120,55 @@ def apply_external(inv, res, warn):
     warn.append("Plik dewelopera zawiera cały budynek (także sprzedane lokale). Dostępność i sprzedaż liczymy ze strony portalu od "
                 + (dates[0] if dates else "– (brak odczytu)") + "; średnie ceny za m² dotyczą całego cennika.")
 
+def apply_internal(inv, res, cur, warn):
+    """Własne inwestycje: sprzedaż z wewnętrznych wykazów umów (deweloperskich i rezerwacyjnych), bez danych osobowych.
+    Plik publiczny zawiera cały budynek, więc lokale z umów/rezerwacji odejmujemy od listy."""
+    f = ROOT / "data" / "internal" / "own_sales.json"
+    if not f.exists():
+        return
+    d = json.loads(f.read_text("utf-8")).get(inv["id"])
+    if not d:
+        return
+    contracts, reservations = d["contracts"], d["reservations"]
+    left = [list(u) for u in cur]
+    def take(a, p):
+        best = None
+        for k, u in enumerate(left):
+            if abs(u[0] - a) < 0.011 and (best is None or abs(u[1] - p) < abs(left[best][1] - p)):
+                best = k
+        if best is not None:
+            left.pop(best)
+    for a, p, _ in contracts + reservations:
+        take(a, p)
+    res["full_list"] = True
+    res["internal"] = True
+    res["available"] = stats(left)
+    res["available_by_size"] = by_bucket(left)
+    cu = [(c[0], c[1]) for c in contracts]
+    cu = [(a, p, a * p) for a, p in cu]
+    def agg(units):
+        return {"count": len(units), "area": round(sum(u[0] for u in units), 1), "avg_ppm2": wavg([[u[0], u[1]] for u in units])}
+    su = [[a, p] for a, p, _ in cu]
+    res["sold"] = {**agg(su), "by_size": by_bucket([[a, p, 0] for a, p in su]), "added_to_offer": 0, "returned_to_offer": 0}
+    res["reserved"] = agg([[r[0], r[1]] for r in reservations])
+    res["pum"] = d["pum"]
+    res["sold_pct_pum"] = round(100 * res["sold"]["area"] / d["pum"], 1)
+    res["reserved_pct_pum"] = round(100 * res["reserved"]["area"] / d["pum"], 1)
+    month = defaultdict(lambda: {"n": 0, "v": 0.0, "a": 0.0})
+    for a, p, m in contracts:
+        if m:
+            month[m]["n"] += 1; month[m]["v"] += a * p; month[m]["a"] += a
+    res["monthly"] = [{"month": m, "sold": v["n"], "avg_ppm2": round(v["v"] / v["a"])} for m, v in sorted(month.items())]
+    undated = sum(1 for c in contracts if not c[2])
+    cut = (date.fromisoformat(res["last_date"]) - timedelta(days=30)).isoformat()[:7]
+    res["sold_last_30d"] = sum(1 for c in contracts if c[2] and c[2] >= cut)
+    res["sold_undated"] = undated
+    res["history"] = [{"date": h["date"], "available": None, "avg_ppm2": None, "sold_cum": None} for h in res["history"]][:0]
+    res["history"].append({"date": res["last_date"], "available": res["available"]["count"], "avg_ppm2": res["available"]["avg_ppm2"], "sold_cum": res["sold"]["count"]})
+    res["avg_note"] = "Sprzedaż z wewnętrznych wykazów umów (stan z " + json.loads(f.read_text("utf-8")).get("as_of", "?") + "); oferta = plik publiczny minus lokale sprzedane i zarezerwowane."
+    warn[:] = [w for w in warn if not w.startswith("Skład oferty")]
+    warn.append("Sprzedaż i rezerwacje z wewnętrznych wykazów umów (stan z " + json.loads(f.read_text("utf-8")).get("as_of", "?") + "), nie z plików publicznych. Do aktualizacji potrzebny jest ponowny odczyt wykazów.")
+
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
     base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own"))}
@@ -187,7 +236,9 @@ def build_investment(inv):
         warn.append("Skład oferty nie zmienia się od początku danych – deweloper może nie usuwać sprzedanych lokali, więc sprzedaż może być niewidoczna.")
     if (date.today() - date.fromisoformat(last)).days > 21:
         warn.append("Dane starsze niż 3 tygodnie – deweloper mógł przestać publikować.")
-    if inv.get("full_list"):
+    if inv.get("internal"):
+        apply_internal(inv, res, cur, warn)
+    elif inv.get("full_list"):
         apply_external(inv, res, warn)
     res["warnings"] = warn
     return res
