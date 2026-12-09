@@ -256,6 +256,14 @@ def locs_at(key, day):
     print("##", key, d, len(units))
     for l, n in sorted(c.items(), key=lambda x: -x[1]): print(n, l)
 
+def scan(prefix, a, b):
+    for n in range(int(a), int(b) + 1):
+        url = prefix.replace("{n}", str(n))
+        st, body, _ = fetch(url, timeout=60)
+        t = (body or b"").decode("utf-8", "ignore")
+        titles = re.findall(r"<title><polish>(.*?)</polish>", t)
+        print(n, st, len(body or b""), [x[:110] for x in titles[:2]], flush=True)
+
 def raw(key):
     src = CFG["sources"][key]
     if src["kind"] == "catalog":
@@ -300,6 +308,8 @@ if __name__ == "__main__":
         rowcounts(sys.argv[2], sys.argv[3])
     elif m == "locs":
         locs_at(sys.argv[2], sys.argv[3])
+    elif m == "scan":
+        scan(sys.argv[2], sys.argv[3], sys.argv[4])
     elif m == "raw":
         for k in sys.argv[2:]: raw(k)
     elif m == "api":
