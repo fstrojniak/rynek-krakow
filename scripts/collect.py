@@ -72,8 +72,10 @@ def units_from_table(rows):
     area_col = None
     if ppm2 is None or price is None:
         names = [norm(h) for h in hdr]
-        if "powierzchnia" in names and "cena m2" in names and "cena" in names:
-            area_col, ppm2, price = names.index("powierzchnia"), names.index("cena m2"), names.index("cena")
+        ac = next((i for i, n in enumerate(names) if n.startswith("powierzchnia")), None)
+        pc = next((i for i, n in enumerate(names) if n in ("cena", "cena mieszkania") or n.startswith("cena mieszkania")), None)
+        if ac is not None and pc is not None and "cena m2" in names:
+            area_col, ppm2, price = ac, names.index("cena m2"), pc
             locs = [i for i, n in enumerate(names) if re.search(r"lokalizacji przedsięwzięcia|^la vie house", n)]
             typ = None
         else:
@@ -267,6 +269,10 @@ def raw(key):
             st, b, ct = fetch(f"https://api.dane.gov.pl/1.4/datasets/{ds}", timeout=90)
             print("DATASET", st); print((b or b"")[:800].decode("utf-8", "ignore"))
 
+def api(path):
+    st, b, ct = fetch("https://api.dane.gov.pl/1.4/" + path, timeout=90)
+    print("##", path, "HTTP", st); print((b or b"")[:1800].decode("utf-8", "ignore"))
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -285,6 +291,8 @@ if __name__ == "__main__":
         locs_at(sys.argv[2], sys.argv[3])
     elif m == "raw":
         for k in sys.argv[2:]: raw(k)
+    elif m == "api":
+        for k in sys.argv[2:]: api(k)
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
     elif m == "search":
