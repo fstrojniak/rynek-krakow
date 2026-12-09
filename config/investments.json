@@ -98,6 +98,27 @@
         ".csv",
         ".xlsx"
       ]
+    },
+    "stawowa": {
+      "kind": "catalog",
+      "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/6aed269e-af17-48c6-8e4b-bc68ba9c8f02/prices.xml",
+      "ext": [
+        ".csv",
+        ".xlsx"
+      ]
+    },
+    "cascada": {
+      "kind": "catalog",
+      "url": "https://imperial.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-1.xml",
+      "ext": [
+        ".csv"
+      ]
+    },
+    "riverpark": {
+      "kind": "api",
+      "datasets": [
+        928500
+      ]
     }
   },
   "investments": [
@@ -234,6 +255,30 @@
       "developer": "Trust Investment",
       "own": false,
       "source": "cyrino",
+      "match": []
+    },
+    {
+      "id": "imperial-stawowa",
+      "name": "Imperial Residence Stawowa",
+      "developer": "Imperial Capital",
+      "own": false,
+      "source": "stawowa",
+      "match": []
+    },
+    {
+      "id": "imperial-river-park",
+      "name": "Imperial River Park (Bronowice)",
+      "developer": "Imperial Capital",
+      "own": false,
+      "source": "riverpark",
+      "match": []
+    },
+    {
+      "id": "imperial-cascada",
+      "name": "Imperial Cascada House",
+      "developer": "Imperial Capital",
+      "own": false,
+      "source": "cascada",
       "match": []
     }
   ]
