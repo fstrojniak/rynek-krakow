@@ -95,25 +95,41 @@ def build_investment(inv):
         "data_since": keep[0], "last_date": last, "snapshots": len(keep), "dropped_snapshots": dropped,
         "available": stats(cur), "available_by_size": by_bucket(cur),
     }
-    sold_all, monthly = [], defaultdict(lambda: {"count": 0, "area": 0.0, "value": 0.0})
+    ledger = []          # [(data, jednostka)] sprzedaże netto (po odjęciu lokali, które wróciły do oferty)
     history = [{"date": keep[0], "available": len(snaps[keep[0]]), "avg_ppm2": wavg(snaps[keep[0]])}]
-    added_total = 0
+    added_total = returned_total = changed_steps = 0
     for a, b in zip(keep, keep[1:]):
         sold, added = diff(snaps[a], snaps[b])
-        added_total += len(added)
-        m = b[:7]
-        for u in sold:
-            monthly[m]["count"] += 1
-            monthly[m]["area"] += u[0]
-            monthly[m]["value"] += u[0] * u[1]
-        sold_all += [(b, u) for u in sold]
+        if sold or added:
+            changed_steps += 1
+        # lokal, który zniknął i w ciągu 60 dni wrócił (ta sama powierzchnia) = wycofanie/rezerwacja, nie sprzedaż
+        new_added = []
+        for u in added:
+            hit = None
+            for k in range(len(ledger) - 1, -1, -1):
+                d0, v = ledger[k]
+                if abs(v[0] - u[0]) < 0.011 and (date.fromisoformat(b) - date.fromisoformat(d0)).days <= 60:
+                    hit = k
+                    break
+            if hit is None:
+                new_added.append(u)
+            else:
+                ledger.pop(hit)
+                returned_total += 1
+        added_total += len(new_added)
+        ledger += [(b, u) for u in sold]
         history.append({"date": b, "available": len(snaps[b]), "avg_ppm2": wavg(snaps[b]),
-                        "sold": len(sold), "added": len(added)})
-    su = [u for _, u in sold_all]
-    res["sold"] = {**stats(su), "by_size": by_bucket(su), "added_to_offer": added_total}
+                        "sold": len(sold), "added": len(new_added)})
+    monthly = defaultdict(lambda: {"count": 0, "area": 0.0, "value": 0.0})
+    for d, u in ledger:
+        m = monthly[d[:7]]
+        m["count"] += 1
+        m["area"] += u[0]
+        m["value"] += u[0] * u[1]
+    su = [u for _, u in ledger]
+    res["sold"] = {**stats(su), "by_size": by_bucket(su), "added_to_offer": added_total, "returned_to_offer": returned_total}
     cutoff = date.fromisoformat(last).toordinal() - 30
-    r30 = [u for d, u in sold_all if date.fromisoformat(d).toordinal() > cutoff]
-    res["sold_last_30d"] = len(r30)
+    res["sold_last_30d"] = sum(1 for d, _ in ledger if date.fromisoformat(d).toordinal() > cutoff)
     res["monthly"] = [{"month": m, "sold": v["count"],
                        "avg_ppm2": round(v["value"] / v["area"]) if v["area"] else None}
                       for m, v in sorted(monthly.items())]
@@ -123,6 +139,8 @@ def build_investment(inv):
         warn.append("Jedna migawka – brak danych o sprzedaży (zbieramy od teraz).")
     if len(snaps[keep[-1]]) < 0.5 * len(snaps[keep[-2]]) if len(keep) > 1 else False:
         warn.append("Ostatni plik wygląda na niepełny – wyniki mogą być zaniżone.")
+    if len(keep) >= 8 and changed_steps == 0:
+        warn.append("Skład oferty nie zmienia się od początku danych – deweloper może nie usuwać sprzedanych lokali, więc sprzedaż może być niewidoczna.")
     if (date.today() - date.fromisoformat(last)).days > 21:
         warn.append("Dane starsze niż 3 tygodnie – deweloper mógł przestać publikować.")
     res["warnings"] = warn

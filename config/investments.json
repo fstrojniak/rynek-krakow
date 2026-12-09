@@ -212,7 +212,8 @@
       "own": false,
       "source": "dd",
       "match": [
-        "50.1004"
+        "50.1004",
+        "przystanek pr"
       ]
     },
     {
@@ -222,7 +223,9 @@
       "own": false,
       "source": "dd",
       "match": [
-        "50.0114"
+        "50.0114",
+        "przy wielickiej",
+        "marii orwid"
       ]
     },
     {
