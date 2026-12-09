@@ -271,7 +271,10 @@ def raw(key):
 
 def api(path):
     st, b, ct = fetch("https://api.dane.gov.pl/1.4/" + path, timeout=90)
-    print("##", path, "HTTP", st); print((b or b"")[:1800].decode("utf-8", "ignore"))
+    print("##", path, "HTTP", st)
+    t = (b or b"").decode("utf-8", "ignore"); print(t[:1800])
+    i = t.find('"relationships"')
+    if i >= 0: print("REL", t[i:i + 700])
 
 def search(q):
     from discover import search_api
