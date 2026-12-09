@@ -234,6 +234,16 @@ def peek(key, day):
     for r in rows[1:3]: print([str(c)[:30] for c in r])
     print("parsed units:", len(units_from_table(rows)))
 
+def rowcounts(key, n):
+    files = list_files(CFG["sources"][key]); n = int(n)
+    step = max(1, len(files) // n)
+    for d, url in files[::step]:
+        st, b, _ = fetch(url, timeout=180)
+        try:
+            rows = read_rows(b, url) if b else []
+            print(d, "rows", len(rows) - 1, "parsed", len(units_from_table(rows)), url.rsplit("/", 1)[-1][:60], flush=True)
+        except Exception as e: print(d, "ERR", repr(e)[:80], flush=True)
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -246,6 +256,8 @@ if __name__ == "__main__":
     m = sys.argv[1] if len(sys.argv) > 1 else "run"
     if m == "debug":
         for k in sys.argv[2:]: debug(k)
+    elif m == "rowcounts":
+        rowcounts(sys.argv[2], sys.argv[3])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
     elif m == "search":
