@@ -47,7 +47,7 @@ GOOD_TYPE = re.compile(r"mieszka|apartament|dom jednorodz")
 
 def units_from_table(rows):
     if not rows: return []
-    hdr = rows[0]; ppm2 = price = typ = None; locs = []
+    hdr = rows[0]; ppm2 = price = typ = None; locs = []; slocs = []
     for i, h in enumerate(hdr):
         n = norm(h)
         if not n or any(w in n for w in ("siedzib", "e-mail", "poczty", "telefon", "strona", "korespond")): continue
@@ -59,7 +59,8 @@ def units_from_table(rows):
             price = i; continue
         if typ is None and n.startswith("rodzaj") and ("nieruchomości" in n or "produktu" in n) and not any(w in n for w in ("części", "pomieszcz")):
             typ = i; continue
-        if re.search(r"lokalizacj|adresu lokalu|budynek|^etap|nazwa inwestycji|nazwa przedsięwzięcia", n): locs.append(i)
+        if re.search(r"lokalizacji przedsięwzięcia|lokalizacja przedsięwzięcia|przestrzenn|budynek|^etap|nazwa inwestycji|nazwa przedsięwzięcia", n): locs.append(i)
+        elif re.search(r"adresu lokalu|dodatkowe lokalizacje", n): slocs.append(i)
     out = []
     if ppm2 is None or price is None: return out
     for r in rows[1:]:
@@ -70,8 +71,9 @@ def units_from_table(rows):
             t = norm(r[typ])
             if t and t != "x" and (BAD_TYPE.search(t) or not GOOD_TYPE.search(t)): continue
         area = pr / p2
-        if not 10 <= area <= 400: continue
-        loc = " | ".join(clean(r[i]) for i in locs if i < len(r) and clean(r[i]).lower() not in ("", "x")).lower()
+        if not 10 <= area <= 400 or not 6000 <= p2 <= 50000: continue
+        join = lambda cols: " | ".join(clean(r[i]) for i in cols if i < len(r) and clean(r[i]).lower() not in ("", "x")).lower()
+        loc = join(locs) or join(slocs)
         out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2)})
     return out
 
