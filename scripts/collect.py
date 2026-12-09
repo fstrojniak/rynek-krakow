@@ -89,7 +89,7 @@ def units_from_table(rows):
             if t and t != "x" and (BAD_TYPE.search(t) or not GOOD_TYPE.search(t)): continue
         area = num(r[area_col]) if area_col is not None and area_col < len(r) else pr / p2
         if not area or not 10 <= area <= 400 or not 6000 <= p2 <= 50000: continue
-        if area_col is not None and typ is None and norm(r[0]) and not GOOD_TYPE.search(norm(r[0])): continue
+        if area_col is not None and typ is None and norm(r[0]) and BAD_TYPE.search(norm(r[0])): continue
         join = lambda cols: " | ".join(clean(r[i]) for i in cols if i < len(r) and clean(r[i]).lower() not in ("", "x")).lower()
         loc = join(locs) or join(slocs)
         out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2)})
