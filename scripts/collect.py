@@ -36,7 +36,14 @@ def read_rows(body, url):
     if u.endswith(".xlsx"):
         import openpyxl
         wb = openpyxl.load_workbook(io.BytesIO(body), read_only=True, data_only=True)
-        return [list(r) for r in wb[wb.sheetnames[0]].iter_rows(values_only=True)]
+        out, empty = [], 0
+        for r in wb[wb.sheetnames[0]].iter_rows(values_only=True):
+            if all(c is None or str(c).strip() == "" for c in r):
+                empty += 1
+                if empty > 300: break
+                continue
+            empty = 0; out.append(list(r))
+        return out
     txt = decode(body)
     first = txt.split("\n", 1)[0]
     delim = ";" if first.count(";") > first.count(",") else ","
@@ -62,7 +69,15 @@ def units_from_table(rows):
         if re.search(r"lokalizacji przedsięwzięcia|lokalizacja przedsięwzięcia|przestrzenn|budynek|^etap|nazwa inwestycji|nazwa przedsięwzięcia", n): locs.append(i)
         elif re.search(r"adresu lokalu|dodatkowe lokalizacje", n): slocs.append(i)
     out = []
-    if ppm2 is None or price is None: return out
+    area_col = None
+    if ppm2 is None or price is None:
+        names = [norm(h) for h in hdr]
+        if "powierzchnia" in names and "cena m2" in names and "cena" in names:
+            area_col, ppm2, price = names.index("powierzchnia"), names.index("cena m2"), names.index("cena")
+            locs = [i for i, n in enumerate(names) if re.search(r"lokalizacji przedsięwzięcia|^la vie house", n)]
+            typ = None
+        else:
+            return out
     for r in rows[1:]:
         if len(r) <= max(ppm2, price): continue
         p2, pr = num(r[ppm2]), num(r[price])
@@ -70,8 +85,9 @@ def units_from_table(rows):
         if typ is not None and typ < len(r):
             t = norm(r[typ])
             if t and t != "x" and (BAD_TYPE.search(t) or not GOOD_TYPE.search(t)): continue
-        area = pr / p2
-        if not 10 <= area <= 400 or not 6000 <= p2 <= 50000: continue
+        area = num(r[area_col]) if area_col is not None and area_col < len(r) else pr / p2
+        if not area or not 10 <= area <= 400 or not 6000 <= p2 <= 50000: continue
+        if area_col is not None and typ is None and norm(r[0]) and not GOOD_TYPE.search(norm(r[0])): continue
         join = lambda cols: " | ".join(clean(r[i]) for i in cols if i < len(r) and clean(r[i]).lower() not in ("", "x")).lower()
         loc = join(locs) or join(slocs)
         out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2)})
