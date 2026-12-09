@@ -108,10 +108,10 @@
       ]
     },
     "cascada": {
-      "kind": "catalog",
-      "url": "https://imperial.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-1.xml",
-      "ext": [
-        ".csv"
+      "kind": "api",
+      "datasets": [
+        4993,
+        5061
       ]
     },
     "riverpark": {
