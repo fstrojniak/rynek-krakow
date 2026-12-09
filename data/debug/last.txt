@@ -1,57 +1,11 @@
-imperial 226 [('2025-09-11', 'https://api.dane.gov.pl/media/resources/20250911/La_Vie_dane_gov_pl.xlsx')] [('2026-04-22', 'https://api.dane.gov.pl/media/resources/20260422/La_Vie_dane_gov_pl_22.04.26.xlsx'), ('2026-04-23', 'https://api.dane.gov.pl/media/resources/20260423/La_Vie_dane_gov_pl_23.04.26.xlsx')]
-URL https://api.dane.gov.pl/media/resources/20260423/La_Vie_dane_gov_pl_23.04.26.xlsx HTTP 200 bytes 22736596
-rows 1048459
-0 La Vie House
-1 Numer
-2 Piętro
-3 liczba pokoi
-4 Powierzchnia
-5 cena  
-6 Cena m2
-7 Stawka VAT (%)
-8 Aktualna cena promocyjna
-9 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
-10 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
-11 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
-12 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
-13 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
-14 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzedaż
-15 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
-16 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
-17 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-18 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-19 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-20 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-21 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-22 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-23 Waluta
-24 Adres strony internetowej, pod którym dostępny jest prospekt informacyjny
-25  
-26 None
-27 None
-28 None
-29 None
-30 None
-31 None
-32 None
-33 None
-34 None
-35 None
-36 None
-37 None
-38 None
-39 None
-40 None
-41 None
-42 None
-43 None
-44 None
-45 None
-46 None
-47 None
-['Mieszkanie', '1', '1', 'M3', '64.33', '958517', '14900', '8', '901006', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Łagiewnicka', '30-417', 'PLN', 'https://imperiallavie.pl/wp-content/them', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
-['Mieszkanie', '2', '1', 'M3', '62.85', '993030', '15800', '8', '933448', 'małopolskie', 'Kraków', 'X', 'Kraków', 'Wadowicka', '7', 'X', '30-347', 'małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Łagiewnicka', '30-417', 'PLN', 'https://imperiallavie.pl/wp-content/them', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None', 'None']
-parsed units: 0
-home-imperial 179 [('2026-02-09', 'https://api.dane.gov.pl/media/resources/20260209/imperial.json')] [('2026-08-14', 'https://api.dane.gov.pl/media/resources/20260814/imperial_2ba93fb1.json'), ('2026-12-07', 'https://api.dane.gov.pl/media/resources/20260114/all_770b1fcd.json')]
-URL https://api.dane.gov.pl/media/resources/20260114/all_770b1fcd.json HTTP 200 bytes 132138
-[{"id":1,"title":"Silver Homes - Dom nr 1","description":"<p>Oferujemy wyjątkowy dom jednorodzinny w miejscowości Małujowice. Nieruchomość o powierzchni 174,37 m² znajduje się na działce 802,94 m². Charakteryzuje się nowoczesnym, spadzistym dachem oraz eleganckim wykończeniem. Posiada garaż, klimatyzację oraz nowoczesne zabezpieczenia. To idealne miejsce dla osób ceniących komfort i przestrzeń.</p>","constructionYear":2026,"floor":"FIRST","buildingOwnership":"FULL_OWNERSHIP","agent":{"id":2,"image":"https://storage.googleapis.com/download/storage/v1/b/hollistic-data/o/imperial-attachments%2Fagent_2.webp?generation=1755686459804883&alt=media","username":"Home Imperial","userPosition":"Admin","email":"test@test.com","phone":"","disabled":false,"location":{"id":1,"name":"Wroclaw"},"roles":[{"id":2,"name":"ROLE_USER"},{"id":1,"name":"ROLE_ADMIN"}]},"images":["https://imperial-files-hb.s3.eu-central-1.amazonaws.com/offer-1/1_offer-1/1_21639960508445.webp","https://imperial-files-hb.s3.eu-central-1.amazonaws.com/offer-1/1_offer-1/1_21582604510010.pdf","https://imperial-files-hb.s3.eu-central-1.amazonaws.com/offer-1/1_offer-1/1_21613713460760.webp","https://imperial-files-hb.s3.eu-central-1.amazonaws.com/offer-1/1_offer-1/1_21658865052321.webp"],"files":null,"offerStatus":"SOLD","offerType":"HOUSE","offerSellType":"SELL","marketType":"NEW_PROPERTY","ownerType":"OWNER","buildingType":"APARTMENT","buildingStatus":"READY_TO_USE","country":"Polska","province":null,"city":"Małujowice","s
+### Imperial Capital
+4993 Ceny ofertowe Imperial Capital Sp. z o.o. Rząska Sp. J. | 
+6922 Ceny ofertowe Imperial Capital Pękowicka Invest spółka z ograniczoną odpowiedzialnością | 
+928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
+23158 Ceny ofertowe Imperial Capital Spółka z ograniczoną odpowiedzialnością  Quadra I  spółka jawna | 
+28883 Ceny ofertowe Imperial Capital Kobi House II Prosta Spółka Akcyjna | 
+### LA VIE
+6936 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością LA VIE spółka jawna | 
+10491 Ceny ofertowe mieszkań dewelopera Aquila Development Sp. z o.o. - inwestycja La Vie Art w 2026 r. | https://baltinvest.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml
+82789 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością LA VIE spółka jawna | 
+31412 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ LA VIE SPÓŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml
