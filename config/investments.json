@@ -99,26 +99,12 @@
         ".xlsx"
       ]
     },
-    "stawowa": {
-      "kind": "catalog",
-      "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/6aed269e-af17-48c6-8e4b-bc68ba9c8f02/prices.xml",
-      "ext": [
-        ".csv",
-        ".xlsx"
-      ]
-    },
     "cascada": {
       "kind": "catalog",
       "url": "https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/ed106b8a-f63e-4811-b45e-1260064f4809/prices.xml",
       "ext": [
         ".csv",
         ".xlsx"
-      ]
-    },
-    "riverpark": {
-      "kind": "api",
-      "datasets": [
-        20751
       ]
     }
   },
@@ -256,22 +242,6 @@
       "developer": "Trust Investment",
       "own": false,
       "source": "cyrino",
-      "match": []
-    },
-    {
-      "id": "imperial-stawowa",
-      "name": "Imperial Residence Stawowa",
-      "developer": "Imperial Capital",
-      "own": false,
-      "source": "stawowa",
-      "match": []
-    },
-    {
-      "id": "imperial-river-park",
-      "name": "Imperial River Park (Bronowice)",
-      "developer": "Imperial Capital",
-      "own": false,
-      "source": "riverpark",
       "match": []
     },
     {
