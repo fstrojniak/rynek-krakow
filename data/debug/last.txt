@@ -1,2 +1,9 @@
-cascada 0 [] []
-riverpark 0 [] []
+cascada HTTP 200 text/xml 153
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:datasets xmlns:ns2="urn:otwarte-dane:harvester:1.13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+
+parsed 0 []
+riverpark 928500 HTTP 200 application/vnd.api+json
+{"links": {"self": "https://api.dane.gov.pl/1.4/datasets/928500/resources?per_page=3&sort=-data_date&page=1"}, "jsonapi": {"version": "1.4"}, "meta": {"path": "/1.4/datasets/928500/resources", "language": "pl", "aggregations": {}, "relative_uri": "/1.4/datasets/928500/resources?per_page=3&sort=-data_date", "count": 0, "server_time": "2026-12-09T12:24:21Z", "params": {"per_page": "3", "sort": "-data_date"}}, "data": []}
+DATASET 404
+
