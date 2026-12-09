@@ -1,11 +1,51 @@
-### Imperial Capital
-4993 Ceny ofertowe Imperial Capital Sp. z o.o. Rząska Sp. J. | 
-6922 Ceny ofertowe Imperial Capital Pękowicka Invest spółka z ograniczoną odpowiedzialnością | 
-928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
-23158 Ceny ofertowe Imperial Capital Spółka z ograniczoną odpowiedzialnością  Quadra I  spółka jawna | 
-28883 Ceny ofertowe Imperial Capital Kobi House II Prosta Spółka Akcyjna | 
-### LA VIE
-6936 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością LA VIE spółka jawna | 
-10491 Ceny ofertowe mieszkań dewelopera Aquila Development Sp. z o.o. - inwestycja La Vie Art w 2026 r. | https://baltinvest.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml
-82789 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością LA VIE spółka jawna | 
-31412 Ceny ofertowe mieszkań dewelopera IMPERIAL CAPITAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ LA VIE SPÓŁKA JAWNA w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/c716bc7f-800c-4d70-8ddf-c13d614c67b1/prices.xml
+## nowopark 2026-02-01 https://semaco.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20260201-d6c01b7b-11/Historia-cen-mieszkan-nowo_park_strojniak_sp_k-nowo-park-id-3-2026-02-01.csv HTTP 200 bytes 2585
+rows 1
+0 Id nieruchomości
+1 Nazwa dewelopera
+2 Nr KRS
+3 Nr wpisu do CEiDG
+4 Nr NIP
+5 Nr REGON
+6 Nr telefonu
+7 Adres poczty elektronicznej
+8 Nr faxu
+9 Adres strony internetowej dewelopera
+10 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+11 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera 
+12 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+13 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+14 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+15 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+16 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+17 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
+18 Nazwa inwestycji
+19 Adres strony internetowej inwestycji
+20 Województwo adresu lokalu w którym prowadzona jest sprzedaż
+21 Powiat adresu lokalu w którym prowadzona jest sprzedaż
+22 Gmina adresu lokalu w którym prowadzona jest sprzedaż
+23 Miejscowość adresu lokalu w którym prowadzona jest sprzedaż
+24 Ulica adresu lokalu w którym prowadzona jest sprzedaż
+25 Nr nieruchomości adresu lokalu w którym prowadzona jest sprzedaż
+26 Nr lokalu adresu lokalu w którym prowadzona jest sprzedaż
+27 Kod pocztowy adresu lokalu w którym prowadzona jest sprzedaż
+28 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+30 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+31 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+32 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+33 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+34 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+35 Rodzaj nieruchomości: lokal mieszkalny dom jednorodzinny
+36 Nr nieruchomości nadany przez dewelopera
+37 Powierzchnia
+38 Piętro nieruchomości
+39 Liczba pokoi
+40 Stawka VAT (%)
+41 Waluta
+42 Cena za m2 nieruchomości
+43 Data od której obowiązuje cena za m2 nieruchomości
+44 Cena nieruchomości
+45 Data od której obowiązuje cena nieruchomości
+46 Adres strony internetowej pod którym dostępny jest prospekt informacyjny
+47 Inne świadczenia pieniężne
+parsed units: 0
