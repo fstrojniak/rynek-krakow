@@ -1,0 +1,20 @@
+{
+  "size_thresholds_m2": {"small_max": 35, "medium_max": 55},
+  "investments": [
+    {"id": "nowopark", "name": "Nowopark (Sołtysowska)", "developer": "Semaco", "own": true, "page": "https://nowopark.pl/", "queries": ["Semaco Nowopark", "Sołtysowska Semaco"]},
+    {"id": "nowe-dabie", "name": "Nowe Dąbie (Dąbska)", "developer": "Semaco", "own": true, "page": "https://nowedabie.pl/", "queries": ["Semaco Nowe Dąbie", "Dąbska Semaco"]},
+    {"id": "dasta-dabska", "name": "Dasta Dąbska", "developer": "Dasta Investment", "own": false, "page": "https://dasta.pl/krakow/dabskapools", "queries": ["DASTA INVESTMENT Dąbska", "Dasta Dąbska Kraków"]},
+    {"id": "proins-centralna", "name": "Proins Centralna 51c", "developer": "Proins", "own": false, "page": "https://proins.pl/inwestycja/ul-centralna-51c/", "queries": ["PROINS Centralna", "Proins Kraków"]},
+    {"id": "centralna-vita", "name": "Centralna Vita (Develia)", "developer": "Develia", "own": false, "page": "https://develia.pl/pl/mieszkania/krakow/centralna-vita/", "queries": ["Develia Centralna Vita", "DEVELIA Kraków"]},
+    {"id": "symbioza", "name": "Symbioza", "developer": "?", "own": false, "page": "https://osiedlesymbioza.pl/", "queries": ["Symbioza Kraków"]},
+    {"id": "atal-zakole", "name": "Atal Zakole Wisły", "developer": "Atal", "own": false, "page": "https://atal.pl/inwestycja/zakole-wisly-atal/", "queries": ["ATAL Zakole Wisły", "Atal Kraków ceny ofertowe"]},
+    {"id": "skanska-mogilska", "name": "Skanska Mogilska", "developer": "Skanska", "own": false, "page": null, "xml": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml", "queries": ["Skanska Residential Development Poland"]},
+    {"id": "skanska-mazowiecka", "name": "Skanska Mazowiecka", "developer": "Skanska", "own": false, "page": null, "xml": "https://saplsrdpd365products.blob.core.windows.net/xml/skanska-residential-ceny-ofertowe.xml", "queries": ["Skanska Residential Development Poland"]},
+    {"id": "noho-mogilska", "name": "Noho Mogilska", "developer": "NOHO Investment", "own": false, "page": null, "xml": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b5928-c427-4833-bbfd-f3aa6e46b2e7/prices.xml", "queries": ["NOHO Investment Mogilska"]},
+    {"id": "bryksy-bluszcz", "name": "Bryksy Bluszcz Apartamenty", "developer": "Bryksy Goszczyńskiego", "own": false, "page": null, "xml": "https://bryksy.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-4.xml", "queries": ["BRYKSY GOSZCZYŃSKIEGO Bluszcz"]},
+    {"id": "imperial-lavie", "name": "Imperial Lavie", "developer": "Imperial", "own": false, "page": "https://imperiallavie.pl/", "queries": ["Imperial Lavie Kraków", "Imperial Kraków Mateczny"]},
+    {"id": "dd-przystanek-pradnik", "name": "Dom Development – Przystanek Prądnik", "developer": "Dom Development", "own": false, "page": "https://www.domd.pl/pl-pl/krakow/lista-inwestycji/przystanek-pradnik", "queries": ["Dom Development Przystanek Prądnik", "DOM DEVELOPMENT Kraków"]},
+    {"id": "dd-wielicka", "name": "Dom Development – Osiedle przy Wielickiej", "developer": "Dom Development", "own": false, "page": "https://www.domd.pl/pl-pl/krakow/lista-inwestycji/osiedle-przy-wielickiej", "queries": ["Dom Development Wielicka"]},
+    {"id": "cyrino-trust", "name": "Cyrino Trust", "developer": "Trust Investment", "own": false, "page": "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/", "queries": ["Trust Investment Projekt 44 Cyrino Trust"]}
+  ]
+}
