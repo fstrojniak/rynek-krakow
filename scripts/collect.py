@@ -231,7 +231,9 @@ def peek(key, day):
     rows = read_rows(b, url)
     print("rows", len(rows))
     for i, h in enumerate(rows[0] if rows else []): print(i, str(h)[:120])
-    for r in rows[1:3]: print([str(c)[:30] for c in r])
+    for r in rows[1:4]: print([str(c)[:30] for c in r if str(c).strip()])
+    ids = [i for i, h in enumerate(rows[0]) if "nadany przez" in norm(h) or norm(h) == "id nieruchomości"]
+    for i in ids: print("unikalne", norm(rows[0][i])[:30], len({r[i] for r in rows[1:] if len(r) > i}))
     print("parsed units:", len(units_from_table(rows)))
 
 def rowcounts(key, n):
