@@ -189,9 +189,8 @@ def main(mode):
             rec["units"] = len(units or [])
             (LOCDIR / f"{key}.json").write_text(json.dumps(locs, ensure_ascii=False, indent=1), "utf-8")
         else:
-            have = set()
             snaps = {i["id"]: load_snap(i["id"]) for i in invs}
-            for s in snaps.values(): have |= set(s)
+            have = set.intersection(*[set(s) for s in snaps.values()]) if snaps else set()
             todo = choose(files, have)
             rec["todo"] = len(todo); errs = []
             with ThreadPoolExecutor(6) as ex:
