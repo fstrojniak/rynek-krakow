@@ -246,6 +246,15 @@ def rowcounts(key, n):
             print(d, "rows", len(rows) - 1, "parsed", len(units_from_table(rows)), url.rsplit("/", 1)[-1][:60], flush=True)
         except Exception as e: print(d, "ERR", repr(e)[:80], flush=True)
 
+def locs_at(key, day):
+    files = list_files(CFG["sources"][key])
+    d, url = min(files, key=lambda f: abs((dt.date.fromisoformat(f[0]) - dt.date.fromisoformat(day)).days))
+    st, b, _ = fetch(url, timeout=180)
+    units = parse_file(b, url); c = {}
+    for u in units: c[u["loc"][:150]] = c.get(u["loc"][:150], 0) + 1
+    print("##", key, d, len(units))
+    for l, n in sorted(c.items(), key=lambda x: -x[1]): print(n, l)
+
 def search(q):
     from discover import search_api
     seen = set()
@@ -260,6 +269,8 @@ if __name__ == "__main__":
         for k in sys.argv[2:]: debug(k)
     elif m == "rowcounts":
         rowcounts(sys.argv[2], sys.argv[3])
+    elif m == "locs":
+        locs_at(sys.argv[2], sys.argv[3])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
     elif m == "search":
