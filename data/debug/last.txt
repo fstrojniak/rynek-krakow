@@ -1,25 +1,12 @@
-### City
-11372 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11383 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCF w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11381 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCH w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11377 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCE w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11376 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCC w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11375 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCD w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11379 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCI w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11378 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCG w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11384 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCJ w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11374 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCB w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-11373 Ceny ofertowe mieszkań dewelopera ROBYG Young City 3 Sp. z o.o., Modern City, MCA w 2026 r. | https://robyg.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-0047-0ed0-74ca-c17f.xml
-19458 Ceny ofertowe mieszkań dewelopera MM CITY INVEST | https://jakubikpremiumspa.pl/wp-content/uploads/xls-xml/cennik.xml
-32460 Ceny ofertowe dewelopera MDG INVEST DEVELOPMENT (Nowiak City). | https://mdginvest.pl/wp-content/uploads/public_data/1181988339/dataset.xml
-6939 Ceny ofertowe mieszkań dewelopera City Development Group w 2025 r. | 
-42601 Ceny ofertowe mieszkań dewelopera City Development GF w 2026 r. | 
-22368 Ceny ofertowe mieszkań dewelopera City Development Group w 2026 r. | 
-42682 Ceny ofertowe mieszkań dewelopera CITY DEVELOPMENT GF w 2026 r. | https://citydevelopment.pl/wp-content/uploads/dane-gov/hcp/hcp-feed.xml
-9162 Ceny ofertowe mieszkań dewelopera Silver City Sp. z o.o. w 2025 r | 
-5934 Ceny ofertowe mieszkań dewelopera Helvetia City sp. z o.o. w 2025 r. | https://helvetia-panel.azurewebsites.net/api/reports/daneGov/kTOvQJ7OqvczoPaJbLBE8RDcSDbAGJqX7zEKmka6fgr6n98Qrl-iacOd08JeHpG7/data-source.xml
-22184 Ceny ofertowe mieszkań dewelopera Helvetia City sp. z o.o. w 2026 r. | https://helvetia-panel.azurewebsites.net/api/reports/daneGov/kTOvQJ7OqvczoPaJbLBE8RDcSDbAGJqX7zEKmka6fgr6n98Qrl-iacOd08JeHpG7/data-source.xml
-### Vibe
-### Myśliwska
-32176 Ceny mieszkań - Apartamenty Myśliwska | https://www.mysliwskaapartamenty.pl/wp-content/uploads/cennik_inwestycji_neotrop_spolka_z_ograniczona_odpowiedzialnoscia.xml
-30875 Ceny ofertowe mieszkań dewelopera Myśliwska 68 sp.zoo | https://rev2.start.com.pl/api/fis/v1/gov/256/otwartedane.xml
+cityvibe HTTP 200 application/xml 401771
+<?xml version="1.0" encoding="utf-8"?>
+<ns2:datasets xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="urn:otwarte-dane:harvester:1.13">
+  <dataset status="published">
+    <extIdent>otwartedane_256lfCJqegpB7ArC5mhLkY0n</extIdent>
+    <title>
+      <polish>Ceny ofertowe mieszkań dewelopera Myśliwska 68 sp.zoo</polish>
+      <english>Offer prices for developer's apartments Myśliwska 68 sp.zoo</english>
+    </title>
+    <description>
+      <polish>Zbiór danych zawiera informacje o cenach ofertowych mieszkań dewelopera Myśliwska 68 sp.zoo udostępniane zgodnie z art. 19b. ust. 1 Ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jedno
+parsed 240 ['https://rev2.start.com.pl/api/fis/v1/gov/256/2026-04-14/ceny-ofertowe-mieszkan-dewelopera.csv', 'https://rev2.start.com.pl/api/fis/v1/gov/256/2026-04-15/ceny-ofertowe-mieszkan-dewelopera.csv', 'https://rev2.start.com.pl/api/fis/v1/gov/256/2026-04-16/ceny-ofertowe-mieszkan-dewelopera.csv']
