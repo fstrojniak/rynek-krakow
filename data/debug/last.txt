@@ -1,13 +1,6 @@
-### Imperial Capital Stawowa
-6931 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością Residence Stawowa V spółka jawna | 
-82749 Ceny ofertowe Imperial Capital spółka z ograniczoną odpowiedzialnością Residence Stawowa V spółka jawna | 
-31416 Ceny ofertowe mieszkań dewelopera Imperial Capital Sp. z o.o. Residence Stawowa V sp.J w 2026 r. | https://imperialcapital.onebutton.pl/integrations/gov-pl/transparent-pricing/6aed269e-af17-48c6-8e4b-bc68ba9c8f02/prices.xml
-### Cascada House
-5061 Ceny ofertowe mieszkań dewelopera Imperial Capital Sp. z o.o. Rząska Sp. jawna - inwestycja CASCADA House w 2026 r. | https://imperial.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-1.xml
-### River Park
-7085 River Towers - ceny ofertowe mieszkań (2025r.) | 
+### River Park I Prosta
 928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
-### Imperial Capital Cascada
-### Imperial Capital Quadra
-23158 Ceny ofertowe Imperial Capital Spółka z ograniczoną odpowiedzialnością  Quadra I  spółka jawna | 
-1330900 Ceny ofertowe  Imperial Capital Spółka z ograniczoną odpowiedzialnością Quadra I spółka jawna 2802.26 | 
+### Imperial Capital River Park w 2026
+928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
+### Imperial River Park
+928500 Ceny ofertowe Imperial Capital River Park I Prosta Spółka Akcyjna | 
