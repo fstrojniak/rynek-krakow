@@ -115,6 +115,36 @@
     ".xlsx",
     ".json"
    ]
+  },
+  "vidok": {
+   "kind": "catalog",
+   "url": "https://serwer382140.lh.pl/wp-content/uploads/konfiguracja-dane-gov.xml",
+   "ext": [
+    ".csv",
+    ".xlsx",
+    ".xml",
+    ".json"
+   ]
+  },
+  "centralnie": {
+   "kind": "catalog",
+   "url": "https://katalog.spravia.pl/dane/danegov/Centralna.xml",
+   "ext": [
+    ".csv",
+    ".xlsx",
+    ".xml",
+    ".json"
+   ]
+  },
+  "avia": {
+   "kind": "catalog",
+   "url": "https://moderator.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
+   "ext": [
+    ".csv",
+    ".xlsx",
+    ".xml",
+    ".json"
+   ]
   }
  },
  "investments": [
@@ -372,6 +402,30 @@
      "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/cascada-house-krakowski-rzaska-19213/"
     ]
    }
+  },
+  {
+   "id": "vidok",
+   "name": "Vidok (Sołtysowska)",
+   "developer": "Vidok Antrans Invest",
+   "own": false,
+   "source": "vidok",
+   "match": []
+  },
+  {
+   "id": "centralnie-czyzyny",
+   "name": "Centralnie! Czyżyny (Spravia)",
+   "developer": "Spravia",
+   "own": false,
+   "source": "centralnie",
+   "match": []
+  },
+  {
+   "id": "avia",
+   "name": "Avia III (Moderator, Czyżyny)",
+   "developer": "Moderator",
+   "own": false,
+   "source": "avia",
+   "match": []
   }
  ],
  "verify_patterns": [
