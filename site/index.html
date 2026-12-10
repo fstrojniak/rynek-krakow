@@ -84,10 +84,10 @@
       <li><b>Sprzedane</b> = lokal, który zniknął z oferty między kolejnymi migawkami (co ok. tydzień). Mogą się tu trafić lokale wycofane z oferty lub zarezerwowane długoterminowo, a nowe etapy pojawiają się jako „dodane”. Traktuj jako dobre przybliżenie tempa sprzedaży, nie jako księgowy stan umów.</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
-      <li>* Dasta Dąbska, Skanska Mogilska i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
-      <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – ze strony dewelopera). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
+      <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka, Noho (Młyny Mogilska) i City Vibe publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
+      <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – z domiporta.pl). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
-      <li>Historia sięga tak daleko, jak pozwalają archiwalne pliki dewelopera (kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
+      <li>Sprzedaż raportujemy od 1 stycznia 2026 (lub od pierwszego pliku, jeśli deweloper opublikował go później – kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
       <li>Dane odświeżają się automatycznie we wtorki i czwartki rano.</li>
     </ul>
   </section>
@@ -116,7 +116,7 @@ const COLS = [
   {k:'lg',     t:'>55 m²: zł/m²', v:i=>i.available_by_size?.large.avg_ppm2, g:1},
   {k:'lgc',    t:'szt.', v:i=>i.available_by_size?.large.count},
   {k:'disc',   t:'Sprzedane vs oferta', v:i=>(i.sold&&i.sold.avg_ppm2&&i.available&&i.available.avg_ppm2&&!i.full_list)?Math.round((i.sold.avg_ppm2/i.available.avg_ppm2-1)*1000)/10:null, g:1},
-  {k:'since',  t:'Dane od', v:i=>i.data_since, str:true, g:1},
+  {k:'since',  t:'Dane od', v:i=>i.report_from||i.data_since, str:true, g:1},
 ];
 
 const VSTAT = {ok:['vok','✓'], warn:['vwarn','⚠'], bad:['vbad','✗'], single:['vsg','◷']};
@@ -203,7 +203,7 @@ function renderDetail(){
   const card=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
   const sz=(k,l)=>card(`${fmt(b[k].avg_ppm2)} zł/m²`, `${l}: ${b[k].count==null?'–':b[k].count} szt. dostępnych · sprzedanych ${s.by_size[k].count==null?'–':s.by_size[k].count}${s.by_size[k].avg_ppm2?` (śr. ${fmt(s.by_size[k].avg_ppm2)} zł/m²)`:''}`);
   const mo=i.monthly.slice(-12);
-  box.innerHTML = `<h2>${i.name} <span class="muted small">· ${i.developer||''} · dane od ${i.data_since}, ostatnia migawka ${i.last_date}</span></h2>
+  box.innerHTML = `<h2>${i.name} <span class="muted small">· ${i.developer||''} · dane od ${i.report_from||i.data_since}, ostatnia migawka ${i.last_date}</span></h2>
   <div class="cards">
     ${card(fmt(a.count),'dostępnych lokali')}
     ${card(fmt(i.sold_last_30d),'sprzedanych w ostatnich 30 dniach')}

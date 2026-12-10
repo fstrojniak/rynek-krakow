@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config" / "investments.json").read_text("utf-8"))
 SMALL = CFG["size_thresholds_m2"]["small_max"]
 MEDIUM = CFG["size_thresholds_m2"]["medium_max"]
+REPORT_FROM = CFG.get("report_from", "2026-01-01")   # sprzedaż raportujemy od tej daty
 SNAP = ROOT / "data" / "snapshots"
 OUT = ROOT / "site"
 
@@ -250,6 +251,8 @@ def build_investment(inv):
         ledger += [(b, u) for u in sold]
         history.append({"date": b, "available": len(snaps[b]), "avg_ppm2": wavg(snaps[b]),
                         "sold": len(sold), "added": len(new_added)})
+    ledger = [(d, u) for d, u in ledger if d >= REPORT_FROM]   # raport tylko od początku 2026
+    res["report_from"] = max(keep[0], REPORT_FROM)
     monthly = defaultdict(lambda: {"count": 0, "area": 0.0, "value": 0.0})
     for d, u in ledger:
         m = monthly[d[:7]]

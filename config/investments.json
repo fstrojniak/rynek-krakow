@@ -380,5 +380,6 @@
   "aktualnie dostępn\\w+ (?:jest|są) (\\d+)",
   "Na sprzedaż pozostaje (\\d+)",
   "w sprzedaży jest (\\d+) now"
- ]
+ ],
+ "report_from": "2026-01-01"
 }
