@@ -278,8 +278,25 @@ def build_investment(inv):
     ledger = []          # [(data, jednostka)] sprzedaże netto (po odjęciu lokali, które wróciły do oferty)
     history = [{"date": keep[0], "available": len(snaps[keep[0]]), "avg_ppm2": wavg(snaps[keep[0]])}]
     added_total = returned_total = changed_steps = 0
+    reprice_steps = []
     for a, b in zip(keep, keep[1:]):
         sold, added = diff(snaps[a], snaps[b])
+        # masowa zmiana pliku (np. Lavie 9-16.09: 146 "sprzedanych" i 143 "dodanych" naraz, bo zmieniły się zaokrąglenia
+        # metrażu i ceny) to nie sprzedaż: gdy w jednym kroku znika i pojawia się > 15 pozycji, parujemy je
+        # po zbliżonym metrażu (±0,6 m²) i cenie m² (±5%) i pomijamy
+        if len(sold) > 15 and len(added) > 15:
+            left_added, ns = list(added), []
+            for u in sorted(sold, key=lambda x: x[0]):
+                best = None
+                for k, v in enumerate(left_added):
+                    if abs(v[0] - u[0]) <= 0.6 and abs(v[1] - u[1]) <= 0.05 * u[1]:
+                        d_ = abs(v[0] - u[0]) + abs(v[1] - u[1]) / 1000
+                        if best is None or d_ < best[0]: best = (d_, k)
+                if best is not None: left_added.pop(best[1])
+                else: ns.append(u)
+            if len(sold) - len(ns) >= 0.7 * min(len(sold), len(added)):
+                reprice_steps.append((b, len(sold) - len(ns)))
+                sold, added = ns, left_added
         if sold or added:
             changed_steps += 1
         # lokal, który zniknął i w ciągu 60 dni wrócił (ta sama powierzchnia) = wycofanie/rezerwacja, nie sprzedaż
@@ -325,6 +342,8 @@ def build_investment(inv):
         warn.append("Ostatni plik wygląda na niepełny – wyniki mogą być zaniżone.")
     if len(keep) >= 8 and changed_steps == 0:
         warn.append("Skład oferty nie zmienia się od początku danych – deweloper może nie usuwać sprzedanych lokali, więc sprzedaż może być niewidoczna.")
+    for d_, n_ in (reprice_steps if not (inv.get('full_list') or inv.get('internal')) else []):
+        warn.append(f"{d_}: masowa zmiana pozycji w pliku ({n_} lokali zniknęło i pojawiło się ponownie) – potraktowana jako zmiana cennika, nie sprzedaż.")
     if (date.today() - date.fromisoformat(last)).days > 21:
         warn.append("Dane starsze niż 3 tygodnie – deweloper mógł przestać publikować.")
     if inv.get("internal"):

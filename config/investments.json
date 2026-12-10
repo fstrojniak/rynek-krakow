@@ -125,16 +125,6 @@
     ".xml",
     ".json"
    ]
-  },
-  "avia": {
-   "kind": "catalog",
-   "url": "https://moderator.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml",
-   "ext": [
-    ".csv",
-    ".xlsx",
-    ".xml",
-    ".json"
-   ]
   }
  },
  "investments": [
@@ -399,15 +389,9 @@
    "developer": "Spravia",
    "own": false,
    "source": "centralnie",
-   "match": []
-  },
-  {
-   "id": "avia",
-   "name": "Avia III (Moderator, Czyżyny)",
-   "developer": "Moderator",
-   "own": false,
-   "source": "avia",
-   "match": []
+   "match": [],
+   "trust_file": true,
+   "note": "Plik zawiera 241 lokali (w sierpniu 221, potem doszły kolejne), a portal rynekpierwotny podaje 221 w całej inwestycji; liczymy wg pliku. Łączna liczba lokali nieznana."
   }
  ],
  "verify_patterns": [
