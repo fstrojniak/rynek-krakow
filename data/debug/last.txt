@@ -1,148 +1,171 @@
-### Vidok
-6918 Cennik Vidok | 
-2931890 CENNIK VIDOK | 
-1126555 CENNIK VIDOK | 
-1120026 CENNIK VIDOK | 
-1114843 CENNIK VIDOK | 
-1109295 CENNIK VIDOK | 
-1104187 CENNIK VIDOK | 
-1098966 CENNIK VIDOK | 
-1093284 CENNIK VIDOK | 
-1088624 CENNIK VIDOK | 
-1083964 CENNIK VIDOK | 
-1077570 CENNIK VIDOK | 
-1072251 CENNIK VIDOK | 
-1066860 CENNIK VIDOK | 
-1061526 CENNIK VIDOK | 
-1055756 CENNIK VIDOK | 
-1051232 CENNIK VIDOK | 
-1046510 CENNIK VIDOK | 
-1041292 CENNIK VIDOK | 
-989544 CENNIK VIDOK | 
-946350 CENNIK VIDOK | 
-903612 cennik vidok | 
-606822 CENNIK VIDOK | 
-590569 CENNIK VIDOK | 
-575548 CENNIK VIDOK | 
-286152 CENNIK VIDOK | 
-261192 cennik vidok | 
-253505 cennik vidok | 
-232479 cennik vidok | 
-224485 cennik vidok | 
-217176 cennik vidok | 
-210183 CENNIK VIDOK | 
-203257 CENNIK VIDOK | 
-179261 CENNIK VIDOK | 
-171303 CENNIK VIDOK | 
-156107 CENNIK VIDOK | 
-128227 CENNIK VIDOK | 
-117636 CENNIK VIDOK | 
-144468 CENNIK VIDOK | 
-136660 CENNIK VIDOK | 
-124452 CENNIK VIDOK | 
-108630 CENNIK VIDOK | 
-185697 CENNIK VIDOK | 
-161720 CENNIK VIDOK | 
-97561 CENNIK VIDOK | 
-87006 CENNIK VIDOK | 
-94175 CENNIK VIDOK | 
-83888 CENNIK VIDOK | 
-6918 Cennik Vidok | 
-9692 Ceny lokali mieszkalnych Sołtysowska Vidok w Krakowie | 
-42821 Ceny ofertowe mieszkań z inwestycji Vidok dewelopera Vidok Antrans Invest spółka z ograniczoną odpowiedzialnością | https://serwer382140.lh.pl/wp-content/uploads/konfiguracja-dane-gov.xml
-43135 Ceny ofertowe mieszkań z inwestycji Vidok dewelopera Vidok Antrans Invest spółka z ograniczoną odpowiedzialnością | https://serwer382140.lh.pl/0001111877_konfiguracja-dane-gov.xml
-31176 Ceny ofertowe mieszkań dewelopera VIDOK INVESTMENT w 2026 r. | http://osiedlevidok.com.pl/images/ceny/ceny.xml
-31175 Ceny ofertowe mieszkań dewelopera VIDOK INVESTMENT w 2025 r. | http://osiedlevidok.com.pl/images/ceny/ceny.xml
-### Spravia
-37664 Ceny ofertowe mieszkań dewelopera SPRAVIA - NORREN SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Centralna.xml
-31407 Ceny ofertowe mieszkań dewelopera SPRAVIA - JELENIOGÓRSKA SP Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Jeleniogorska.xml
-23490 Ceny ofertowe mieszkań dewelopera SPRAVIA - ARCHITEKTÓW SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Architektow.xml
-39285 Ceny ofertowe mieszkań dewelopera SPRAVIA - NORREN SP. Z O.O. w 2026 r. | 
-39283 Ceny ofertowe mieszkań dewelopera SPRAVIA - JELENIOGÓRSKA SP Z O.O. w 2026 r. | 
-10367 Ceny ofertowe mieszkań dewelopera Spravia spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia.xml
-28850 Ceny ofertowe mieszkań dewelopera SPRAVIA NORREN GDYNIA sp. z o.o. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Norren.xml
-10374 Ceny ofertowe mieszkań dewelopera Spravia Aalto spółka z ograniczoną odpowiedzialnością   w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Aalto.xml
-39284 Ceny ofertowe mieszkań dewelopera SPRAVIA - DOBRE STRONY SP. Z O.O. w 2026 r. | 
-10381 Ceny ofertowe mieszkań dewelopera Spravia Glogera spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Glogera.xml
-10376 Ceny ofertowe mieszkań dewelopera Spravia Kołłątajówka spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Kollatajowka.xml
-10371 Ceny ofertowe mieszkań dewelopera Spravia Prystora spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Prystora.xml
-10377 Ceny ofertowe mieszkań dewelopera Spravia Drewny spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Drewny.xml
-23151 Ceny ofertowe mieszkań dewelopera SPRAVIA - PRZY UNII IV sp. z o.o. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_IV.xml
-31964 Ceny ofertowe mieszkań dewelopera SPRAVIA - DOBRE STRONY SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Dobre_Strony.xml
-10372 Ceny ofertowe mieszkań dewelopera Spravia – Zaspa Wygodnie spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Zaspa_Wygodnie.xml
-10380 Ceny ofertowe mieszkań dewelopera Spravia – Ogrody Nałkowskiej spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Ogrody_Nalkowskiej.xml
-10373 Ceny ofertowe mieszkań dewelopera Spravia Wiślany Mokotów spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Wislany_Mokotow.xml
-10370 Ceny ofertowe mieszkań dewelopera Spravia – Przy Unii III spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_III.xml
-10368 Ceny ofertowe mieszkań dewelopera Spravia – Przy Unii II spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_II.xml
-10384 Ceny ofertowe mieszkań dewelopera Spravia Via Familia spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Via_Familia.xml
-10378 Ceny ofertowe mieszkań dewelopera Spravia – Bokserska 2 spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Bokserska_2.xml
-10369 Ceny ofertowe mieszkań dewelopera Spravia – Nowy Grabiszyn spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Nowy_Grabiszyn.xml
-10375 Ceny ofertowe mieszkań dewelopera Spravia – Dmowskiego 64 spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Dmowskiego_64.xml
-### Budimex
-8786 Ceny ofertowe mieszkań dewelopera BUDIMEX D | 
-10409 Ceny ofertowe mieszkań dewelopera BUDIMEX D Sp. z o.o. - inwestycja Witosa Park w 2026 r. | https://budimex.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-2.xml
-### Avia
-37618 Ceny ofertowe mieszkań dewelopera Moderator Wczasowa Sp. z o.o. Sp.j - inwestycja AVIA III w 2026 r. | https://moderator.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml
-### Towers
-7085 River Towers - ceny ofertowe mieszkań (2025r.) | 
-7020 Capital Towers Residence Spółka z ograniczoną odpowiedzialnością | 
-16111 Ceny ofertowe mieszkań dewelopera Capital Towers w 2025 r. | https://capitaltowers.pl/wp-content/uploads/dane-gov-pl/tyczyn/mieszkania-tyczyn.xml
-6977 Ceny ofertowe mieszkań dewelopera Capital Towers Rzeszów w 2025 | 
-22370 Ceny ofertowe mieszkań dewelopera Capital Towers Rzeszów w 2026 r. | 
-16103 Ceny ofertowe mieszkań dewelopera Capital Towers Residence w 2025 r. | https://capitaltowers.pl/wp-content/uploads/dane-gov-pl/boutique/mieszkania-boutique.xml
-### Czyzyny
-### Dabie
-### Centralnie
-1694262 Szkolenia centralne - ocena (2025 r.) | 
-48105 Szkolenia centralne - ocena (2022 r.) | 
-56753 Szkolenia centralne - ocena (2023 r.) | 
-37548 Szkolenia centralne - ocena (2021 r.) | 
-108300 Cennik Inwestycji Park Centralny 2025 | 
-93202 Cennik Inwestycji Park Centralny 2025 | 
-56752 Szkolenia centralne - tematy i uczestnicy (2023 r.) | 
-48104 Szkolenia centralne - tematy i uczestnicy (2022 r.) | 
-18155 Szkolenia centralne – ocena (2018 r.) | 
-37602 Szkolenia centralne - tematy i uczestnicy (2021 r.) | 
-30688 Szkolenia centralne – tematy i uczestnicy (2020 r.) | 
-24521 Szkolenia centralne - tematy i uczestnicy (2019 r.) | 
-18156 Szkolenia centralne – tematy i uczestnicy (2018 r.) | 
-1686683 Liczba uczestników poszczególnych szkoleń centralnych (2025 r.) | 
-79911 Prospekt informacyjny inwestycji dewloperskiej Park Centralny Gdynia | 
-18268 Plan szkoleń centralnych w służbie cywilnej w 2019 r. | 
-66826 Szkolenia centralne - ocena w 2024 r. | 
-30687 Szkolenia centralne – ocena (2020 r.) | 
-24520 Szkolenia centralne - ocena (2019 r.) | 
-66825 Liczba uczestników poszczególnych szkoleń centralnych (2024 r.) | 
-23923 Przeciętne wynagrodzenie zasadnicze i całkowite w urzędach centralnych w 2019 r. | 
-52337 Centralny Rejestr Farmaceutów Rzeczypospolitej Polskiej | 
-1245 Centralny Rejestr Form Ochrony Przyrody | 
-1187269 Centralny Rejestr Form Ochrony Przyrody | 
-1960 Szkolenia centralne w służbie cywilnej | 
-2285 Formularze KS2017 Park centralny | http://otwartedane.gdynia.pl/
-74331 Wyciąg z centralnego rejestru rzeczoznawców majątkowych_2025 | 
-53058 Wyciąg z centralnego rejestru rzeczoznawców majątkowych_2023 | 
-1950 Plan szkoleń centralnych w służbie cywilnej | 
-54442 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
-54441 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
-54444 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
-1187261 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
-1187262 Centralny Rejestr Form Ochrony Przyrody - użytki ekologiczne | 
-38604 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
-38607 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
-38609 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
-38610 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
-1187245 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
-19770 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
-19773 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
-19771 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
-19775 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
-54439 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
-1187255 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
-1187256 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
-14542 Szkolenia w służbie cywilnej - plan szkoleń centralnych 2018 r. (wersja PDF) | 
-2894518 Wyciąg z Centralnego Rejestru Rzeczoznawców Majątkowych 2026 | 
-14541 Szkolenia w służbie cywilnej - plan szkoleń centralnych 2018 r. (wersja MS Word) | 
-54440 Centralny Rejestr Form Ochrony Przyrody - obszary chronionego krajobrazu | 
-54445 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
-1187265 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
-38602 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
+vidok 229 [('2025-11-07', 'https://serwer382140.lh.pl/Cennik_Antrans_Invest-07-11-2025.csv')] [('2026-11-05', 'https://serwer382140.lh.pl/Cennik_welnowe_apartamenty-2026-11-05-609537.csv'), ('2026-11-05', 'https://serwer382140.lh.pl/Cennik_zagorskie_tarasy-2026-11-05-609537.csv')]
+URL https://serwer382140.lh.pl/Cennik_zagorskie_tarasy-2026-11-05-609537.csv HTTP 200 bytes 219956
+rows 321
+0 Firma
+1 Forma prawna
+2 Numer w Krajowym Rejestrze Sądowym (KRS)
+3 Numer wpisu do Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG)
+4 Numer Identyfikacji Podatkowej (NIP)
+5 Numer identyfikacyjny REGON
+6 Numer telefonu
+7 Adres poczty elektronicznej
+8 Adres strony internetowej
+9 Województwo adresu siedziby albo głównego miejsca wykonywania działalności
+10 Powiat adresu siedziby albo głównego miejsca wykonywania działalności
+11 Gmina adresu siedziby albo głównego miejsca wykonywania działalności
+12 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności
+13 Ulica adresu siedziby albo głównego miejsca wykonywania działalności
+14 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności
+15 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności
+16 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności
+17 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+18 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+19 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+20 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+21 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+22 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+23 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+24 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+25 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+26 Sposób kontaktu nabywcy z podmiotem obowiązanym
+27 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+28 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+30 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+31 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+32 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+33 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+34 Rodzaj nieruchomości
+35 Numer lokalu mieszkalnego albo domu jednorodzinnego, nadany przez podmiot obowiązany
+36 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+37 Data, od której obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+38 Cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz powierzchni użytkowej
+39 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz p
+40 Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy ora
+41 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części bę
+42 Rodzaj części nieruchomości będącej przedmiotem umowy
+43 Oznaczenie części nieruchomości nadane przez podmiot obowiązany
+44 Cena części nieruchomości będącej przedmiotem umowy
+45 Data, od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
+46 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+47 Oznaczenie pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+48 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+49 Data, od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r.
+50 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+51 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+52 Data, od której obowiązuje wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+53 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu um
+54 Wartość innego świadczenia pieniężnego, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
+55 Data, od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego
+56 Adres strony internetowej, pod którym jest dostępny prospekt informacyjny
+['Zagórskie Tarasy Antrans Invest spółka z', 'spółka z ograniczoną odpowiedzialnością', '0001181703', 'X', '6372231414', '542136062', '532793536', 'zagorskietarasy@antransinvest.pl', 'https://antransinvest.pl/inwestycje/zago', 'małopolskie', 'olkuski', 'Olkusz', 'Olkusz', 'ul. Zagaje', '2A', 'X', '32-300', 'małopolskie', 'olkuski', 'Olkusz', 'Olkusz', 'ul. Zagaje', '2A', 'X', '32-300', 'X', 'telefonicznie: 532793536; e-mail: zagors', 'śląskie', 'Sosnowiec', 'Sosnowiec', 'Sosnowiec', 'ul. Romana Dmowskiego', 'X', '41-219', 'lokal mieszkalny', 'M02', '8999.88', '2025-10-07', '298975.90', '2025-10-07', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'https://antransinvest.pl/inwestycje/zago']
+['Zagórskie Tarasy Antrans Invest spółka z', 'spółka z ograniczoną odpowiedzialnością', '0001181703', 'X', '6372231414', '542136062', '532793536', 'zagorskietarasy@antransinvest.pl', 'https://antransinvest.pl/inwestycje/zago', 'małopolskie', 'olkuski', 'Olkusz', 'Olkusz', 'ul. Zagaje', '2A', 'X', '32-300', 'małopolskie', 'olkuski', 'Olkusz', 'Olkusz', 'ul. Zagaje', '2A', 'X', '32-300', 'X', 'telefonicznie: 532793536; e-mail: zagors', 'śląskie', 'Sosnowiec', 'Sosnowiec', 'Sosnowiec', 'ul. Romana Dmowskiego', 'X', '41-219', 'lokal mieszkalny', 'M04', '8758.27', '2025-10-07', '405595.68', '2025-10-07', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'https://antransinvest.pl/inwestycje/zago']
+parsed units: 110
+centralnie 132 [('2026-08-01', 'https://katalog.spravia.pl/dane/danegov/Centralna_2026-08-01.xlsx')] [('2026-12-09', 'https://katalog.spravia.pl/dane/danegov/Centralna_2026-12-09.xlsx'), ('2026-12-10', 'https://katalog.spravia.pl/dane/danegov/Centralna_2026-12-10.xlsx')]
+URL https://katalog.spravia.pl/dane/danegov/Centralna_2026-12-10.xlsx HTTP 200 bytes 82353
+rows 455
+0 Firma
+1 Numer Identyfikacji Podatkowej (NIP)
+2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+19 Sposób kontaktu nabywcy z podmiotem obowiązanym
+20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Rodzaj nieruchomości
+30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
+34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
+35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
+39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pomieszczenia przynależnego
+40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego
+44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu u
+45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
+46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiąza
+47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia
+['SPRAVIA - NORREN SP. Z O.O.', '5273113467', 'Mazowieckie', 'm st. Warszawa', 'Warszawa', 'Warszawa', 'Skierniewicka', '16/20', '', '01-240', 'Małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Orlińskiego', '7A', 'LU 8', '31-878', 'None', 'biuro sprzedaży/formularz kontaktowy na ', 'Małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Centralna', '51E i 51D', '31-586', '20.012176', '50.063441', 'lokal mieszkalny', '2', '14800,00', '2026-07-28 00:05:00', '745328,00', '2026-07-28 00:05:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'Nabywca będzie wnosił na konto podane pr', 'X', 'X', '2']
+['SPRAVIA - NORREN SP. Z O.O.', '5273113467', 'Mazowieckie', 'm st. Warszawa', 'Warszawa', 'Warszawa', 'Skierniewicka', '16/20', '', '01-240', 'Małopolskie', 'Kraków', 'Kraków', 'Kraków', 'ul. Orlińskiego', '7A', 'LU 8', '31-878', 'None', 'biuro sprzedaży/formularz kontaktowy na ', 'Małopolskie', 'Kraków', 'Kraków', 'Kraków', 'Centralna', '51E i 51D', '31-586', '20.012176', '50.063441', 'lokal mieszkalny', '3', '13500,00', '2026-07-28 00:05:00', '953910,00', '2026-07-28 00:05:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'Nabywca będzie wnosił na konto podane pr', 'X', 'X', '3']
+parsed units: 241
+avia 130 [('2026-08-03', 'https://moderator.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20260803-dfe4ab18-19/Historia-cen-mieszkan-moderator_wczasowa_sp_z_o_o_sp_j-avia-iii-id-3-2026-08-03.csv')] [('2026-12-09', 'https://moderator.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261209-d504be87-19/Historia-cen-mieszkan-moderator_wczasowa_sp_z_o_o_sp_j-avia-iii-id-3-2026-12-09.csv'), ('2026-12-10', 'https://moderator.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261210-487feeae-19/Historia-cen-mieszkan-moderator_wczasowa_sp_z_o_o_sp_j-avia-iii-id-3-2026-12-10.csv')]
+URL https://moderator.voxdeveloper.com/files/dane_gov_pl/price_changes_csv/20261210-487feeae-19/Historia-cen-mieszkan-moderator_wczasowa_sp_z_o_o_sp_j-avia-iii-id-3-2026-12-10.csv HTTP 200 bytes 93910
+rows 225
+0 Firma
+1 Numer identyfikacji podatkowej (NIP)
+2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
+10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+19 Sposób kontaktu nabywcy z podmiotem obowiązanym
+20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Rodzaj nieruchomości
+30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
+34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
+35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
+39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
+43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu u
+45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
+46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiąza
+47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
+['Moderator Wczasowa Sp. z o.o. Sp.j', '9671425317', 'kujawsko-pomorskie', 'X', 'X', 'Bydgoszcz', 'Marszałka Focha', '12', 'X', '85-070', 'kujawsko-pomorskie', 'Bydgoszcz', 'Bydgoszcz', 'Bydgoszcz', 'Marszałka Focha', '12', 'X', '85-070', 'X', 'X', 'X', 'X', 'X', 'Bydgoszcz', 'Przyłęcka', '3', '85-155', '18.003992', '53.104851', 'lokal mieszkalny', '3 - 1_074dd9bb-eb15-48e4-9844-e89fdcc0aa', '10400.00', '2026-08-03 00:00:00', '427856.00', '2026-08-03 00:00:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Moderator Wczasowa Sp. z o.o. Sp.j', '9671425317', 'kujawsko-pomorskie', 'X', 'X', 'Bydgoszcz', 'Marszałka Focha', '12', 'X', '85-070', 'kujawsko-pomorskie', 'Bydgoszcz', 'Bydgoszcz', 'Bydgoszcz', 'Marszałka Focha', '12', 'X', '85-070', 'X', 'X', 'X', 'X', 'X', 'Bydgoszcz', 'Przyłęcka', '3', '85-155', '18.003992', '53.104851', 'lokal mieszkalny', '3 - 2_3a30f24b-f69d-4125-a380-d03ed395c6', '10400.00', '2026-08-03 00:00:00', '427752.00', '2026-08-03 00:00:00', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+parsed units: 111
