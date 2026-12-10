@@ -1,9 +1,9 @@
 {
  "nowopark": {
-  "files": 394,
+  "files": 395,
   "range": [
    "2025-11-14",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -16,10 +16,10 @@
   }
  },
  "nowedabie": {
-  "files": 73,
+  "files": 74,
   "range": [
    "2026-09-28",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -32,26 +32,26 @@
   }
  },
  "dasta3": {
-  "files": 455,
+  "files": 456,
   "range": [
    "2025-09-11",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "todo": 0,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "dasta-dabska": {
-    "snapshots": 65,
+    "snapshots": 66,
     "latest_units": 130
    }
   }
  },
  "proins": {
-  "files": 453,
+  "files": 454,
   "range": [
    "2025-09-11",
-   "2026-12-07"
+   "2026-12-08"
   ],
   "todo": 0,
   "errors": [],
@@ -66,8 +66,8 @@
  "symbioza": {
   "files": 1,
   "range": [
-   "2026-12-08",
-   "2026-12-08"
+   "2026-12-09",
+   "2026-12-09"
   ],
   "todo": 0,
   "errors": [],
@@ -80,26 +80,26 @@
   }
  },
  "atal": {
-  "files": 451,
+  "files": 452,
   "range": [
    "2025-09-11",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "todo": 0,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "atal-zakole": {
-    "snapshots": 65,
+    "snapshots": 66,
     "latest_units": 115
    }
   }
  },
  "skanska": {
-  "files": 456,
+  "files": 457,
   "range": [
    "2025-09-10",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -116,62 +116,62 @@
   }
  },
  "noho": {
-  "files": 456,
+  "files": 457,
   "range": [
    "2025-09-07",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "todo": 0,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "noho-mogilska": {
-    "snapshots": 66,
+    "snapshots": 67,
     "latest_units": 416
    }
   }
  },
  "bryksy": {
-  "files": 183,
+  "files": 184,
   "range": [
    "2026-08-13",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "todo": 0,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "bryksy-bluszcz": {
-    "snapshots": 17,
+    "snapshots": 18,
     "latest_units": 24
    }
   }
  },
  "dd": {
-  "files": 462,
+  "files": 463,
   "range": [
    "2025-09-03",
-   "2026-12-08"
+   "2026-12-09"
   ],
-  "todo": 0,
+  "todo": 1,
   "errors": [],
   "error_count": 0,
   "inv": {
    "dd-przystanek-pradnik": {
-    "snapshots": 66,
+    "snapshots": 67,
     "latest_units": 228
    },
    "dd-wielicka": {
-    "snapshots": 66,
+    "snapshots": 67,
     "latest_units": 160
    }
   }
  },
  "cyrino": {
-  "files": 17,
+  "files": 18,
   "range": [
    "2026-11-23",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -184,10 +184,10 @@
   }
  },
  "develia-sa": {
-  "files": 502,
+  "files": 503,
   "range": [
    "2025-07-23",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -200,10 +200,10 @@
   }
  },
  "imperial": {
-  "files": 233,
+  "files": 234,
   "range": [
    "2026-04-21",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -216,10 +216,10 @@
   }
  },
  "cascada": {
-  "files": 233,
+  "files": 234,
   "range": [
    "2026-04-21",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
@@ -232,10 +232,10 @@
   }
  },
  "cityvibe": {
-  "files": 240,
+  "files": 241,
   "range": [
    "2026-04-14",
-   "2026-12-09"
+   "2026-12-10"
   ],
   "todo": 0,
   "errors": [],
