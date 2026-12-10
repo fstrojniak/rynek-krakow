@@ -1,29 +1,6 @@
-vidok 117 [('2025-09-11', 'https://api.dane.gov.pl/media/resources/20250911/Vidok.xlsx')] [('2026-09-14', 'https://api.dane.gov.pl/media/resources/20260914/Vidok.xlsx'), ('2026-09-15', 'https://api.dane.gov.pl/media/resources/20260915/Vidok.xlsx')]
-URL https://api.dane.gov.pl/media/resources/20260915/Vidok.xlsx HTTP 200 bytes 186842
-rows 152
-0 ID
-1 Data modyfikacji
-2 Inwestycja
-3 Numer mieszkania
-4 Budynek
-5 Piętro
-6 Ilość pokoi
-7 Uklad
-8 Powierzchnia użytkowa
-9 Powierzchnia sprzedażowa
-10 Taras
-11 Loggia
-12 Cena
-13 Cena za m2
-14 Historia cen - daty
-15 Historia cen - ceny
-16 Dostępność
-17 Karta mieszkania PDF
-18 Karta mieszkania JPG
-19 Prospekt
-20 None
-21 None
-22 None
-['Vidok_A.M.01', 'None', 'Vidok', 'A.M.01', 'A', '1', '4', '4A + ŁAZ + WC', '74,40', '0,00', '0,00', '38,90', '828405', '11134.48', '11-09-2025', '981075,00', 'dostępne', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'None', 'None', 'None']
-['Vidok_A.M.02', 'None', 'Vidok', 'A.M.02', 'A', '1', '1', '1A + ŁAZ', '28,56', '0,00', '0,00', '7,62', '385005', '13480.57', '11-09-2025', '442210,00', 'rezerwacja', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'None', 'None', 'None']
-parsed units: 0
+### Zielinski
+### Zieliński
+10188 Ceny ofertowe S1 Zieliński Development Sp. z o.o. w 2025 r. | 
+13927 Ceny ofertowe S1 Zieliński Development Sp. z o.o. w 2025 r. | 
+7293 Ceny ofertowe mieszkań dewelopera LOKUM Sylwia Woźnicka, Paweł Zieliński Sp. Jawna w 2025 r. | 
+### Pilotow
