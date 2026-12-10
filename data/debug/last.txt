@@ -1,8 +1,23 @@
-##### https://rynekpierwotny.pl/oferty/rogala-development-sp-z-oo/osiedle-symbioza-krakow-czyzyny-15079/
-LEN 19248
-##### https://rynekpierwotny.pl/oferty/bryksy/bluszcz-apartamenty-krakow-podgorze-18597/
-LEN 19321
-##### https://rynekpierwotny.pl/oferty/develia/city-vibe-krakow-podgorze-15916/
-LEN 19732
-##### https://rynekpierwotny.pl/oferty/semaco/nowopark-krakow-czyzyny-20590/
-LEN 19089
+##### https://residenzabelcanto.pl/
+LEN 23184
+COUNT Dostępne 23
+## Dostępne :: ej Piętro - od najniższego Piętro - od najwyższego Numer - od najmniejszego Numer - od największego Dostępne Residenza Belcanto Mieszkanie nr 1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępn
+## Dostępne ::  1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępn
+## Dostępne ::  2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 3 Zapytaj 891 000 zł 20 000 zł /m 2 Powierzchnia 44.55 m 2 + 25.48 m 2 Pokoje 2 pok. Piętro Parter Dostępn
+COUNT Rezerwacja 15
+## Rezerwacja ::  zł zł Liczba pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najd
+## Rezerwacja ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najmniejszych Pow
+## Rezerwacja ::  wyświetlania: Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najd
+COUNT Sprzedane 14
+## Sprzedane ::  pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Pow
+## Sprzedane :: rtuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najm
+## Sprzedane :: : Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Pow
+COUNT page=d 0
+COUNT Zobacz 84
+## Zobacz :: rka lokatorska Nr 1 Residenza Belcanto Piętro -1 Powierzchnia 2.66 m 2 Cena 23 940 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 2 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapy
+## Zobacz :: rka lokatorska Nr 2 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 3 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapy
+## Zobacz :: rka lokatorska Nr 3 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 4 Residenza Belcanto Piętro -1 Powierzchnia 4.07 m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 5 R
+##### https://residenzabelcanto.pl/oferta/residenza-belcanto/
+ERR <HTTPError 404: 'Not Found'>
+##### https://residenzabelcanto.pl/oferta/residenza-belcanto/?page=2
+ERR <HTTPError 404: 'Not Found'>
