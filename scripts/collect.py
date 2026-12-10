@@ -349,6 +349,7 @@ if __name__ == "__main__":
             t = _h.unescape(_re.sub(r"\s+", " ", _re.sub(r"<[^>]+>", " ", t)))
             print("LEN", len(t))
             for kw in sys.argv[3:]:
+                print("COUNT", kw, len(_re.findall(kw, t, _re.I)))
                 for mm in list(_re.finditer(kw, t, _re.I))[:3]:
                     print("##", kw, "::", t[max(0, mm.start()-100):mm.end()+140])
     elif m == "search":
