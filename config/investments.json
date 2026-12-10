@@ -115,6 +115,15 @@
     ".xlsx",
     ".json"
    ]
+  },
+  "belcanto": {
+   "kind": "catalog",
+   "url": "https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices.xml",
+   "ext": [
+    ".csv",
+    ".xlsx",
+    ".json"
+   ]
   }
  },
  "investments": [
@@ -140,6 +149,14 @@
    "source": "nowedabie",
    "match": [],
    "internal": true
+  },
+  {
+   "id": "belcanto",
+   "name": "Rezidenza Belcanto (Kordylewskiego)",
+   "developer": "Semaco / Q3D",
+   "own": true,
+   "source": "belcanto",
+   "match": []
   },
   {
    "id": "dasta-dabska",
