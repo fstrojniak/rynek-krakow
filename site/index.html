@@ -86,16 +86,17 @@
     <h2>Jak czytać te dane</h2>
     <ul class="notes">
       <li>Źródło: jawność cen mieszkań (ustawa o ujawnianiu cen, dane.gov.pl i pliki publikowane przez deweloperów). To <b>ceny ofertowe</b>, nie transakcyjne – rabaty i negocjacje nie są widoczne.</li>
-      <li><b>Sprzedane</b>: w naszych inwestycjach (Nowopark, Nowe Dąbie) to <b>umowy deweloperskie</b> z naszych wykazów umów (rezerwacje liczone osobno). U konkurencji to lokale, które <b>zniknęły z publicznego cennika</b> – plik nie mówi, czy powodem jest umowa deweloperska, czy rezerwacja, więc to bliskie przybliżenie tempa sprzedaży, nie liczba umów. Umowy przenoszące własność (po odbiorze budynku) nie są tu mierzone.</li>
+      <li><b>Sprzedane</b>: w naszych inwestycjach (Nowopark, Nowe Dąbie) to <b>umowy deweloperskie</b> z naszych wykazów umów (rezerwacje liczone osobno). Belcanto: wszystkich lokali jest 121, w pliku publicznym 112, a różnicę (lokale sprzedane wewnątrz zarządu) liczymy jako sprzedane (≈). U konkurencji to lokale, które <b>zniknęły z publicznego cennika</b> – plik nie mówi, czy powodem jest umowa deweloperska, czy rezerwacja, więc to bliskie przybliżenie tempa sprzedaży, nie liczba umów. Umowy przenoszące własność (po odbiorze budynku) nie są tu mierzone.</li>
       <li><b>≈ szacunek</b>: gdy plik dewelopera nie pokazuje, które lokale są sprzedane (cały budynek na liście), albo historia jest zbyt krótka, liczymy: sprzedane ≈ liczba lokali w inwestycji − dostępne; tempo = sprzedane ÷ miesiące od pierwszej ceny w pliku (lub od daty podanej w konfiguracji). To średnia za cały okres, nie rozkład miesięczny.</li>
       <li><b>Zapas</b> = dostępne lokale ÷ tempo sprzedaży (ile miesięcy zajęłaby sprzedaż obecnej oferty przy dotychczasowym tempie).</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
       <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
+      <li><b>Źródło nadrzędne</b>: dla Belcanto, Cyrino, Centralnie! Czyżyny, Proins i Dom Development liczby bierzemy z plików dewelopera, bez porównywania z portalami (portale bywają niepełne lub obejmują inny zakres). Masowe zmiany w pliku (np. nowe zaokrąglenia metrażu i cen w jednym tygodniu) nie są liczone jako sprzedaż.</li>
       <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – z domiporta.pl). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
       <li>Sprzedaż raportujemy od 1 stycznia 2026 (lub od pierwszego pliku, jeśli deweloper opublikował go później – kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
-      <li>Dane odświeżają się automatycznie we wtorki i czwartki rano.</li>
+      <li>Dane odświeżają się automatycznie we wtorki i czwartki rano (nigdy w poniedziałek). Nasze liczby umów i rezerwacji są odczytywane z wykazów na dysku w biurze tuż przed odświeżeniem; jeśli komputer w biurze jest wyłączony, panel używa poprzedniego odczytu (data w uwagach przy inwestycji).</li>
     </ul>
   </section>
 </main>
