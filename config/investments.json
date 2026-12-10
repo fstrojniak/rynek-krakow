@@ -116,13 +116,6 @@
     ".json"
    ]
   },
-  "vidok": {
-   "kind": "api",
-   "datasets": [
-    13927,
-    10188
-   ]
-  },
   "centralnie": {
    "kind": "catalog",
    "url": "https://katalog.spravia.pl/dane/danegov/Centralna.xml",
@@ -401,16 +394,8 @@
    }
   },
   {
-   "id": "vidok",
-   "name": "Sołtysowska Vidok (Zieliński Dev.)",
-   "developer": "Zieliński Development",
-   "own": false,
-   "source": "vidok",
-   "match": []
-  },
-  {
    "id": "centralnie-czyzyny",
-   "name": "Centralnie! Czyżyny (Spravia)",
+   "name": "Centralnie! Czyżyny (Spravia, Centralna 51D/E)",
    "developer": "Spravia",
    "own": false,
    "source": "centralnie",
