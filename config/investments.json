@@ -119,8 +119,8 @@
   "vidok": {
    "kind": "api",
    "datasets": [
-    9692,
-    6918
+    13927,
+    10188
    ]
   },
   "centralnie": {
@@ -402,8 +402,8 @@
   },
   {
    "id": "vidok",
-   "name": "Vidok (Sołtysowska)",
-   "developer": "Vidok Antrans Invest",
+   "name": "Sołtysowska Vidok (Zieliński Dev.)",
+   "developer": "Zieliński Development",
    "own": false,
    "source": "vidok",
    "match": []
