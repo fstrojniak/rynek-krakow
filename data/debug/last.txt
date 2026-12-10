@@ -1,54 +1,63 @@
-vidok 385 [('2025-11-21', 'https://osiedlevidok.com.pl/wp-content/uploads/raporty/vr-a3-ceny-2025-11-21.csv')] [('2026-12-09', 'https://osiedlevidok.com.pl/wp-content/uploads/raporty/mieszkania-vidok-investment-2026-12-09.csv'), ('2026-12-10', 'https://osiedlevidok.com.pl/wp-content/uploads/raporty/mieszkania-vidok-investment-2026-12-10.csv')]
-URL https://osiedlevidok.com.pl/wp-content/uploads/raporty/mieszkania-vidok-investment-2026-12-10.csv HTTP 200 bytes 12511
-rows 19
+vidok 72 [('2026-10-18', 'https://api.dane.gov.pl/media/resources/20261103/Cennik_vidok-2026-10-18-505639_4a1a99e7.csv')] [('2026-12-08', 'https://api.dane.gov.pl/media/resources/20261208/Cennik_vidok-2026-12-08-817518_2d094130.csv'), ('2026-12-09', 'https://api.dane.gov.pl/media/resources/20261209/Cennik_vidok-2026-12-09-823855_e37584be.csv')]
+URL https://api.dane.gov.pl/media/resources/20261209/Cennik_vidok-2026-12-09-823855_e37584be.csv HTTP 200 bytes 197424
+rows 342
 0 Firma
-1 Numer identyfikacji podatkowej (NIP)
-2 Województwo adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-3 Powiat adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-4 Gmina adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-5 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-6 Ulica adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-7 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-8 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-9 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności gospodarczej
-10 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
-11 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
-12 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
-13 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
-14 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
-15 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
-16 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
-17 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
-18 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
-19 Sposób kontaktu nabywcy z podmiotem obowiązanym
-20 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-21 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-22 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-23 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-24 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-25 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-26 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-27 Długość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-28 Szerokość geograficzna punktu określającego lokalizację przestrzenną przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-29 Rodzaj nieruchomości
-30 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego
-31 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-32 Data i czas, od których obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-33 Cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części będących przedmiotem umowy
-34 Data i czas, od których obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego lub ich części
-35 Rodzaj pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-36 Identyfikator pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-37 Cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-38 Data i czas, od których obowiązuje cena pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
-39 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pomieszczenia przynależnego
-40 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
-41 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
-42 Data i czas, od których obowiązuje wartość praw niezbędnych do korzystania z lokalu mieszkalnego albo domu jednorodzinnego
-43 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego
-44 Wyszczególnienie rodzaju innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu u
-45 Wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
-46 Data i czas, od których obowiązuje wartość innego świadczenia pieniężnego, które nabywca jest zobowiązany spełnić na rzecz podmiotu obowiąza
-47 Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia
-['VIDOK INVESTMENT', '6751745666', 'małopolskie', 'chrzanowski', 'Trzebinia', 'Młoszowa', 'Trzebińska', '74a', 'X', '32-540', 'małopolskie', 'chrzanowski', 'trzebinia', 'Młoszowa', 'Trzebińska', '74a', 'X', '32-540', 'X', 'mailowy i telefoniczny', 'małopolskie', 'chrzanowski', 'trzebinia', 'Młoszowa', 'Trzebińska', 'X', '32-540', '19,484212', '50,159313', 'lokal mieszkalny', 'B1.1.1', '7750,00', '2026-04-08 13:13:09', '494062,50', '2026-04-08 13:13:09', 'X', 'X', 'X', 'X', 'X', 'udział w działce drogowej o nr 1825', '0,00', '2026-04-08 13:13:09', 'B1.1.1', 'X', 'X', 'X', 'X']
-['VIDOK INVESTMENT', '6751745666', 'małopolskie', 'chrzanowski', 'Trzebinia', 'Młoszowa', 'Trzebińska', '74a', 'X', '32-540', 'małopolskie', 'chrzanowski', 'trzebinia', 'Młoszowa', 'Trzebińska', '74a', 'X', '32-540', 'X', 'mailowy i telefoniczny', 'małopolskie', 'chrzanowski', 'trzebinia', 'Młoszowa', 'Trzebińska', 'X', '32-540', '19,484212', '50,159313', 'lokal mieszkalny', 'B1.1.13', '8000,00', '2026-04-13 09:52:58', '510000,00', '2026-04-13 09:52:58', 'X', 'X', 'X', 'X', 'X', 'udział w działce drogowej o nr 1825', '0,00', '2026-04-13 09:52:58', 'B1.1.13', 'X', 'X', 'X', 'X']
-parsed units: 18
+1 Forma prawna
+2 Numer w Krajowym Rejestrze Sądowym (KRS)
+3 Numer wpisu do Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG)
+4 Numer Identyfikacji Podatkowej (NIP)
+5 Numer identyfikacyjny REGON
+6 Numer telefonu
+7 Adres poczty elektronicznej
+8 Adres strony internetowej
+9 Województwo adresu siedziby albo głównego miejsca wykonywania działalności
+10 Powiat adresu siedziby albo głównego miejsca wykonywania działalności
+11 Gmina adresu siedziby albo głównego miejsca wykonywania działalności
+12 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności
+13 Ulica adresu siedziby albo głównego miejsca wykonywania działalności
+14 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności
+15 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności
+16 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności
+17 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
+18 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
+19 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
+20 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
+21 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
+22 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
+23 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
+24 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
+25 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
+26 Sposób kontaktu nabywcy z podmiotem obowiązanym
+27 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+28 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+29 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+30 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+31 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+32 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+33 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
+34 Rodzaj nieruchomości
+35 Numer lokalu mieszkalnego albo domu jednorodzinnego, nadany przez podmiot obowiązany
+36 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+37 Data, od której obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
+38 Cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz powierzchni użytkowej
+39 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz p
+40 Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy ora
+41 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części bę
+42 Rodzaj części nieruchomości będącej przedmiotem umowy
+43 Oznaczenie części nieruchomości nadane przez podmiot obowiązany
+44 Cena części nieruchomości będącej przedmiotem umowy
+45 Data, od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
+46 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+47 Oznaczenie pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+48 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
+49 Data, od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r.
+50 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+51 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+52 Data, od której obowiązuje wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
+53 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu um
+54 Wartość innego świadczenia pieniężnego, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
+55 Data, od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego
+56 Adres strony internetowej, pod którym jest dostępny prospekt informacyjny
+['Vidok Antrans Invest spółka z ograniczon', 'spółka z ograniczoną odpowiedzialnością', '0001111877', 'X', '6372226264', '528941700', '+48539868645', 'vidok@antransinvest.pl', 'https://antransinvest.pl/inwestycje/vido', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'X', 'telefonicznie: +48539868645; e-mail: vid', 'Śląskie', 'Katowice', 'Katowice', 'Katowice', 'Kozielska', '13', '40-118', 'lokal mieszkalny', 'A.M.01', '8890.32', '2026-11-05', '661440.00', '2026-11-05', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+['Vidok Antrans Invest spółka z ograniczon', 'spółka z ograniczoną odpowiedzialnością', '0001111877', 'X', '6372226264', '528941700', '+48539868645', 'vidok@antransinvest.pl', 'https://antransinvest.pl/inwestycje/vido', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'X', 'telefonicznie: +48539868645; e-mail: vid', 'Śląskie', 'Katowice', 'Katowice', 'Katowice', 'Kozielska', '13', '40-118', 'lokal mieszkalny', 'A.M.02', '11480.57', '2026-11-05', '327885.00', '2026-11-05', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
+parsed units: 131
