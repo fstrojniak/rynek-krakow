@@ -158,11 +158,12 @@ def apply_internal(inv, res, cur, warn):
     month = defaultdict(lambda: {"n": 0, "v": 0.0, "a": 0.0})
     for a, p, m in contracts:
         if m:
+            m = m[:7]
             month[m]["n"] += 1; month[m]["v"] += a * p; month[m]["a"] += a
     res["monthly"] = [{"month": m, "sold": v["n"], "avg_ppm2": round(v["v"] / v["a"])} for m, v in sorted(month.items())]
     undated = sum(1 for c in contracts if not c[2])
     cut = (date.fromisoformat(res["last_date"]) - timedelta(days=30)).isoformat()[:7]
-    res["sold_last_30d"] = sum(1 for c in contracts if c[2] and c[2] >= cut)
+    res["sold_last_30d"] = sum(1 for c in contracts if c[2] and c[2][:7] >= cut)
     res["sold_undated"] = undated
     res["history"] = [{"date": h["date"], "available": None, "avg_ppm2": None, "sold_cum": None} for h in res["history"]][:0]
     res["history"].append({"date": res["last_date"], "available": res["available"]["count"], "avg_ppm2": res["available"]["avg_ppm2"], "sold_cum": res["sold"]["count"]})

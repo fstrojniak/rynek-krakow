@@ -318,6 +318,11 @@ if __name__ == "__main__":
         ds(*sys.argv[2:])
     elif m == "peek":
         peek(sys.argv[2], sys.argv[3])
+    elif m == "peekall":
+        day = sys.argv[2]
+        for k in sys.argv[3:]:
+            try: peek(k, day)
+            except Exception as e: print("ERR", k, repr(e)[:100])
     elif m == "web":
         import re as _re, html as _h, urllib.request as _u
         req = _u.Request(sys.argv[2], headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36", "Accept-Language": "pl-PL,pl;q=0.9"})
