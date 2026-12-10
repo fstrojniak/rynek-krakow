@@ -1,23 +1,148 @@
-##### https://residenzabelcanto.pl/
-LEN 23184
-COUNT Dostępne 23
-## Dostępne :: ej Piętro - od najniższego Piętro - od najwyższego Numer - od najmniejszego Numer - od największego Dostępne Residenza Belcanto Mieszkanie nr 1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępn
-## Dostępne ::  1 Zapytaj 656 700 zł 22 000 zł /m 2 Powierzchnia 29.85 m 2 + 20.57 m 2 Pokoje 1 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępn
-## Dostępne ::  2 Zapytaj 901 800 zł 20 000 zł /m 2 Powierzchnia 45.09 m 2 + 25.47 m 2 Pokoje 2 pok. Piętro Parter Dostępne Residenza Belcanto Mieszkanie nr 3 Zapytaj 891 000 zł 20 000 zł /m 2 Powierzchnia 44.55 m 2 + 25.48 m 2 Pokoje 2 pok. Piętro Parter Dostępn
-COUNT Rezerwacja 15
-## Rezerwacja ::  zł zł Liczba pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najd
-## Rezerwacja ::  Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najmniejszych Pow
-## Rezerwacja ::  wyświetlania: Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najd
-COUNT Sprzedane 14
-## Sprzedane ::  pokoi 1 2 3 4 5 Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Pow
-## Sprzedane :: rtuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Powierzchnia - od najm
-## Sprzedane :: : Tabela Kafelki Sortuj: Sortuj Klatka - od A do Z Klatka - od Z do A Status - wolne / rezerwacja / sprzedane Status - sprzedane / rezerwacja / wolne Cena - od najtańszych Cena - od najdroższych Cena m² - od najtańszych Cena m² - od najdroższych Pow
-COUNT page=d 0
-COUNT Zobacz 84
-## Zobacz :: rka lokatorska Nr 1 Residenza Belcanto Piętro -1 Powierzchnia 2.66 m 2 Cena 23 940 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 2 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapy
-## Zobacz :: rka lokatorska Nr 2 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 3 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapy
-## Zobacz :: rka lokatorska Nr 3 Residenza Belcanto Piętro -1 Powierzchnia 2.68 m 2 Cena 24 120 zł 9 000 zł /m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 4 Residenza Belcanto Piętro -1 Powierzchnia 4.07 m 2 Zobacz Zapytaj Zapytaj Komórka lokatorska Nr 5 R
-##### https://residenzabelcanto.pl/oferta/residenza-belcanto/
-ERR <HTTPError 404: 'Not Found'>
-##### https://residenzabelcanto.pl/oferta/residenza-belcanto/?page=2
-ERR <HTTPError 404: 'Not Found'>
+### Vidok
+6918 Cennik Vidok | 
+2931890 CENNIK VIDOK | 
+1126555 CENNIK VIDOK | 
+1120026 CENNIK VIDOK | 
+1114843 CENNIK VIDOK | 
+1109295 CENNIK VIDOK | 
+1104187 CENNIK VIDOK | 
+1098966 CENNIK VIDOK | 
+1093284 CENNIK VIDOK | 
+1088624 CENNIK VIDOK | 
+1083964 CENNIK VIDOK | 
+1077570 CENNIK VIDOK | 
+1072251 CENNIK VIDOK | 
+1066860 CENNIK VIDOK | 
+1061526 CENNIK VIDOK | 
+1055756 CENNIK VIDOK | 
+1051232 CENNIK VIDOK | 
+1046510 CENNIK VIDOK | 
+1041292 CENNIK VIDOK | 
+989544 CENNIK VIDOK | 
+946350 CENNIK VIDOK | 
+903612 cennik vidok | 
+606822 CENNIK VIDOK | 
+590569 CENNIK VIDOK | 
+575548 CENNIK VIDOK | 
+286152 CENNIK VIDOK | 
+261192 cennik vidok | 
+253505 cennik vidok | 
+232479 cennik vidok | 
+224485 cennik vidok | 
+217176 cennik vidok | 
+210183 CENNIK VIDOK | 
+203257 CENNIK VIDOK | 
+179261 CENNIK VIDOK | 
+171303 CENNIK VIDOK | 
+156107 CENNIK VIDOK | 
+128227 CENNIK VIDOK | 
+117636 CENNIK VIDOK | 
+144468 CENNIK VIDOK | 
+136660 CENNIK VIDOK | 
+124452 CENNIK VIDOK | 
+108630 CENNIK VIDOK | 
+185697 CENNIK VIDOK | 
+161720 CENNIK VIDOK | 
+97561 CENNIK VIDOK | 
+87006 CENNIK VIDOK | 
+94175 CENNIK VIDOK | 
+83888 CENNIK VIDOK | 
+6918 Cennik Vidok | 
+9692 Ceny lokali mieszkalnych Sołtysowska Vidok w Krakowie | 
+42821 Ceny ofertowe mieszkań z inwestycji Vidok dewelopera Vidok Antrans Invest spółka z ograniczoną odpowiedzialnością | https://serwer382140.lh.pl/wp-content/uploads/konfiguracja-dane-gov.xml
+43135 Ceny ofertowe mieszkań z inwestycji Vidok dewelopera Vidok Antrans Invest spółka z ograniczoną odpowiedzialnością | https://serwer382140.lh.pl/0001111877_konfiguracja-dane-gov.xml
+31176 Ceny ofertowe mieszkań dewelopera VIDOK INVESTMENT w 2026 r. | http://osiedlevidok.com.pl/images/ceny/ceny.xml
+31175 Ceny ofertowe mieszkań dewelopera VIDOK INVESTMENT w 2025 r. | http://osiedlevidok.com.pl/images/ceny/ceny.xml
+### Spravia
+37664 Ceny ofertowe mieszkań dewelopera SPRAVIA - NORREN SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Centralna.xml
+31407 Ceny ofertowe mieszkań dewelopera SPRAVIA - JELENIOGÓRSKA SP Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Jeleniogorska.xml
+23490 Ceny ofertowe mieszkań dewelopera SPRAVIA - ARCHITEKTÓW SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Architektow.xml
+39285 Ceny ofertowe mieszkań dewelopera SPRAVIA - NORREN SP. Z O.O. w 2026 r. | 
+39283 Ceny ofertowe mieszkań dewelopera SPRAVIA - JELENIOGÓRSKA SP Z O.O. w 2026 r. | 
+10367 Ceny ofertowe mieszkań dewelopera Spravia spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia.xml
+28850 Ceny ofertowe mieszkań dewelopera SPRAVIA NORREN GDYNIA sp. z o.o. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Norren.xml
+10374 Ceny ofertowe mieszkań dewelopera Spravia Aalto spółka z ograniczoną odpowiedzialnością   w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Aalto.xml
+39284 Ceny ofertowe mieszkań dewelopera SPRAVIA - DOBRE STRONY SP. Z O.O. w 2026 r. | 
+10381 Ceny ofertowe mieszkań dewelopera Spravia Glogera spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Glogera.xml
+10376 Ceny ofertowe mieszkań dewelopera Spravia Kołłątajówka spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Kollatajowka.xml
+10371 Ceny ofertowe mieszkań dewelopera Spravia Prystora spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Prystora.xml
+10377 Ceny ofertowe mieszkań dewelopera Spravia Drewny spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Drewny.xml
+23151 Ceny ofertowe mieszkań dewelopera SPRAVIA - PRZY UNII IV sp. z o.o. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_IV.xml
+31964 Ceny ofertowe mieszkań dewelopera SPRAVIA - DOBRE STRONY SP. Z O.O. w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Dobre_Strony.xml
+10372 Ceny ofertowe mieszkań dewelopera Spravia – Zaspa Wygodnie spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Zaspa_Wygodnie.xml
+10380 Ceny ofertowe mieszkań dewelopera Spravia – Ogrody Nałkowskiej spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Ogrody_Nalkowskiej.xml
+10373 Ceny ofertowe mieszkań dewelopera Spravia Wiślany Mokotów spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Wislany_Mokotow.xml
+10370 Ceny ofertowe mieszkań dewelopera Spravia – Przy Unii III spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_III.xml
+10368 Ceny ofertowe mieszkań dewelopera Spravia – Przy Unii II spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Przy_Unii_II.xml
+10384 Ceny ofertowe mieszkań dewelopera Spravia Via Familia spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Via_Familia.xml
+10378 Ceny ofertowe mieszkań dewelopera Spravia – Bokserska 2 spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Bokserska_2.xml
+10369 Ceny ofertowe mieszkań dewelopera Spravia – Nowy Grabiszyn spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Nowy_Grabiszyn.xml
+10375 Ceny ofertowe mieszkań dewelopera Spravia – Dmowskiego 64 spółka z ograniczoną odpowiedzialnością w 2026 r. | https://katalog.spravia.pl/dane/danegov/Spravia_Dmowskiego_64.xml
+### Budimex
+8786 Ceny ofertowe mieszkań dewelopera BUDIMEX D | 
+10409 Ceny ofertowe mieszkań dewelopera BUDIMEX D Sp. z o.o. - inwestycja Witosa Park w 2026 r. | https://budimex.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-2.xml
+### Avia
+37618 Ceny ofertowe mieszkań dewelopera Moderator Wczasowa Sp. z o.o. Sp.j - inwestycja AVIA III w 2026 r. | https://moderator.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml
+### Towers
+7085 River Towers - ceny ofertowe mieszkań (2025r.) | 
+7020 Capital Towers Residence Spółka z ograniczoną odpowiedzialnością | 
+16111 Ceny ofertowe mieszkań dewelopera Capital Towers w 2025 r. | https://capitaltowers.pl/wp-content/uploads/dane-gov-pl/tyczyn/mieszkania-tyczyn.xml
+6977 Ceny ofertowe mieszkań dewelopera Capital Towers Rzeszów w 2025 | 
+22370 Ceny ofertowe mieszkań dewelopera Capital Towers Rzeszów w 2026 r. | 
+16103 Ceny ofertowe mieszkań dewelopera Capital Towers Residence w 2025 r. | https://capitaltowers.pl/wp-content/uploads/dane-gov-pl/boutique/mieszkania-boutique.xml
+### Czyzyny
+### Dabie
+### Centralnie
+1694262 Szkolenia centralne - ocena (2025 r.) | 
+48105 Szkolenia centralne - ocena (2022 r.) | 
+56753 Szkolenia centralne - ocena (2023 r.) | 
+37548 Szkolenia centralne - ocena (2021 r.) | 
+108300 Cennik Inwestycji Park Centralny 2025 | 
+93202 Cennik Inwestycji Park Centralny 2025 | 
+56752 Szkolenia centralne - tematy i uczestnicy (2023 r.) | 
+48104 Szkolenia centralne - tematy i uczestnicy (2022 r.) | 
+18155 Szkolenia centralne – ocena (2018 r.) | 
+37602 Szkolenia centralne - tematy i uczestnicy (2021 r.) | 
+30688 Szkolenia centralne – tematy i uczestnicy (2020 r.) | 
+24521 Szkolenia centralne - tematy i uczestnicy (2019 r.) | 
+18156 Szkolenia centralne – tematy i uczestnicy (2018 r.) | 
+1686683 Liczba uczestników poszczególnych szkoleń centralnych (2025 r.) | 
+79911 Prospekt informacyjny inwestycji dewloperskiej Park Centralny Gdynia | 
+18268 Plan szkoleń centralnych w służbie cywilnej w 2019 r. | 
+66826 Szkolenia centralne - ocena w 2024 r. | 
+30687 Szkolenia centralne – ocena (2020 r.) | 
+24520 Szkolenia centralne - ocena (2019 r.) | 
+66825 Liczba uczestników poszczególnych szkoleń centralnych (2024 r.) | 
+23923 Przeciętne wynagrodzenie zasadnicze i całkowite w urzędach centralnych w 2019 r. | 
+52337 Centralny Rejestr Farmaceutów Rzeczypospolitej Polskiej | 
+1245 Centralny Rejestr Form Ochrony Przyrody | 
+1187269 Centralny Rejestr Form Ochrony Przyrody | 
+1960 Szkolenia centralne w służbie cywilnej | 
+2285 Formularze KS2017 Park centralny | http://otwartedane.gdynia.pl/
+74331 Wyciąg z centralnego rejestru rzeczoznawców majątkowych_2025 | 
+53058 Wyciąg z centralnego rejestru rzeczoznawców majątkowych_2023 | 
+1950 Plan szkoleń centralnych w służbie cywilnej | 
+54442 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
+54441 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
+54444 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
+1187261 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
+1187262 Centralny Rejestr Form Ochrony Przyrody - użytki ekologiczne | 
+38604 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
+38607 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
+38609 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
+38610 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
+1187245 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
+19770 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
+19773 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
+19771 Centralny Rejestr Form Ochrony Przyrody - parki krajobrazowe | 
+19775 Centralny Rejestr Form Ochrony Przyrody - stanowiska dokumentacyjne | 
+54439 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
+1187255 Centralny Rejestr Form Ochrony Przyrody - parki narodowe | 
+1187256 Centralny Rejestr Form Ochrony Przyrody - rezerwaty przyrody | 
+14542 Szkolenia w służbie cywilnej - plan szkoleń centralnych 2018 r. (wersja PDF) | 
+2894518 Wyciąg z Centralnego Rejestru Rzeczoznawców Majątkowych 2026 | 
+14541 Szkolenia w służbie cywilnej - plan szkoleń centralnych 2018 r. (wersja MS Word) | 
+54440 Centralny Rejestr Form Ochrony Przyrody - obszary chronionego krajobrazu | 
+54445 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
+1187265 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
+38602 Centralny Rejestr Form Ochrony Przyrody - zespoły przyrodniczo-krajobrazowe | 
