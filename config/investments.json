@@ -107,15 +107,6 @@
     ".xlsx"
    ]
   },
-  "cityvibe": {
-   "kind": "catalog",
-   "url": "https://rev2.start.com.pl/api/fis/v1/gov/256/otwartedane.xml",
-   "ext": [
-    ".csv",
-    ".xlsx",
-    ".json"
-   ]
-  },
   "belcanto": {
    "kind": "catalog",
    "url": "https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices.xml",
@@ -163,7 +154,9 @@
      "https://rynekpierwotny.pl/oferty/q3d-locum/residenza-belcanto-krakow-grzegorzki-20570/"
     ]
    },
-   "no_estimate": true
+   "total_units": 121,
+   "trust_file": true,
+   "note": "Wszystkich lokali 121, w pliku publicznym 112; różnica (9) to lokale sprzedane wewnątrz zarządu – liczone jako sprzedane."
   },
   {
    "id": "dasta-dabska",
@@ -193,11 +186,7 @@
    "own": false,
    "source": "proins",
    "match": [],
-   "verify": {
-    "urls": [
-     "https://rynekpierwotny.pl/oferty/grupa-proins/centralna-ii-krakow-czyzyny-18103/"
-    ]
-   }
+   "trust_file": true
   },
   {
    "id": "centralna-vita",
@@ -340,11 +329,7 @@
     "50.1004",
     "przystanek pr"
    ],
-   "verify": {
-    "urls": [
-     "https://rynekpierwotny.pl/oferty/dom-development-sa/przystanek-pradnik-krakow-pradnik-bialy-20183/"
-    ]
-   }
+   "trust_file": true
   },
   {
    "id": "dd-wielicka",
@@ -357,12 +342,7 @@
     "przy wielickiej",
     "marii orwid"
    ],
-   "verify": {
-    "urls": [
-     "https://rynekpierwotny.pl/oferty/dom-development-sa/osiedle-przy-wielickiej-krakow-biezanow-prokocim-19540/",
-     "https://rynekpierwotny.pl/oferty/dom-development-sa/osiedle-przy-wielickiej-etap-12-krakow-biezanow-prokocim-20222/"
-    ]
-   }
+   "trust_file": true
   },
   {
    "id": "cyrino-trust",
@@ -370,7 +350,15 @@
    "developer": "Trust Investment",
    "own": false,
    "source": "cyrino",
-   "match": []
+   "match": [],
+   "total_units": 46,
+   "trust_file": true,
+   "verify": {
+    "urls": [
+     "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/"
+    ]
+   },
+   "note": "W inwestycji jest 46 mieszkań (strona dewelopera i plik); sprzedaż liczona jako 46 − dostępne."
   },
   {
    "id": "imperial-cascada",
@@ -384,23 +372,6 @@
      "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/cascada-house-krakowski-rzaska-19213/"
     ]
    }
-  },
-  {
-   "id": "city-vibe",
-   "name": "City Vibe (Develia, Myśliwska 68)",
-   "developer": "Develia",
-   "source": "cityvibe",
-   "match": [],
-   "full_list": true,
-   "external": {
-    "urls": [
-     "https://rynekpierwotny.pl/oferty/develia/city-vibe-krakow-podgorze-15916/"
-    ],
-    "patterns": [
-     "\"offerCount\":(\\d+)"
-    ]
-   },
-   "no_estimate": true
   }
  ],
  "verify_patterns": [

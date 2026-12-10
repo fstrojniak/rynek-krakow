@@ -91,7 +91,7 @@
       <li><b>Zapas</b> = dostępne lokale ÷ tempo sprzedaży (ile miesięcy zajęłaby sprzedaż obecnej oferty przy dotychczasowym tempie).</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
-      <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka, Noho (Młyny Mogilska) i City Vibe publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
+      <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
       <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – z domiporta.pl). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
       <li>Sprzedaż raportujemy od 1 stycznia 2026 (lub od pierwszego pliku, jeśli deweloper opublikował go później – kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
@@ -297,7 +297,7 @@ function renderHeat(){
     let tot=0;
     h+=`<tr class="${i.own?'own':''}"><td>${i.name}</td>`+months.map(m=>{
       if(est) return '<td class="muted">·</td>';
-      const first = (i.report_from||i.data_since).slice(0,7);
+      const first = i.internal ? '2026-01' : (i.report_from||i.data_since).slice(0,7);
       if(m<first) return '<td class="muted">·</td>';
       const v=map[m]||0; tot+=v;
       return `<td style="background:rgba(47,125,225,${(v/max*0.55).toFixed(2)})">${v||''}</td>`;

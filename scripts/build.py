@@ -176,6 +176,9 @@ def apply_internal(inv, res, cur, warn):
 
 def apply_verify(inv, res):
     """Porównanie liczby lokali dostępnych z pliku dewelopera (lub z naszego przeliczenia) z odczytem z portali."""
+    if inv.get("trust_file"):
+        res["verify"] = {"status": "none", "note": "Liczone wg pliku dewelopera (decyzja: plik jest źródłem nadrzędnym, portale nie są porównywane)."}
+        return
     f = ROOT / "data" / ("external" if inv.get("external") else "verify") / f"{inv['id']}.json"
     vf = ROOT / "data" / "verify" / f"{inv['id']}.json"
     data = json.loads(vf.read_text("utf-8")) if vf.exists() else {}
@@ -222,7 +225,7 @@ def sales_model(inv, res):
     meta = json.loads(mf.read_text("utf-8")) if mf.exists() else {}
     vf = ROOT / "data" / "verify" / f"{inv['id']}.json"
     vd = json.loads(vf.read_text("utf-8")) if vf.exists() else {}
-    units_total = vd[sorted(vd)[-1]].get("units_total") if vd else None
+    units_total = vd[sorted(vd)[-1]].get("units_total") if (vd and not inv.get("trust_file")) else None
     avail = res["available"]["count"]
     full = bool(inv.get("full_list"))
     total = inv.get("total_units") or units_total or (meta.get("units") if (full or inv.get("internal")) else None)
@@ -251,6 +254,8 @@ def sales_model(inv, res):
             t["supply_months"] = round(avail / t["per_month"], 1)
         if total: t["pct_sold"] = round(100 * t["sold"] / total, 1)
     res["tempo"] = t
+    if inv.get("note"):
+        res.setdefault("warnings", []).append(inv["note"])
 
 
 def build_investment(inv):
