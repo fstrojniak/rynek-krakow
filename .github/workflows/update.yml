@@ -1,7 +1,7 @@
 name: update
 on:
   schedule:
-    - cron: "0 5 * * 2,4"   # wtorek i czwartek, ok. 6:00-7:00 czasu polskiego (nigdy w poniedziałek)
+    - cron: "30 8 * * 2,4"   # wtorek i czwartek 8:30 UTC (9:30/10:30 czasu polskiego), po lokalnym odczycie wykazów z dysku (8:13); nigdy w poniedziałek
   workflow_dispatch:
 permissions:
   contents: write
