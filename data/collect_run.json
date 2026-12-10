@@ -231,22 +231,6 @@
    }
   }
  },
- "cityvibe": {
-  "files": 241,
-  "range": [
-   "2026-04-14",
-   "2026-12-10"
-  ],
-  "todo": 0,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "city-vibe": {
-    "snapshots": 35,
-    "latest_units": 16
-   }
-  }
- },
  "belcanto": {
   "files": 43,
   "range": [
@@ -260,6 +244,38 @@
    "belcanto": {
     "snapshots": 7,
     "latest_units": 112
+   }
+  }
+ },
+ "centralnie": {
+  "files": 132,
+  "range": [
+   "2026-08-01",
+   "2026-12-10"
+  ],
+  "todo": 19,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "centralnie-czyzyny": {
+    "snapshots": 19,
+    "latest_units": 241
+   }
+  }
+ },
+ "avia": {
+  "files": 130,
+  "range": [
+   "2026-08-03",
+   "2026-12-10"
+  ],
+  "todo": 19,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "avia": {
+    "snapshots": 19,
+    "latest_units": 111
    }
   }
  }
