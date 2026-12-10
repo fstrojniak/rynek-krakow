@@ -144,6 +144,9 @@ def apply_internal(inv, res, cur, warn):
     res["full_list"] = True
     res["internal"] = True
     res["available"] = stats(left)
+    if inv.get("total_units"):
+        res["available"]["count"] = max(0, inv["total_units"] - len(contracts) - len(reservations))
+        warn.append(f"Liczba dostępnych = {inv['total_units']} mieszkań w inwestycji − umowy deweloperskie − rezerwacje (plik publiczny zawiera też pozycje, które nie są mieszkaniami). Rozbicie wg metrażu i ceny pochodzą z pliku publicznego.")
     res["available_by_size"] = by_bucket(left)
     cu = [(c[0], c[1]) for c in contracts]
     cu = [(a, p, a * p) for a, p in cu]
@@ -222,7 +225,7 @@ def sales_model(inv, res):
     units_total = vd[sorted(vd)[-1]].get("units_total") if vd else None
     avail = res["available"]["count"]
     full = bool(inv.get("full_list"))
-    total = inv.get("total_units") or units_total or (meta.get("units") if full else None)
+    total = inv.get("total_units") or units_total or (meta.get("units") if (full or inv.get("internal")) else None)
     def months(a, b):
         return max(1.0, (b - a).days / 30.44)
     t = {"kind": None, "sold": None, "months": None, "per_month": None, "total": total, "start": None,
@@ -237,7 +240,7 @@ def sales_model(inv, res):
     elif measured:
         a = max(date.fromisoformat(res["report_from"]), date.fromisoformat(res["data_since"]))
         t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1))
-    else:
+    elif not inv.get("no_estimate"):
         st = inv.get("sales_start") or meta.get("first_price")
         if total and st and avail is not None:
             start = date.fromisoformat(st)
