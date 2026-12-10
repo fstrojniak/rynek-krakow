@@ -10,6 +10,7 @@ from discover2 import parse_catalog
 
 CFG = json.loads((ROOT / "config" / "investments.json").read_text("utf-8"))
 SNAP = ROOT / "data" / "snapshots"
+META = Path(__file__).resolve().parent.parent / "data" / "meta"
 LOCDIR = ROOT / "data" / "locations"
 csv.field_size_limit(10**8)
 
@@ -54,9 +55,10 @@ GOOD_TYPE = re.compile(r"mieszka|apartament|dom jednorodz")
 
 def units_from_table(rows):
     if not rows: return []
-    hdr = rows[0]; ppm2 = price = typ = None; locs = []; slocs = []
+    hdr = rows[0]; ppm2 = price = typ = None; locs = []; slocs = []; pdc = None
     for i, h in enumerate(hdr):
         n = norm(h)
+        if pdc is None and n.startswith("data") and "cena lokalu" in n and "pomieszcz" not in n: pdc = i
         if not n or any(w in n for w in ("siedzib", "e-mail", "poczty", "telefon", "strona", "korespond")): continue
         is_date = n.startswith("data")
         if is_date: continue
@@ -92,7 +94,11 @@ def units_from_table(rows):
         if area_col is not None and typ is None and norm(r[0]) and BAD_TYPE.search(norm(r[0])): continue
         join = lambda cols: " | ".join(clean(r[i]) for i in cols if i < len(r) and clean(r[i]).lower() not in ("", "x")).lower()
         loc = join(locs) or join(slocs)
-        out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2)})
+        pdate = None
+        if pdc is not None and pdc < len(r):
+            mm = re.search(r"(20\d{2})-(\d{2})-(\d{2})", str(r[pdc]))
+            if mm: pdate = mm.group(0)
+        out.append({"loc": loc, "area": round(area, 2), "ppm2": round(p2, 2), "price": round(pr, 2), "pdate": pdate})
     return out
 
 def units_from_json(body):
@@ -202,6 +208,13 @@ def main(mode):
                         snaps[inv["id"]][d] = [[u["area"], u["ppm2"], u["price"]] for u in units if matches(inv, u["loc"])]
             for inv in invs:
                 (SNAP / f"{inv['id']}.json").write_text(json.dumps(snaps[inv["id"]], separators=(",", ":")), "utf-8")
+            try:
+                d0, u0, un0, e0 = fetch_units(files[-1]); META.mkdir(parents=True, exist_ok=True)
+                for inv in invs:
+                    mu = [u for u in (un0 or []) if matches(inv, u["loc"])]
+                    pds = sorted(u["pdate"] for u in mu if u.get("pdate"))
+                    (META / f"{inv['id']}.json").write_text(json.dumps({"date": d0, "units": len(mu), "first_price": pds[0] if pds else None}), "utf-8")
+            except Exception as e: print("meta ERR", key, repr(e)[:80])
             rec["errors"] = errs[:5]; rec["error_count"] = len(errs)
             rec["inv"] = {i["id"]: {"snapshots": len(snaps[i["id"]]), "latest_units": len(snaps[i["id"]][max(snaps[i["id"]])]) if snaps[i["id"]] else 0} for i in invs}
         log[key] = rec

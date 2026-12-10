@@ -210,6 +210,46 @@ def apply_verify(inv, res):
     res["verify"] = v
 
 
+META = ROOT / "data" / "meta"
+
+def sales_model(inv, res):
+    """Tempo sprzedaży: z pomiaru (znikanie z pliku / umowy), albo szacunek = (łącznie lokali − dostępne) / miesiące sprzedaży."""
+    last = date.fromisoformat(res["last_date"])
+    mf = META / f"{inv['id']}.json"
+    meta = json.loads(mf.read_text("utf-8")) if mf.exists() else {}
+    vf = ROOT / "data" / "verify" / f"{inv['id']}.json"
+    vd = json.loads(vf.read_text("utf-8")) if vf.exists() else {}
+    units_total = vd[sorted(vd)[-1]].get("units_total") if vd else None
+    avail = res["available"]["count"]
+    full = bool(inv.get("full_list"))
+    total = inv.get("total_units") or units_total or (meta.get("units") if full else None)
+    def months(a, b):
+        return max(1.0, (b - a).days / 30.44)
+    t = {"kind": None, "sold": None, "months": None, "per_month": None, "total": total, "start": None,
+         "supply_months": None, "pct_sold": None}
+    measured = (not full) and res["snapshots"] >= 8 and not any(w.startswith("Skład oferty") for w in res.get("warnings", []))
+    if inv.get("internal"):
+        d = json.loads((ROOT / "data" / "internal" / "own_sales.json").read_text("utf-8")).get(inv["id"], {})
+        ds = [x[2] for x in d.get("contracts", []) + d.get("reservations", []) if x[2]]
+        start = date.fromisoformat(min(ds)) if ds else None
+        t.update(kind="internal", sold=res["sold"]["count"], start=start.isoformat() if start else None)
+        if start: t["months"] = round(months(start, last), 1)
+    elif measured:
+        a = max(date.fromisoformat(res["report_from"]), date.fromisoformat(res["data_since"]))
+        t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1))
+    else:
+        st = inv.get("sales_start") or meta.get("first_price")
+        if total and st and avail is not None:
+            start = date.fromisoformat(st)
+            t.update(kind="estimated", sold=max(0, total - avail), start=st, months=round(months(start, last), 1))
+    if t["kind"] and t["months"] and t["sold"] is not None:
+        t["per_month"] = round(t["sold"] / t["months"], 1)
+        if t["per_month"] > 0 and avail is not None:
+            t["supply_months"] = round(avail / t["per_month"], 1)
+        if total: t["pct_sold"] = round(100 * t["sold"] / total, 1)
+    res["tempo"] = t
+
+
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
     base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own"))}
@@ -285,6 +325,7 @@ def build_investment(inv):
         apply_external(inv, res, warn)
     res["warnings"] = warn
     apply_verify(inv, res)
+    sales_model(inv, res)
     return res
 
 

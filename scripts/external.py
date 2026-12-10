@@ -32,6 +32,15 @@ def read_url(url, patterns, count_patterns=()):
         if n: return n, None
     return None, "brak dopasowania; fragment: " + html[:160]
 
+TOTAL_PAT = r"cała inwestycja składa się z (\d+) lokali"
+def read_total(url):
+    try:
+        html = re.sub(r"<[^>]+>", " ", get(url)); html = re.sub(r"\s+", " ", html)
+    except Exception:
+        return None
+    m = re.search(TOTAL_PAT, html, re.I)
+    return int(m.group(1)) if m else None
+
 def load(f):
     return json.loads(f.read_text("utf-8")) if f.exists() else {}
 
@@ -62,6 +71,8 @@ def main():
             total = sum(parts.values())
         f = VER / f"{inv['id']}.json"; s = load(f)
         s[today] = {"total": total, "parts": parts, "mode": "primary" if ext else "sum"}
+        tots = [read_total(u) for u in conf["urls"] if "rynekpierwotny" in u]
+        if tots and all(t is not None for t in tots): s[today]["units_total"] = sum(tots)
         if errs: s[today]["errors"] = errs
         save(f, s)
 

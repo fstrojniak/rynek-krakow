@@ -139,7 +139,8 @@
     "urls": [
      "https://rynekpierwotny.pl/oferty/semaco/nowopark-krakow-czyzyny-20590/"
     ]
-   }
+   },
+   "total_units": 206
   },
   {
    "id": "nowe-dabie",
@@ -156,7 +157,12 @@
    "developer": "Semaco / Q3D",
    "own": true,
    "source": "belcanto",
-   "match": []
+   "match": [],
+   "verify": {
+    "urls": [
+     "https://rynekpierwotny.pl/oferty/q3d-locum/residenza-belcanto-krakow-grzegorzki-20570/"
+    ]
+   }
   },
   {
    "id": "dasta-dabska",
@@ -218,7 +224,8 @@
     "urls": [
      "https://rynekpierwotny.pl/oferty/rogala-development-sp-z-oo/osiedle-symbioza-krakow-czyzyny-15079/"
     ]
-   }
+   },
+   "total_units": 111
   },
   {
    "id": "atal-zakole",
@@ -275,7 +282,8 @@
     "count_patterns": [
      "\\b[AB]\\d{4}\\s+\\d+\\s+\\d+\\s+[\\d,]+\\s*m\\s*2"
     ]
-   }
+   },
+   "total_units": 168
   },
   {
    "id": "noho-mogilska",
