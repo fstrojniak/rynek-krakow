@@ -1,63 +1,29 @@
-vidok 72 [('2026-10-18', 'https://api.dane.gov.pl/media/resources/20261103/Cennik_vidok-2026-10-18-505639_4a1a99e7.csv')] [('2026-12-08', 'https://api.dane.gov.pl/media/resources/20261208/Cennik_vidok-2026-12-08-817518_2d094130.csv'), ('2026-12-09', 'https://api.dane.gov.pl/media/resources/20261209/Cennik_vidok-2026-12-09-823855_e37584be.csv')]
-URL https://api.dane.gov.pl/media/resources/20261209/Cennik_vidok-2026-12-09-823855_e37584be.csv HTTP 200 bytes 197424
-rows 342
-0 Firma
-1 Forma prawna
-2 Numer w Krajowym Rejestrze Sądowym (KRS)
-3 Numer wpisu do Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG)
-4 Numer Identyfikacji Podatkowej (NIP)
-5 Numer identyfikacyjny REGON
-6 Numer telefonu
-7 Adres poczty elektronicznej
-8 Adres strony internetowej
-9 Województwo adresu siedziby albo głównego miejsca wykonywania działalności
-10 Powiat adresu siedziby albo głównego miejsca wykonywania działalności
-11 Gmina adresu siedziby albo głównego miejsca wykonywania działalności
-12 Miejscowość adresu siedziby albo głównego miejsca wykonywania działalności
-13 Ulica adresu siedziby albo głównego miejsca wykonywania działalności
-14 Numer nieruchomości adresu siedziby albo głównego miejsca wykonywania działalności
-15 Numer lokalu adresu siedziby albo głównego miejsca wykonywania działalności
-16 Kod pocztowy adresu siedziby albo głównego miejsca wykonywania działalności
-17 Województwo adresu lokalu, w którym jest prowadzona sprzedaż
-18 Powiat adresu lokalu, w którym jest prowadzona sprzedaż
-19 Gmina adresu lokalu, w którym jest prowadzona sprzedaż
-20 Miejscowość adresu lokalu, w którym jest prowadzona sprzedaż
-21 Ulica adresu lokalu, w którym jest prowadzona sprzedaż
-22 Numer nieruchomości adresu lokalu, w którym jest prowadzona sprzedaż
-23 Numer lokalu adresu lokalu, w którym jest prowadzona sprzedaż
-24 Kod pocztowy adresu lokalu, w którym jest prowadzona sprzedaż
-25 Dodatkowe lokalizacje, w których jest prowadzona sprzedaż
-26 Sposób kontaktu nabywcy z podmiotem obowiązanym
-27 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-28 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-29 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-30 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-31 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-32 Numer nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-33 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-34 Rodzaj nieruchomości
-35 Numer lokalu mieszkalnego albo domu jednorodzinnego, nadany przez podmiot obowiązany
-36 Cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-37 Data, od której obowiązuje cena 1 m2 powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego
-38 Cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz powierzchni użytkowej
-39 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, będącego przedmiotem umowy, stanowiąca iloczyn ceny m2 oraz p
-40 Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy ora
-41 Data, od której obowiązuje cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części bę
-42 Rodzaj części nieruchomości będącej przedmiotem umowy
-43 Oznaczenie części nieruchomości nadane przez podmiot obowiązany
-44 Cena części nieruchomości będącej przedmiotem umowy
-45 Data, od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
-46 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-47 Oznaczenie pomieszczenia przynależnego, o którym mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-48 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-49 Data, od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r.
-50 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-51 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-52 Data, od której obowiązuje wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-53 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu um
-54 Wartość innego świadczenia pieniężnego, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego w wykonaniu umowy przenoszącej
-55 Data, od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz podmiotu obowiązanego
-56 Adres strony internetowej, pod którym jest dostępny prospekt informacyjny
-['Vidok Antrans Invest spółka z ograniczon', 'spółka z ograniczoną odpowiedzialnością', '0001111877', 'X', '6372226264', '528941700', '+48539868645', 'vidok@antransinvest.pl', 'https://antransinvest.pl/inwestycje/vido', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'X', 'telefonicznie: +48539868645; e-mail: vid', 'Śląskie', 'Katowice', 'Katowice', 'Katowice', 'Kozielska', '13', '40-118', 'lokal mieszkalny', 'A.M.01', '8890.32', '2026-11-05', '661440.00', '2026-11-05', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
-['Vidok Antrans Invest spółka z ograniczon', 'spółka z ograniczoną odpowiedzialnością', '0001111877', 'X', '6372226264', '528941700', '+48539868645', 'vidok@antransinvest.pl', 'https://antransinvest.pl/inwestycje/vido', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'Małopolskie', 'Olkuski', 'Olkusz', 'Olkusz', 'Zagaje', '2A', '2A', '32-300', 'X', 'telefonicznie: +48539868645; e-mail: vid', 'Śląskie', 'Katowice', 'Katowice', 'Katowice', 'Kozielska', '13', '40-118', 'lokal mieszkalny', 'A.M.02', '11480.57', '2026-11-05', '327885.00', '2026-11-05', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X']
-parsed units: 131
+vidok 117 [('2025-09-11', 'https://api.dane.gov.pl/media/resources/20250911/Vidok.xlsx')] [('2026-09-14', 'https://api.dane.gov.pl/media/resources/20260914/Vidok.xlsx'), ('2026-09-15', 'https://api.dane.gov.pl/media/resources/20260915/Vidok.xlsx')]
+URL https://api.dane.gov.pl/media/resources/20260915/Vidok.xlsx HTTP 200 bytes 186842
+rows 152
+0 ID
+1 Data modyfikacji
+2 Inwestycja
+3 Numer mieszkania
+4 Budynek
+5 Piętro
+6 Ilość pokoi
+7 Uklad
+8 Powierzchnia użytkowa
+9 Powierzchnia sprzedażowa
+10 Taras
+11 Loggia
+12 Cena
+13 Cena za m2
+14 Historia cen - daty
+15 Historia cen - ceny
+16 Dostępność
+17 Karta mieszkania PDF
+18 Karta mieszkania JPG
+19 Prospekt
+20 None
+21 None
+22 None
+['Vidok_A.M.01', 'None', 'Vidok', 'A.M.01', 'A', '1', '4', '4A + ŁAZ + WC', '74,40', '0,00', '0,00', '38,90', '828405', '11134.48', '11-09-2025', '981075,00', 'dostępne', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'None', 'None', 'None']
+['Vidok_A.M.02', 'None', 'Vidok', 'A.M.02', 'A', '1', '1', '1A + ŁAZ', '28,56', '0,00', '0,00', '7,62', '385005', '13480.57', '11-09-2025', '442210,00', 'rezerwacja', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'https://antrans-invest.wldevs-stagging.p', 'None', 'None', 'None']
+parsed units: 0
