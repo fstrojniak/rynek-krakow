@@ -1,2 +1,8 @@
-LEN 29878
-## dostępne.w.inwestycji :: yjne, a dobra komunikacja miejska umożliwia sprawne poruszanie się po mieście. Rozwiń Statystyki ogłoszenia: Mieszkania dostępne w inwestycji Filtruj oferty x Resetuj filtry Piętro - Pokoje - Powierzchnia - m 2 Cena - tys. zł Rzut Nr ref. Piętro Pokoje Powierzchnia Pow. Cena A0101 1 1 31,98 m 2 638 0
+### Belcanto
+### Kordylewskiego
+42626 Ceny ofertowe mieszkań dewelopera Kordylewskiego Strojniak Woźniak sp. k. w 2026 r. | https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices.xml
+7928 Kordylewskiego Strojniak Woźniak sp. k. | 
+### Strojniak
+42626 Ceny ofertowe mieszkań dewelopera Kordylewskiego Strojniak Woźniak sp. k. w 2026 r. | https://q3d.onebutton.pl/integrations/gov-pl/transparent-pricing/adfeae64-874d-42b1-a04c-06c123f8cb27/prices.xml
+### Woźniak
+6919 Ceny ofertowe mieszkań dewelopera AGDOM DEVELOPMENT TOMASZ WOŹNIAK, AGNIESZKA WOŹNIAK, DOMINIK WOŹNIAK SPÓŁKA CYWILNA w  | https://aplikacja.biurosprzedazy.com.pl/files/user/15/ceny-ofertowe-mieszkan-AGDOM_DEVELOPMENT_TOMASZ_WOZNIAK_AGNIESZKA_WOZNIAK_DOMINIK_WOZNIAK_SPOLKA_CYWILNA.xml
