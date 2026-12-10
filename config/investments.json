@@ -117,13 +117,10 @@
    ]
   },
   "vidok": {
-   "kind": "catalog",
-   "url": "http://osiedlevidok.com.pl/images/ceny/ceny.xml",
-   "ext": [
-    ".csv",
-    ".xlsx",
-    ".xml",
-    ".json"
+   "kind": "api",
+   "datasets": [
+    42821,
+    43135
    ]
   },
   "centralnie": {
