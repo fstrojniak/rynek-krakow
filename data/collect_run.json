@@ -37,7 +37,7 @@
    "2025-09-11",
    "2026-12-10"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -85,7 +85,7 @@
    "2025-09-11",
    "2026-12-10"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -121,7 +121,7 @@
    "2025-09-07",
    "2026-12-10"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -137,7 +137,7 @@
    "2026-08-13",
    "2026-12-10"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -153,7 +153,7 @@
    "2025-09-03",
    "2026-12-09"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -244,6 +244,22 @@
    "city-vibe": {
     "snapshots": 35,
     "latest_units": 16
+   }
+  }
+ },
+ "belcanto": {
+  "files": 43,
+  "range": [
+   "2026-10-29",
+   "2026-12-10"
+  ],
+  "todo": 7,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "belcanto": {
+    "snapshots": 7,
+    "latest_units": 112
    }
   }
  }
