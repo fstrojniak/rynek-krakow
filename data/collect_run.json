@@ -253,29 +253,13 @@
    "2026-08-01",
    "2026-12-10"
   ],
-  "todo": 19,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
    "centralnie-czyzyny": {
     "snapshots": 19,
     "latest_units": 241
-   }
-  }
- },
- "avia": {
-  "files": 130,
-  "range": [
-   "2026-08-03",
-   "2026-12-10"
-  ],
-  "todo": 19,
-  "errors": [],
-  "error_count": 0,
-  "inv": {
-   "avia": {
-    "snapshots": 19,
-    "latest_units": 111
    }
   }
  }
