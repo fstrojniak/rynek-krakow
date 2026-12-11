@@ -1,9 +1,33 @@
-### Monument
-7723 Ceny ofertowe mieszkań dewelopera NOHO Investment 3 sp. z o.o. Krowodrza sp.k. w 2025 r. | 
-### Wybickiego
-5473 Ceny ofertowe mieszkań dewelopera GVD Wybickiego Spółka z ograniczoną odpowiedzialnością - inwestycja Apartamenty Wybick | https://gvd.voxdeveloper.com/files/dane_gov_pl/zmiany-cen-3.xml
-### Krowodrza
-### Noho-Investment-3
-7776 Ceny ofertowe mieszkań dewelopera NOHO Investment 3 sp. z o.o. Krowodrza sp.k. w 2025 r. | https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/fdbcfc6c-58dc-4a5e-ace9-532c1fbe4ee8/prices.xml
-7723 Ceny ofertowe mieszkań dewelopera NOHO Investment 3 sp. z o.o. Krowodrza sp.k. w 2025 r. | 
-22279 Ceny ofertowe mieszkań dewelopera NOHO Investment 3 sp. z o.o. Krowodrza sp.k. w 2026 r. | https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/fdbcfc6c-58dc-4a5e-ace9-532c1fbe4ee8/prices.xml
+### Bryksy
+6909 Ceny-ofertowe-mieszkań-dewelopera M2 Kupisz U Bryksy sp. z o.o. | 
+6891 Ceny-ofertowe-mieszkań-dewelopera-Bryksy KrakoVska sp. z o.o. | 
+6359 Ceny-ofertowe-mieszkań-dewelopera-Bryksy GOSZCZYŃSKIEGO sp. z o.o. | 
+18516 Ceny ofertowe mieszkań dewelopera BRYKSY KRAKOVSKA sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/36/otwartedane.xml
+19087 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | 
+17805 Ceny ofertowe mieszkań dewelopera BRYKSY PRZEMIARKI sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/213/otwartedane.xml
+17827 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/59/otwartedane.xml
+24933 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/212/otwartedane.xml
+6528 Ceny-ofertowe-mieszkań-dewelopera-Bryksy PRZEMIARKI sp. z o.o. | 
+37283 Ceny ofertowe mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml
+6889 Ceny-ofertowe-mieszkań-dewelopera-Bryksy MIŁA 2 sp. z o.o. | 
+18515 Ceny ofertowe mieszkań dewelopera BRYKSY MIŁA 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/210/otwartedane.xml
+34616 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/211/otwartedane.xml
+32306 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | 
+### Gardenia
+6705 Ceny ofertowe mieszkań Gardenia Deweloper 2025 | 
+### Bryksy
+6909 Ceny-ofertowe-mieszkań-dewelopera M2 Kupisz U Bryksy sp. z o.o. | 
+6891 Ceny-ofertowe-mieszkań-dewelopera-Bryksy KrakoVska sp. z o.o. | 
+6359 Ceny-ofertowe-mieszkań-dewelopera-Bryksy GOSZCZYŃSKIEGO sp. z o.o. | 
+18516 Ceny ofertowe mieszkań dewelopera BRYKSY KRAKOVSKA sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/36/otwartedane.xml
+19087 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | 
+17805 Ceny ofertowe mieszkań dewelopera BRYKSY PRZEMIARKI sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/213/otwartedane.xml
+17827 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/59/otwartedane.xml
+24933 Ceny ofertowe mieszkań dewelopera BRYKSY FUTURO sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/212/otwartedane.xml
+6528 Ceny-ofertowe-mieszkań-dewelopera-Bryksy PRZEMIARKI sp. z o.o. | 
+37283 Ceny ofertowe mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml
+6889 Ceny-ofertowe-mieszkań-dewelopera-Bryksy MIŁA 2 sp. z o.o. | 
+18515 Ceny ofertowe mieszkań dewelopera BRYKSY MIŁA 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/210/otwartedane.xml
+34616 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | https://workflow.bryksy.pl/api/fis/v1/gov/211/otwartedane.xml
+32306 Ceny ofertowe mieszkań dewelopera BRYKSY GOSZCZYŃSKIEGO 2 sp. z o.o. | 
+### Goszczynskiego
