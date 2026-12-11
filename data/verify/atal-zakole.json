@@ -15,5 +15,14 @@
 },
 "mode": "sum",
 "units_total": 164
+},
+"2026-12-11": {
+"total": 117,
+"parts": {
+"https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-19878/": 88,
+"https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-20764/": 29
+},
+"mode": "sum",
+"units_total": 164
 }
 }
