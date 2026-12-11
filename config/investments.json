@@ -444,7 +444,9 @@
       "source": "monument",
       "match": [],
       "group": "belcanto",
-      "verify": {
+      "full_list": true,
+      "total_units": 141,
+      "external": {
         "urls": [
           "https://rynekpierwotny.pl/oferty/noho-investment-sp-z-oo/monument-krakow-pradnik-bialy-17463/"
         ]

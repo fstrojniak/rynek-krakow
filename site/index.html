@@ -24,8 +24,14 @@
   th.asc::after{content:" ▴"}
   tbody tr{cursor:pointer}
   tbody tr:hover{background:#f1f5fb}
-  tr.own{background:var(--own);box-shadow:inset 3px 0 0 var(--own-line)}
-  tr.own:hover{background:#ffefc7}
+  tr.gr{background:var(--g1);box-shadow:inset 5px 0 0 var(--g0)}
+  tr.gr:hover{background:var(--g2)}
+  tr.own td:first-child b{font-size:14.5px}
+  tr.ghead td{white-space:normal;max-width:0;padding:6px 10px;color:#fff;font-weight:700;font-size:13px;cursor:default;text-align:left;letter-spacing:.2px}
+  tr.ghead:hover{background:inherit}
+  #heat td:first-child{text-align:left}
+  table.gsum td,table.gsum th{padding:5px 8px}
+  table.gsum tr.dlt td{font-size:12px;color:var(--mute)}
   tr.sel{outline:2px solid var(--accent);outline-offset:-2px}
   .dev{color:var(--mute);font-size:12px}
   .muted{color:var(--mute)}
@@ -67,7 +73,7 @@
   <div id="err" hidden></div>
   <section id="kpi"></section>
   <section>
-    <h2>Zestawienie inwestycji (stan na dziś) <span class="muted small">(nasze inwestycje są zawsze na górze; kliknij nagłówek, aby sortować; kliknij wiersz, aby zobaczyć szczegóły)</span></h2>
+    <h2>Zestawienie inwestycji (stan na dziś) <span class="muted small">(trzy grupy: nasza inwestycja i pod nią jej konkurenci, w jaśniejszym odcieniu tego samego koloru; kliknij nagłówek, aby sortować; kliknij wiersz, aby zobaczyć szczegóły)</span></h2>
     <p style="margin:0 0 8px"><button id="xtog" class="seg-btn" onclick="SHOWX=!SHOWX;renderTable()">Pokaż rozbicie wg metrażu</button></p>
     <div class="scroll"><table id="tbl"></table></div>
   </section>
@@ -94,6 +100,9 @@
       <li>* Dasta Dąbska, Skanska Mogilska, Skanska Mazowiecka i Noho (Młyny Mogilska) publikują w pliku cały budynek, także sprzedane lokale. Dla nich liczbę dostępnych i sprzedanych lokali bierzemy ze strony portalu (od pierwszego odczytu), a średnie ceny za m² dotyczą całego cennika.</li>
       <li><b>Źródło nadrzędne</b>: dla wszystkich inwestycji, których plik zawiera tylko lokale w sprzedaży (czyli poza Dastą, Skanską i Noho), liczby bierzemy z plików dewelopera. Portale służą tylko jako informacja dodatkowa (np. łączna liczba lokali w Bryksach), bez korekty liczb z pliku. Masowe zmiany w pliku (np. nowe zaokrąglenia metrażu i cen w jednym tygodniu) nie są liczone jako sprzedaż.</li>
       <li><b>Weryfikacja (portal)</b>: przy każdej aktualizacji porównujemy liczbę lokali z pliku dewelopera z liczbą „aktualnie dostępnych” na portalu rynekpierwotny.pl (dla Skanski Mazowiecka – z domiporta.pl). ✓ zgodne (różnica do 10%), ⚠ umiarkowana różnica, ✗ duża rozbieżność, ◷ liczba pochodzi z portalu (plik zawiera cały budynek), – brak drugiego źródła. Portale bywają opóźnione o kilka dni, więc drobne różnice są normalne; duże oznaczają błąd w odczycie pliku albo inny zakres inwestycji (np. etapy).</li>
+      <li><b>Grupy i kolory:</b> każda nasza inwestycja ma kolor ze swojej strony (Belcanto – granat, Nowopark – zieleń, Nowe Dąbie – złoto); jej konkurenci mają ten sam kolor w jaśniejszym odcieniu i stoją pod nią. Przyporządkowanie ustalił Filip: Belcanto – Skanska Mazowiecka, Noho Mogilska, Noho Monument; Nowopark – Centralna Vita, Centralnie! Czyżyny, Proins, Symbioza, Cyrino, Dom Development (Prądnik, Wielicka), Atal, Bryksy, Imperial Cascada; Nowe Dąbie – Skanska Mogilska, Dasta Dąbska, Imperial Lavie.</li>
+      <li><b>Lokali w inwestycji / % sprzedane:</b> łączna liczba lokali z danych dewelopera lub portalu (przy etapowych inwestycjach może dotyczyć tylko ich części); % sprzedane = (lokale łącznie − dostępne) / lokale łącznie, narastająco od początku sprzedaży (≈ szacunek).</li>
+      <li><b>Powroty lokali:</b> lokal, który znika z oferty i wraca po kilku miesiącach (ta sama powierzchnia i cena ±8% do 180 dni), nie jest liczony jako sprzedaż (rezerwacja, która upadła).</li>
       <li>Progi wielkości: małe ≤ 35 m², średnie 35–55 m², duże &gt; 55 m².</li>
       <li>Sprzedaż raportujemy od 1 stycznia 2026 (lub od pierwszego pliku, jeśli deweloper opublikował go później – kolumna „Dane od”). Przy krótkiej historii liczby sprzedaży są niepełne.</li>
       <li>Dane odświeżają się automatycznie we wtorki i czwartki rano (nigdy w poniedziałek). Nasze liczby umów i rezerwacji są odczytywane z wykazów na dysku w biurze tuż przed odświeżeniem; jeśli komputer w biurze jest wyłączony, panel używa poprzedniego odczytu (data w uwagach przy inwestycji).</li>
@@ -106,12 +115,21 @@ const fmt = n => n == null ? '–' : Number(n).toLocaleString('pl-PL');
 const pln = n => n == null ? '–' : fmt(n);
 const MONTHS = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
 const mlabel = m => MONTHS[+m.slice(5,7)-1] + ' ' + m.slice(2,4);
-let DATA, SORT = {key:'name', dir:1}, SEL = null;
+let DATA, SORT = {key:'ppm', dir:-1}, SEL = null;
+const G = id => (DATA.groups||[]).find(g=>g.id===id);
+const gi = i => { const k=(DATA.groups||[]).findIndex(g=>g.id===i.group); return k<0?99:k; };
+function mix(hex,w){ const n=parseInt(hex.slice(1),16); const c=[n>>16,(n>>8)&255,n&255].map(v=>Math.round(v+(255-v)*w)); return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join(''); }
+const gcol = i => (G(i.group)||{}).color || '#8a94a3';
+// nasza inwestycja: kolor marki, tło wyraźne; konkurent: ten sam kolor w jaśniejszym odcieniu
+function rstyle(i){ const c=gcol(i); return i.own ? `--g0:${c};--g1:${mix(c,0.80)};--g2:${mix(c,0.70)}` : `--g0:${mix(c,0.5)};--g1:${mix(c,0.93)};--g2:${mix(c,0.86)}`; }
+const rowOrder = (a,b) => (gi(a)-gi(b)) || ((!!b.own)-(!!a.own));
 
 const f1 = v => v==null ? '–' : String(Math.round(v*10)/10).replace('.',',');
 const COLS = [
   {k:'name',   t:'Inwestycja', v:i=>i.name, str:true},
   {k:'avail',  t:'Dostępne', v:i=>i.available?.count},
+  {k:'total',  t:'Lokali w inwestycji', v:i=>i.tempo?i.tempo.total:null},
+  {k:'pct',    t:'% sprzedane (od startu)', v:i=>i.tempo?i.tempo.pct_sold:null},
   {k:'tempo',  t:'Tempo sprzedaży (szt./mies.)', v:i=>i.tempo?i.tempo.per_month:null},
   {k:'zapas',  t:'Zapas (mies. do wyprzedania)', v:i=>i.tempo?i.tempo.supply_months:null},
   {k:'sold',   t:'Sprzedane łącznie', v:i=>i.tempo&&i.tempo.sold!=null?i.tempo.sold:i.sold?.count},
@@ -153,17 +171,19 @@ function renderTable(){
   const items = DATA.investments.slice();
   const c = COLS.find(c=>c.k===SORT.key) || COLS[0];
   items.sort((a,b)=>{
-    if(!!a.own!==!!b.own) return a.own?-1:1;               // nasze inwestycje zawsze na górze
+    const o=rowOrder(a,b); if(o) return o;               // grupy: nasza inwestycja, pod nią jej konkurenci
     let x=c.v(a), y=c.v(b);
     if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1;
     return (c.str ? String(x).localeCompare(String(y),'pl') : x-y) * SORT.dir;
   });
   const C = cols();
   let h = '<thead><tr>' + C.map(c=>`<th data-k="${c.k}" class="${c.g?'grp':''} ${SORT.key===c.k?'sorted '+(SORT.dir>0?'asc':''):''}">${c.t}</th>`).join('') + '</tr></thead><tbody>';
+  let lastG=null;
   for(const i of items){
+    if(i.group!==lastG){ lastG=i.group; const g=G(i.group); if(g) h+=`<tr class="ghead"><td colspan="${C.length}" style="background:${g.color}">${g.name} – nasza inwestycja i jej konkurenci</td></tr>`; }
     const ok = i.status==='ok';
     const w = ok && i.warnings.length ? ` <span class="warn" title="${i.warnings.join(' ').replace(/"/g,'&quot;')}">⚠</span>` : '';
-    h += `<tr data-id="${i.id}" class="${i.own?'own':''} ${SEL===i.id?'sel':''}">`;
+    h += `<tr data-id="${i.id}" class="gr ${i.own?'own':''} ${SEL===i.id?'sel':''}" style="${rstyle(i)}">`;
     h += `<td><b>${i.name}</b>${w}<br><span class="dev">${i.developer||''}${i.own?' · nasza inwestycja':''}</span></td>`;
     if(!ok){ h += `<td colspan="${C.length-1}" class="muted" style="text-align:left">brak danych</td></tr>`; continue; }
     const est = i.tempo && i.tempo.kind==='estimated';
@@ -176,6 +196,8 @@ function renderTable(){
       else if(c.k==='disc') txt = v==null?'–':(v>0?'+':'')+String(v).replace('.',',')+'%';
       else if(c.k==='tempo'||c.k==='zapas') txt = v==null?'–':(est?'≈ ':'')+f1(v);
       else if(c.k==='sold') txt = v==null?'–':(est?'≈ ':'')+fmt(v);
+      else if(c.k==='pct') txt = v==null?'–':'≈ '+f1(v)+'%';
+      else if(c.k==='total') txt = v==null?'–':fmt(v);
       else txt = fmt(v)+star;
       const ttl = est&&['tempo','zapas','sold'].includes(c.k) ? ` title="${estTitle(i).replace(/"/g,'&quot;')}"` : '';
       return `<td class="${c.g?'grp':''}"${ttl}>${txt}</td>`;
@@ -185,44 +207,37 @@ function renderTable(){
   document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{
     const k = th.dataset.k; SORT = {key:k, dir: SORT.key===k ? -SORT.dir : (COLS.find(c=>c.k===k).str?1:-1)}; renderTable();
   });
-  document.querySelectorAll('#tbl tbody tr').forEach(tr=>tr.onclick=()=>{SEL=tr.dataset.id; renderTable(); renderDetail();});
+  document.querySelectorAll('#tbl tbody tr[data-id]').forEach(tr=>tr.onclick=()=>{SEL=tr.dataset.id; renderTable(); renderDetail();});
   const tg=$('#xtog'); if(tg) tg.textContent = SHOWX ? 'Ukryj rozbicie wg metrażu' : 'Pokaż rozbicie wg metrażu (≤35 / 35–55 / >55 m²)';
 }
 
 function renderKpi(){
   const ok = DATA.investments.filter(i=>i.status==='ok');
-  const grp = L => {
-    const a = L.reduce((s,i)=>s+(i.available?.count||0),0);
-    const tp = L.filter(i=>i.tempo&&i.tempo.per_month!=null);
-    const per = tp.reduce((s,i)=>s+i.tempo.per_month,0);
-    const av2 = tp.reduce((s,i)=>s+(i.available?.count||0),0);
-    return {n:L.length, a, per, sup: per>0 ? av2/per : null, anyEst: tp.some(i=>i.tempo.kind==='estimated')};
-  };
-  const own = grp(ok.filter(i=>i.own)), cmp = grp(ok.filter(i=>!i.own));
-  const card=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
   const segs=[['small','≤35 m²'],['medium','35–55 m²'],['large','>55 m²']];
-  const wavg=(L,k)=>{ let n=0,s=0; for(const i of L){ const b=i.available_by_size&&i.available_by_size[k]; if(b&&b.count&&b.avg_ppm2){ n+=b.count; s+=b.count*b.avg_ppm2; } } return n? s/n : null; };
-  const oL=ok.filter(i=>i.own), cL=ok.filter(i=>!i.own&&!(i.full_list&&!i.internal));
-  const rows=segs.map(([k,l])=>{ const a=wavg(oL,k), b=wavg(cL,k); const d=(a&&b)?((a/b-1)*100):null;
-    return `<tr><td>${l}</td><td>${a?pln(Math.round(a)):'–'}</td><td>${b?pln(Math.round(b)):'–'}</td><td class="${d==null?'':(d>0?'vwarn':'vok')}">${d==null?'–':(d>0?'+':'')+f1(d)+'%'}</td></tr>`; }).join('');
+  const wavg=(L,k)=>{ let n=0,sm=0; for(const i of L){ const b=k==='all'?i.available:(i.available_by_size&&i.available_by_size[k]); if(b&&b.count&&b.avg_ppm2){ n+=b.count; sm+=b.count*b.avg_ppm2; } } return n? sm/n : null; };
+  const agg=L=>{ const tp=L.filter(i=>i.tempo&&i.tempo.per_month!=null); const per=tp.reduce((s,i)=>s+i.tempo.per_month,0); const av=L.reduce((s,i)=>s+(i.available?.count||0),0); const av2=tp.reduce((s,i)=>s+(i.available?.count||0),0); return {n:L.length, av, per, sup: per>0?av2/per:null, est: tp.some(i=>i.tempo.kind==='estimated'), star: L.some(i=>i.full_list&&!i.internal)}; };
+  const dif=(a,b)=>(a&&b)?`<td class="${a>b?'vwarn':'vok'}">${a>b?'+':''}${f1((a/b-1)*100)}%</td>`:'<td>–</td>';
+  let rows='';
+  for(const g of (DATA.groups||[])){
+    const mine=ok.find(i=>i.id===g.own), comp=ok.filter(i=>i.group===g.id&&!i.own);
+    if(!mine) continue;
+    const A=agg([mine]), C=agg(comp);
+    const wr = mine.reserved&&mine.tempo&&mine.tempo.months ? (mine.tempo.sold+mine.reserved.count)/mine.tempo.months : null;
+    const prices=L=>[['all'],...segs.map(s=>[s[0]])].map(([k])=>wavg(L,k));
+    const pm=prices([mine]), pc=prices(comp);
+    const cell=v=>`<td>${v?pln(Math.round(v)):'–'}</td>`;
+    rows+=`<tr class="ghead"><td colspan="8" style="background:${g.color}">${g.name} vs ${comp.length} konkurentów<span style="font-weight:400;opacity:.9"> – ${comp.map(i=>i.name.replace(/ \(.*\)/,'').replace(/^(Dom Development) – /,'DD ')).join(', ')}</span></td></tr>`;
+    rows+=`<tr class="gr own" style="${rstyle(mine)}"><td><b>${mine.name.replace(/ \(.*\)/,'')}</b> (nasza)</td><td>${fmt(A.av)}</td><td>${A.per?(A.est?'≈ ':'')+f1(A.per):'–'}${wr?`<br><span class="muted small" title="umowy + aktywne rezerwacje, w tym samym okresie">z rezerwacjami: ${f1(wr)}</span>`:''}</td><td>${A.sup==null?'–':(A.est?'≈ ':'')+f1(A.sup)}</td>${pm.map(cell).join('')}</tr>`;
+    rows+=`<tr class="gr" style="--g0:${mix(g.color,0.5)};--g1:${mix(g.color,0.93)};--g2:${mix(g.color,0.86)}"><td>Konkurenci łącznie / średnio${C.star?' *':''}</td><td>${fmt(C.av)}</td><td>${C.per?(C.est?'≈ ':'')+f1(C.per):'–'}</td><td>${C.sup==null?'–':f1(C.sup)}</td>${pc.map(cell).join('')}</tr>`;
+    rows+=`<tr class="dlt"><td>Nasza cena vs konkurencja</td><td></td><td></td><td></td>${pm.map((v,k)=>dif(v,pc[k])).join('')}</tr>`;
+  }
   const rank = ok.filter(i=>i.tempo&&i.tempo.per_month!=null).sort((a,b)=>b.tempo.per_month-a.tempo.per_month).slice(0,6)
-    .map(i=>`<li${i.own?' style="font-weight:700"':''}>${i.name}: ${i.tempo.kind==='estimated'?'≈ ':''}${f1(i.tempo.per_month)} szt./mies.</li>`).join('');
-  $('#kpi').innerHTML = `<h2>Podsumowanie</h2>
-  <div class="cards">
-    ${card(fmt(own.a),'nasze inwestycje: dostępne lokale')}
-    ${card(f1(own.per),'nasze: sprzedaż (szt./mies., suma)')}
-    ${card(own.sup==null?'–':f1(own.sup),'nasze: zapas (mies. do wyprzedania)')}
-    ${card(fmt(cmp.a),'konkurencja: dostępne lokale')}
-    ${card(f1(cmp.per)+(cmp.anyEst?'*':''),'konkurencja: sprzedaż (szt./mies., suma)')}
-    ${card(cmp.sup==null?'–':f1(cmp.sup),'konkurencja: zapas (mies.)')}
-  </div>
-  <div class="charts">
-    <div><h3>Cena ofertowa: nasze vs konkurencja (śr. zł/m², średnia ważona liczbą lokali)</h3>
-      <table class="mini"><thead><tr><th>Segment</th><th>Nasze</th><th>Konkurencja</th><th>Różnica</th></tr></thead><tbody>${rows}</tbody></table>
-      <div class="muted small">Do porównania konkurencji nie wchodzą inwestycje z gwiazdką (plik z całym budynkiem).</div></div>
-    <div><h3>Najszybsza sprzedaż (szt./mies.)</h3><ol class="rank">${rank}</ol>
-      <div class="muted small">≈ = szacunek (patrz „Jak czytać te dane”). * w sumie: część wartości to szacunki.</div></div>
-  </div>`;
+    .map(i=>`<li${i.own?' style="font-weight:700"':''}><span class="dot" style="background:${gcol(i)}"></span>${i.name}: ${i.tempo.kind==='estimated'?'≈ ':''}${f1(i.tempo.per_month)} szt./mies.</li>`).join('');
+  $('#kpi').innerHTML = `<h2>Podsumowanie: nasze inwestycje na tle ich konkurentów</h2>
+  <div class="scroll"><table class="mini gsum" style="width:100%;min-width:0"><thead><tr><th>Inwestycja</th><th>Dostępne</th><th>Tempo szt./mies.</th><th>Zapas mies.</th><th>Śr. zł/m²</th><th>≤35 m²</th><th>35–55 m²</th><th>&gt;55 m²</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="muted small" style="margin-top:6px">Średnie ceny za m² są ważone liczbą dostępnych lokali. * Wśród konkurentów są inwestycje z cennikiem całego budynku (także sprzedane lokale) – ich ceny dotyczą całego cennika, nie tylko dostępnych lokali. Tempo naszych inwestycji to umowy deweloperskie (Belcanto: szacunek), u konkurencji – lokale, które zniknęły z oferty (z rezerwacjami), dlatego porównuj je z liczbą „z rezerwacjami”.</div>
+  <div class="charts" style="margin-top:10px"><div><h3>Najszybsza sprzedaż (szt./mies.)</h3><ol class="rank">${rank}</ol>
+    <div class="muted small">≈ = szacunek (patrz „Jak czytać te dane”).</div></div></div>`;
 }
 
 function bars(vals, labels, color){
@@ -287,7 +302,7 @@ function renderDetail(){
 }
 
 function renderHeat(){
-  const ok = DATA.investments.filter(i=>i.status==='ok').sort((a,b)=>(b.own?1:0)-(a.own?1:0));
+  const ok = DATA.investments.filter(i=>i.status==='ok').sort((a,b)=>rowOrder(a,b)||String(a.name).localeCompare(b.name,'pl'));
   const months = [...new Set(ok.flatMap(i=>i.monthly.map(m=>m.month)))].sort().filter(m=>m>=START.slice(0,7)).slice(-16);
   if(!months.length){ $('#heat').innerHTML='<tr><td class="muted">Brak jeszcze danych o sprzedaży.</td></tr>'; return; }
   let max=1; for(const i of ok) for(const m of i.monthly) max=Math.max(max,m.sold);
@@ -296,7 +311,7 @@ function renderHeat(){
     const map=Object.fromEntries(i.monthly.map(m=>[m.month,m.sold]));
     const est = i.tempo && i.tempo.kind==='estimated';
     let tot=0;
-    h+=`<tr class="${i.own?'own':''}"><td>${i.name}</td>`+months.map(m=>{
+    h+=`<tr class="gr ${i.own?'own':''}" style="${rstyle(i)}"><td>${i.name}</td>`+months.map(m=>{
       if(est) return '<td class="muted">·</td>';
       const first = i.internal ? '2026-01' : (i.report_from||i.data_since).slice(0,7);
       if(m<first) return '<td class="muted">·</td>';
@@ -323,7 +338,7 @@ function seriesFor(i){
 }
 function renderCmp(){
   const ok=DATA.investments.filter(i=>i.status==='ok');
-  const col=Object.fromEntries(ok.map((i,k)=>[i.id,i.own?'#e08a00':PAL[k%PAL.length]]));
+  const cnt={}; const col=Object.fromEntries(ok.slice().sort(rowOrder).map((i,k)=>{ const c=gcol(i); if(i.own) return [i.id,c]; cnt[i.group]=(cnt[i.group]||0)+1; return [i.id, mix(c, Math.min(0.2+0.12*cnt[i.group],0.7))]; }));
   $('#cmpctl').innerHTML='<span class="seg">'+Object.entries(METRICS).map(([k,m])=>`<button class="${k===METRIC?'on':''}" data-m="${k}">${m[0]}</button>`).join('')+'</span> &nbsp; <span class="seg">'+STARTS.map(([d,l])=>`<button class="${d===START?'on':''}" data-s="${d}">${l}</button>`).join('')+'</span>';
   $('#cmpctl').querySelectorAll('button[data-m]').forEach(b=>b.onclick=()=>{METRIC=b.dataset.m;renderCmp()});
   $('#cmpctl').querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{START=b.dataset.s;renderCmp();renderHeat()});
