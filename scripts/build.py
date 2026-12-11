@@ -252,7 +252,10 @@ def sales_model(inv, res):
         t["per_month"] = round(t["sold"] / t["months"], 1)
         if t["per_month"] > 0 and avail is not None:
             t["supply_months"] = round(avail / t["per_month"], 1)
-        if total: t["pct_sold"] = round(100 * max(0, total - avail) / total, 1)   # narastająco od startu sprzedaży (≈)
+        if total:
+            pct = round(100 * max(0, total - avail) / total, 1)   # narastająco od startu sprzedaży (≈)
+            # gdy "łącznie" = dostępne w pliku (sprzedane zniknęły z pliku), % nie ma sensu
+            t["pct_sold"] = None if (pct == 0 and (t.get("sold") or 0) > 0) else pct
     res["tempo"] = t
     if inv.get("note"):
         res.setdefault("warnings", []).append(inv["note"])
