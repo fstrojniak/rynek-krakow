@@ -247,7 +247,7 @@ def sales_model(inv, res):
         st = inv.get("sales_start") or meta.get("first_price")
         if total and st and avail is not None:
             start = date.fromisoformat(st)
-            t.update(kind="estimated", sold=max(0, total - avail), start=st, months=round(months(start, last), 1))
+            t.update(kind="estimated", sold=max(0, total - avail), start=st, months=round(months(start, max(last, date.today())), 1))
     if t["kind"] and t["months"] and t["sold"] is not None:
         t["per_month"] = round(t["sold"] / t["months"], 1)
         if t["per_month"] > 0 and avail is not None:
