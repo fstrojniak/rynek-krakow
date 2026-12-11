@@ -132,6 +132,15 @@
       "ext": [
         ".csv"
       ]
+    },
+    "bryksy-bronowice": {
+      "kind": "catalog",
+      "url": "https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".json"
+      ]
     }
   },
   "investments": [
