@@ -5,7 +5,7 @@
    "2025-11-14",
    "2026-12-11"
   ],
-  "todo": 1,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -189,7 +189,7 @@
    "2025-07-23",
    "2026-12-11"
   ],
-  "todo": 6,
+  "todo": 0,
   "errors": [],
   "error_count": 0,
   "inv": {
@@ -260,6 +260,22 @@
    "centralnie-czyzyny": {
     "snapshots": 19,
     "latest_units": 241
+   }
+  }
+ },
+ "monument": {
+  "files": 458,
+  "range": [
+   "2025-09-07",
+   "2026-12-11"
+  ],
+  "todo": 66,
+  "errors": [],
+  "error_count": 0,
+  "inv": {
+   "noho-monument": {
+    "snapshots": 66,
+    "latest_units": 137
    }
   }
  }
