@@ -15,6 +15,7 @@ CFG = json.loads((ROOT / "config" / "investments.json").read_text("utf-8"))
 SMALL = CFG["size_thresholds_m2"]["small_max"]
 MEDIUM = CFG["size_thresholds_m2"]["medium_max"]
 REPORT_FROM = CFG.get("report_from", "2026-01-01")
+EXT_MIN_DAYS = 60   # tyle dni historii dostępności z portalu potrzeba, by tempo z portalu było „mierzone", a nie ≈
 TEMPO_WINDOW = 180   # dni: jedno okno liczenia tempa dla wszystkich inwestycji, gdzie mamy historię   # sprzedaż raportujemy od tej daty
 SNAP = ROOT / "data" / "snapshots"
 OUT = ROOT / "site"
@@ -91,6 +92,7 @@ def apply_external(inv, res, warn):
     for b in res["available_by_size"].values():
         b["count"] = None
     res["external_since"] = dates[0] if dates else None
+    res["_ext_span"] = (dates[0], dates[-1]) if dates else None
     drops, ledger = [], []
     for a, b in zip(dates, dates[1:]):
         d = ext[a] - ext[b]
@@ -108,6 +110,8 @@ def apply_external(inv, res, warn):
     monthly = defaultdict(int)
     for d, x in ledger:
         monthly[d[:7]] += x
+    # do tempa: spadki dostępności z portalu; skok > 15 lokali w jednym kroku to zmiana cennika/wycofanie, nie sprzedaż
+    res["_ext_drops"] = [(d, x) for d, x in ledger if x <= 15]
     total = sum(x for _, x in ledger)
     res["sold"] = {"count": total, "area": None, "avg_ppm2": None, "added_to_offer": 0, "returned_to_offer": 0,
                    "by_size": {k: {"count": None, "avg_ppm2": None, "area": None} for k in ("small", "medium", "large")}}
@@ -250,6 +254,12 @@ def sales_model(inv, res):
         ws = max(a, last - timedelta(days=TEMPO_WINDOW))
         t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1),
                  sold_w=sum(1 for d_ in res.get("_sold_dates", []) if d_ > ws.isoformat()), months_w=round(months(ws, last), 1))
+    elif full and res.get("_ext_span") and (date.fromisoformat(res["_ext_span"][1]) - date.fromisoformat(res["_ext_span"][0])).days >= EXT_MIN_DAYS:
+        # historia dostępności z portalu jest już dość długa: tempo mierzone w tym samym oknie 180 dni co reszta
+        e0, e1 = date.fromisoformat(res["_ext_span"][0]), date.fromisoformat(res["_ext_span"][1])
+        ws = max(e0, e1 - timedelta(days=TEMPO_WINDOW))
+        t.update(kind="measured", sold=res["sold"]["count"], start=e0.isoformat(), months=round(months(e0, e1), 1),
+                 sold_w=sum(x for d_, x in res["_ext_drops"] if d_ > ws.isoformat()), months_w=round(months(ws, e1), 1))
     elif not inv.get("no_estimate"):
         st = inv.get("sales_start") or meta.get("first_price")
         if total and st and avail is not None:
@@ -369,7 +379,8 @@ def build_investment(inv):
     res["warnings"] = warn
     apply_verify(inv, res)
     sales_model(inv, res)
-    res.pop("_sold_dates", None)
+    for k_ in ("_sold_dates", "_ext_span", "_ext_drops"):
+        res.pop(k_, None)
     return res
 
 
