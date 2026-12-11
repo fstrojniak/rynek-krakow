@@ -236,7 +236,9 @@
         ]
       },
       "trust_file": true,
-      "group": "nowopark"
+      "group": "nowopark",
+      "total_units": 852,
+      "note": "Łącznie lokali wg Develii: etap I 371 + etap II 191 + etap III 290 = 852 (etap III w budowie, część może jeszcze nie być w sprzedaży, więc % sprzedane może być zaniżony). Liczba orientacyjna."
     },
     {
       "id": "symbioza",
@@ -317,7 +319,8 @@
         ]
       },
       "total_units": 168,
-      "group": "belcanto"
+      "group": "belcanto",
+      "note": "168 mieszkań + 7 lokali usługowych wg Skanska (sprawdzone 11.12.2026)."
     },
     {
       "id": "noho-mogilska",
@@ -383,7 +386,7 @@
       "trust_file": true,
       "group": "nowopark",
       "total_units": 334,
-      "note": "Łącznie lokali: etap 1 (121) + etap 2 (213) wg rynekpierwotny.pl."
+      "note": "Łącznie lokali: etap 1 (121) + etap 2 (213) = 334 wg rynekpierwotny.pl (sprawdzone 11.12.2026); bez lokali usługowych."
     },
     {
       "id": "dd-wielicka",
@@ -399,7 +402,7 @@
       "trust_file": true,
       "group": "nowopark",
       "total_units": 284,
-      "note": "Łącznie lokali: etap 1.1 (124) + etap 1.2 (160) wg rynekpierwotny.pl; liczba orientacyjna."
+      "note": "Łącznie lokali: etap 1.1 (124) + etap 1.2 (160) = 284 wg rynekpierwotny.pl (sprawdzone 11.12.2026)."
     },
     {
       "id": "cyrino-trust",
