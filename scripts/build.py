@@ -252,7 +252,7 @@ def sales_model(inv, res):
         t["per_month"] = round(t["sold"] / t["months"], 1)
         if t["per_month"] > 0 and avail is not None:
             t["supply_months"] = round(avail / t["per_month"], 1)
-        if total: t["pct_sold"] = round(100 * t["sold"] / total, 1)
+        if total: t["pct_sold"] = round(100 * max(0, total - avail) / total, 1)   # narastająco od startu sprzedaży (≈)
     res["tempo"] = t
     if inv.get("note"):
         res.setdefault("warnings", []).append(inv["note"])
@@ -260,7 +260,7 @@ def sales_model(inv, res):
 
 def build_investment(inv):
     f = SNAP / f"{inv['id']}.json"
-    base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own"))}
+    base = {"id": inv["id"], "name": inv["name"], "developer": inv.get("developer"), "own": bool(inv.get("own")), "group": inv.get("group")}
     if not f.exists():
         return {**base, "status": "brak danych"}
     snaps = json.loads(f.read_text("utf-8"))
@@ -365,6 +365,7 @@ def main():
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "thresholds": {"small_max": SMALL, "medium_max": MEDIUM},
+        "groups": CFG.get("groups", []),
         "investments": items,
     }
     (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf-8")

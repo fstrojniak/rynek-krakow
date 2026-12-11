@@ -125,6 +125,13 @@
         ".xml",
         ".json"
       ]
+    },
+    "monument": {
+      "kind": "catalog",
+      "url": "https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/fdbcfc6c-58dc-4a5e-ace9-532c1fbe4ee8/prices.xml",
+      "ext": [
+        ".csv"
+      ]
     }
   },
   "investments": [
@@ -141,7 +148,8 @@
           "https://rynekpierwotny.pl/oferty/semaco/nowopark-krakow-czyzyny-20590/"
         ]
       },
-      "total_units": 206
+      "total_units": 206,
+      "group": "nowopark"
     },
     {
       "id": "nowe-dabie",
@@ -150,7 +158,8 @@
       "own": true,
       "source": "nowedabie",
       "match": [],
-      "internal": true
+      "internal": true,
+      "group": "nowe-dabie"
     },
     {
       "id": "belcanto",
@@ -166,7 +175,8 @@
       },
       "total_units": 121,
       "trust_file": true,
-      "note": "Wszystkich lokali 121, w pliku publicznym 112; różnica (9) to lokale sprzedane wewnątrz zarządu – liczone jako sprzedane."
+      "note": "Wszystkich lokali 121, w pliku publicznym 112; różnica (9) to lokale sprzedane wewnątrz zarządu – liczone jako sprzedane.",
+      "group": "belcanto"
     },
     {
       "id": "dasta-dabska",
@@ -187,7 +197,8 @@
           "w sprzedaży jeszcze (\\d+)",
           "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
         ]
-      }
+      },
+      "group": "nowe-dabie"
     },
     {
       "id": "proins-centralna",
@@ -196,7 +207,10 @@
       "own": false,
       "source": "proins",
       "match": [],
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 84,
+      "note": "Łącznie 84 lokale (etap II wg rynekpierwotny.pl; Otodom podaje 96)."
     },
     {
       "id": "centralna-vita",
@@ -212,7 +226,8 @@
           "https://rynekpierwotny.pl/oferty/develia/centralna-vita-krakow-czyzyny-16983/"
         ]
       },
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark"
     },
     {
       "id": "symbioza",
@@ -228,7 +243,8 @@
       },
       "total_units": 111,
       "sales_start": "2024-02-12",
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark"
     },
     {
       "id": "atal-zakole",
@@ -245,7 +261,10 @@
           "https://rynekpierwotny.pl/oferty/atal-sa/zakole-wisly-krakow-podgorze-20764/"
         ]
       },
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 164,
+      "note": "Łącznie 164 lokale (2 etapy wg portalu)."
     },
     {
       "id": "skanska-mogilska",
@@ -267,7 +286,8 @@
           "w sprzedaży jeszcze (\\d+)",
           "Dostępne lokale\\s*(\\d+)\\s*z\\s*\\d+"
         ]
-      }
+      },
+      "group": "nowe-dabie"
     },
     {
       "id": "skanska-mazowiecka",
@@ -287,7 +307,8 @@
           "\\b[AB]\\d{4}\\s+\\d+\\s+\\d+\\s+[\\d,]+\\s*m\\s*2"
         ]
       },
-      "total_units": 168
+      "total_units": 168,
+      "group": "belcanto"
     },
     {
       "id": "noho-mogilska",
@@ -304,7 +325,8 @@
         "patterns": [
           "aktualnie dostępn\\w+ (?:jest|są) (\\d+) (?:mieszka|lokal)"
         ]
-      }
+      },
+      "group": "belcanto"
     },
     {
       "id": "bryksy-bluszcz",
@@ -320,7 +342,8 @@
       },
       "trust_file": true,
       "total_units": 75,
-      "note": "Dostępność wg pliku dewelopera (24); portal podaje 37 dostępnych. Łączna liczba lokali 75 (wg portalu), sprzedane ≈ 75 − dostępne."
+      "note": "Dostępność wg pliku dewelopera (24); portal podaje 37 dostępnych. Łączna liczba lokali 75 (wg portalu), sprzedane ≈ 75 − dostępne.",
+      "group": "nowopark"
     },
     {
       "id": "imperial-lavie",
@@ -334,7 +357,9 @@
           "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/la-vie-house-krakow-podgorze-17541/"
         ]
       },
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowe-dabie",
+      "total_units": 255
     },
     {
       "id": "dd-przystanek-pradnik",
@@ -346,7 +371,10 @@
         "50.1004",
         "przystanek pr"
       ],
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 334,
+      "note": "Łącznie lokali: etap 1 (121) + etap 2 (213) wg rynekpierwotny.pl."
     },
     {
       "id": "dd-wielicka",
@@ -359,7 +387,10 @@
         "przy wielickiej",
         "marii orwid"
       ],
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 284,
+      "note": "Łącznie lokali: etap 1.1 (124) + etap 1.2 (160) wg rynekpierwotny.pl; liczba orientacyjna."
     },
     {
       "id": "cyrino-trust",
@@ -375,7 +406,8 @@
           "https://trustinvestment.pl/mieszkania/krakow/cyrino-trust/"
         ]
       },
-      "note": "W inwestycji jest 46 mieszkań (strona dewelopera i plik); sprzedaż liczona jako 46 − dostępne."
+      "note": "W inwestycji jest 46 mieszkań (strona dewelopera i plik); sprzedaż liczona jako 46 − dostępne.",
+      "group": "nowopark"
     },
     {
       "id": "imperial-cascada",
@@ -389,7 +421,9 @@
           "https://rynekpierwotny.pl/oferty/imperial-capital-sp-z-oo-green-park-i-sp-k/cascada-house-krakowski-rzaska-19213/"
         ]
       },
-      "trust_file": true
+      "trust_file": true,
+      "group": "nowopark",
+      "total_units": 64
     },
     {
       "id": "centralnie-czyzyny",
@@ -399,7 +433,22 @@
       "source": "centralnie",
       "match": [],
       "trust_file": true,
-      "note": "Plik zawiera 241 lokali (w sierpniu 221, potem doszły kolejne), a portal rynekpierwotny podaje 221 w całej inwestycji; liczymy wg pliku. Łączna liczba lokali nieznana."
+      "note": "Plik zawiera 241 lokali (w sierpniu 221, potem doszły kolejne), a portal rynekpierwotny podaje 221 w całej inwestycji; liczymy wg pliku. Łączna liczba lokali nieznana.",
+      "group": "nowopark"
+    },
+    {
+      "id": "noho-monument",
+      "name": "Noho Monument (Wybickiego 6)",
+      "developer": "NOHO Investment",
+      "own": false,
+      "source": "monument",
+      "match": [],
+      "group": "belcanto",
+      "verify": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/noho-investment-sp-z-oo/monument-krakow-pradnik-bialy-17463/"
+        ]
+      }
     }
   ],
   "verify_patterns": [
@@ -408,5 +457,25 @@
     "Na sprzedaż pozostaje (\\d+)",
     "w sprzedaży jest (\\d+) now"
   ],
-  "report_from": "2026-01-01"
+  "report_from": "2026-01-01",
+  "groups": [
+    {
+      "id": "belcanto",
+      "name": "Rezidenza Belcanto",
+      "color": "#243447",
+      "own": "belcanto"
+    },
+    {
+      "id": "nowopark",
+      "name": "Nowopark",
+      "color": "#4CB797",
+      "own": "nowopark"
+    },
+    {
+      "id": "nowe-dabie",
+      "name": "Nowe Dąbie",
+      "color": "#C99D50",
+      "own": "nowe-dabie"
+    }
+  ]
 }
