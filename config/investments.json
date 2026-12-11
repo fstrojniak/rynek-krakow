@@ -141,6 +141,15 @@
         ".xlsx",
         ".json"
       ]
+    },
+    "bryksy-gosz2": {
+      "kind": "catalog",
+      "url": "https://workflow.bryksy.pl/api/fis/v1/gov/211/otwartedane.xml",
+      "ext": [
+        ".csv",
+        ".xlsx",
+        ".json"
+      ]
     }
   },
   "investments": [
@@ -168,7 +177,9 @@
       "source": "nowedabie",
       "match": [],
       "internal": true,
-      "group": "nowe-dabie"
+      "group": "nowe-dabie",
+      "total_units": 34,
+      "note": "Łącznie 34 mieszkania wg kart mieszkań i bazy wiedzy Dąbskiej (materiały marketingowe: ok. 34). Plik publiczny zawiera też pozycje niebędące mieszkaniami, więc dostępne = 34 − umowy − rezerwacje."
     },
     {
       "id": "belcanto",
@@ -445,8 +456,9 @@
       "source": "centralnie",
       "match": [],
       "trust_file": true,
-      "note": "Plik zawiera 241 lokali (w sierpniu 221, potem doszły kolejne), a portal rynekpierwotny podaje 221 w całej inwestycji; liczymy wg pliku. Łączna liczba lokali nieznana.",
-      "group": "nowopark"
+      "note": "Łączna liczba lokali wg pliku dewelopera (241; w sierpniu 221, potem doszły kolejne). Portal podaje 221. Przyjęto plik (decyzja Filipa).",
+      "group": "nowopark",
+      "total_units": 241
     },
     {
       "id": "noho-monument",
@@ -481,6 +493,17 @@
       "total_units": 139,
       "note": "Plik dewelopera (Bryksy Bronowice) jest nieaktualny: ostatnia migawka z 11.08.2026, wtedy 138 lokali bez śladu sprzedaży, a portal rynekpierwotny pokazuje 0 dostępnych. Liczba dostępnych i ceny mogą być nieaktualne; łącznie 139 lokali.",
       "no_estimate": true
+    },
+    {
+      "id": "bryksy-bluszcz-2",
+      "name": "Bryksy Bluszcz etap 2 (Goszczyńskiego)",
+      "developer": "Bryksy Goszczyńskiego 2",
+      "own": false,
+      "source": "bryksy-gosz2",
+      "match": [],
+      "trust_file": true,
+      "group": "nowopark",
+      "note": "Etap 2, oddanie II kw. 2028; łączna liczba lokali nieznana (strona dewelopera jej nie podaje)."
     }
   ],
   "verify_patterns": [
