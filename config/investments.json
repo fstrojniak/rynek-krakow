@@ -458,7 +458,10 @@
       "trust_file": true,
       "note": "Łączna liczba lokali wg pliku dewelopera (241; w sierpniu 221, potem doszły kolejne). Portal podaje 221. Przyjęto plik (decyzja Filipa).",
       "group": "nowopark",
-      "total_units": 241
+      "total_units": 241,
+      "quality_ignore": [
+        "pct"
+      ]
     },
     {
       "id": "noho-monument",
@@ -492,7 +495,10 @@
         "urls": [
           "https://rynekpierwotny.pl/oferty/bryksy/gardenia-krakow-bronowice-20563/"
         ]
-      }
+      },
+      "quality_ignore": [
+        "stale"
+      ]
     },
     {
       "id": "bryksy-bluszcz-2",
@@ -503,7 +509,11 @@
       "match": [],
       "trust_file": true,
       "group": "nowopark",
-      "note": "Etap 2, oddanie II kw. 2028. Plik dewelopera (Bryksy Goszczyńskiego 2) zawiera 1 lokal i przestał się aktualizować 12.08.2026, więc dane są niewiarygodne; łączna liczba lokali nieznana."
+      "note": "Etap 2, oddanie II kw. 2028. Plik dewelopera (Bryksy Goszczyńskiego 2) zawiera 1 lokal i przestał się aktualizować 12.08.2026, więc dane są niewiarygodne; łączna liczba lokali nieznana.",
+      "quality_ignore": [
+        "stale",
+        "pct"
+      ]
     }
   ],
   "verify_patterns": [

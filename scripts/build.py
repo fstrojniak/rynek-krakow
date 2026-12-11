@@ -373,6 +373,33 @@ def build_investment(inv):
     return res
 
 
+def quality_checks(items):
+    """Kontrole jakości danych. Wynik trafia do logu budowania (::warning::) i do data/quality.txt, NIE na stronę."""
+    out, today = [], date.today()
+    try:
+        asof = json.loads((ROOT / "data" / "internal" / "own_sales.json").read_text("utf-8")).get("as_of")
+        if asof and (today - date.fromisoformat(asof)).days > 5:
+            out.append(f"Wykazy własnych inwestycji (biuro) mają stan z {asof} – starsze niż 5 dni, sprawdź zadanie odczytu z dysku biura.")
+    except Exception:
+        pass
+    ign = {x["id"]: set(x.get("quality_ignore", [])) for x in CFG["investments"]}   # znane, zaakceptowane odstępstwa
+    for i in items:
+        if i.get("status") != "ok":
+            continue
+        n, t, ig = i["name"], i.get("tempo") or {}, ign.get(i["id"], set())
+        age = (today - date.fromisoformat(i["last_date"])).days
+        if age > 10 and not i.get("internal") and "stale" not in ig:
+            out.append(f"{n}: ostatni plik z {i['last_date']} ({age} dni temu) – deweloper przestał publikować lub pobieranie zawodzi.")
+        if t.get("sold") and t.get("pct_sold") in (0, None) and t.get("kind") != "estimated" and "pct" not in ig:
+            out.append(f"{n}: sprzedane {t['sold']}, a % sprzedane = {t.get('pct_sold')} – niespójna liczba lokali w inwestycji.")
+        if t.get("total") and i["available"]["count"] > t["total"]:
+            out.append(f"{n}: dostępnych {i['available']['count']} > lokali w inwestycji {t['total']} – popraw total_units.")
+        for h in i.get("history", [])[-3:]:
+            if h.get("sold", 0) > 15 or h.get("added", 0) > 15:
+                out.append(f"{n}: skok w pliku {h['date']} (sprzedane {h.get('sold', 0)}, dodane {h.get('added', 0)}) – możliwa zmiana cennika, nie sprzedaż.")
+    return out
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     items = [build_investment(i) for i in CFG["investments"]]
@@ -382,6 +409,10 @@ def main():
         "groups": CFG.get("groups", []),
         "investments": items,
     }
+    q = quality_checks(items)
+    (ROOT / "data" / "quality.txt").write_text(f"Kontrola jakości {date.today()}\n" + ("\n".join("- " + x for x in q) if q else "Bez uwag.") + "\n", "utf-8")
+    for x in q:
+        print("::warning::" + x)
     (OUT / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf-8")
     for i in items:
         if i["status"] != "ok":
