@@ -94,6 +94,7 @@
       <li>Źródło: jawność cen mieszkań (ustawa o ujawnianiu cen, dane.gov.pl i pliki publikowane przez deweloperów). To <b>ceny ofertowe</b>, nie transakcyjne – rabaty i negocjacje nie są widoczne.</li>
       <li><b>Sprzedane</b>: w naszych inwestycjach (Nowopark, Nowe Dąbie) to <b>umowy deweloperskie</b> z naszych wykazów umów (rezerwacje liczone osobno). Belcanto: wszystkich lokali jest 121, w pliku publicznym 112, a różnicę (lokale sprzedane wewnątrz zarządu) liczymy jako sprzedane (≈). U konkurencji to lokale, które <b>zniknęły z publicznego cennika</b> – plik nie mówi, czy powodem jest umowa deweloperska, czy rezerwacja, więc to bliskie przybliżenie tempa sprzedaży, nie liczba umów. Umowy przenoszące własność (po odbiorze budynku) nie są tu mierzone.</li>
       <li><b>≈ szacunek</b>: gdy plik dewelopera nie pokazuje, które lokale są sprzedane (cały budynek na liście), albo historia jest zbyt krótka, liczymy: sprzedane ≈ liczba lokali w inwestycji − dostępne; tempo = sprzedane ÷ miesiące od pierwszej ceny w pliku (lub od daty podanej w konfiguracji). To średnia za cały okres, nie rozkład miesięczny.</li>
+      <li><b>Tempo</b> liczymy jednakowo dla wszystkich tam, gdzie mamy historię: lokale sprzedane w ostatnich 180 dniach ÷ liczba miesięcy tego okresu (krótszy okres, jeśli historia jest krótsza). Wartości z ≈ to średnia od startu sprzedaży, bo dla tych inwestycji nie widać sprzedaży w czasie, więc porównuj je ostrożnie.</li>
       <li><b>Zapas</b> = dostępne lokale ÷ tempo sprzedaży (ile miesięcy zajęłaby sprzedaż obecnej oferty przy dotychczasowym tempie).</li>
       <li>Średnie ceny za m² są ważone powierzchnią (suma cen / suma metrów). Cena sprzedanych lokali = ostatnia cena oferowana przed zniknięciem z oferty.</li>
       <li>„Sprzedane vs oferta” = średnia cena za m² lokali, które zniknęły z oferty, względem średniej ceny oferty bieżącej (minus = sprzedaż po niższych cenach, np. przed podwyżkami lub z rabatem).</li>
@@ -130,7 +131,7 @@ const COLS = [
   {k:'avail',  t:'Dostępne', v:i=>i.available?.count},
   {k:'total',  t:'Lokali w inwestycji', v:i=>i.tempo?i.tempo.total:null},
   {k:'pct',    t:'% sprzedane (od startu)', v:i=>i.tempo?i.tempo.pct_sold:null},
-  {k:'tempo',  t:'Tempo sprzedaży (szt./mies.)', v:i=>i.tempo?i.tempo.per_month:null},
+  {k:'tempo',  t:'Tempo sprzedaży (szt./mies., ost. 180 dni)', v:i=>i.tempo?i.tempo.per_month:null},
   {k:'zapas',  t:'Zapas (mies. do wyprzedania)', v:i=>i.tempo?i.tempo.supply_months:null},
   {k:'sold',   t:'Sprzedane łącznie', v:i=>i.tempo&&i.tempo.sold!=null?i.tempo.sold:i.sold?.count},
   {k:'s30',    t:'Sprzedane 30 dni', v:i=>(i.tempo&&i.tempo.kind==='estimated')?null:i.sold_last_30d},
@@ -222,7 +223,7 @@ function renderKpi(){
     const mine=ok.find(i=>i.id===g.own), comp=ok.filter(i=>i.group===g.id&&!i.own);
     if(!mine) continue;
     const A=agg([mine]), C=agg(comp);
-    const wr = mine.reserved&&mine.tempo&&mine.tempo.months ? (mine.tempo.sold+mine.reserved.count)/mine.tempo.months : null;
+    const wr = mine.reserved&&mine.tempo&&mine.tempo.months ? ((mine.tempo.sold_w??mine.tempo.sold)+mine.reserved.count)/(mine.tempo.months_w||mine.tempo.months) : null;
     const prices=L=>[['all'],...segs.map(s=>[s[0]])].map(([k])=>wavg(L,k));
     const pm=prices([mine]), pc=prices(comp);
     const cell=v=>`<td>${v?pln(Math.round(v)):'–'}</td>`;

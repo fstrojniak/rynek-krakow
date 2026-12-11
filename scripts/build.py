@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config" / "investments.json").read_text("utf-8"))
 SMALL = CFG["size_thresholds_m2"]["small_max"]
 MEDIUM = CFG["size_thresholds_m2"]["medium_max"]
-REPORT_FROM = CFG.get("report_from", "2026-01-01")   # sprzedaż raportujemy od tej daty
+REPORT_FROM = CFG.get("report_from", "2026-01-01")
+TEMPO_WINDOW = 180   # dni: jedno okno liczenia tempa dla wszystkich inwestycji, gdzie mamy historię   # sprzedaż raportujemy od tej daty
 SNAP = ROOT / "data" / "snapshots"
 OUT = ROOT / "site"
 
@@ -239,17 +240,25 @@ def sales_model(inv, res):
         ds = [x[2] for x in d.get("contracts", []) + d.get("reservations", []) if x[2]]
         start = date.fromisoformat(min(ds)) if ds else None
         t.update(kind="internal", sold=res["sold"]["count"], start=start.isoformat() if start else None)
-        if start: t["months"] = round(months(start, last), 1)
+        if start:
+            t["months"] = round(months(start, last), 1)
+            ws = max(start, last - timedelta(days=TEMPO_WINDOW))
+            t["sold_w"] = sum(1 for c in d.get("contracts", []) if (not c[2]) or c[2] >= ws.isoformat())
+            t["months_w"] = round(months(ws, last), 1)
     elif measured:
         a = max(date.fromisoformat(res["report_from"]), date.fromisoformat(res["data_since"]))
-        t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1))
+        ws = max(a, last - timedelta(days=TEMPO_WINDOW))
+        t.update(kind="measured", sold=res["sold"]["count"], start=a.isoformat(), months=round(months(a, last), 1),
+                 sold_w=sum(1 for d_ in res.get("_sold_dates", []) if d_ > ws.isoformat()), months_w=round(months(ws, last), 1))
     elif not inv.get("no_estimate"):
         st = inv.get("sales_start") or meta.get("first_price")
         if total and st and avail is not None:
             start = date.fromisoformat(st)
             t.update(kind="estimated", sold=max(0, total - avail), start=st, months=round(months(start, max(last, date.today())), 1))
     if t["kind"] and t["months"] and t["sold"] is not None:
-        t["per_month"] = round(t["sold"] / t["months"], 1)
+        if t.get("sold_w") is None:                      # szacunek: brak historii, średnia od startu sprzedaży
+            t["sold_w"], t["months_w"] = t["sold"], t["months"]
+        t["per_month"] = round(t["sold_w"] / t["months_w"], 1)
         if t["per_month"] > 0 and avail is not None:
             t["supply_months"] = round(avail / t["per_month"], 1)
         if total:
@@ -335,6 +344,7 @@ def build_investment(inv):
         h["sold_cum"] = sum(1 for d, _ in ledger if d <= h["date"])
     su = [u for _, u in ledger]
     res["sold"] = {**stats(su), "by_size": by_bucket(su), "added_to_offer": added_total, "returned_to_offer": returned_total}
+    res["_sold_dates"] = [d for d, _ in ledger]
     cutoff = date.fromisoformat(last).toordinal() - 30
     res["sold_last_30d"] = sum(1 for d, _ in ledger if date.fromisoformat(d).toordinal() > cutoff)
     res["monthly"] = [{"month": m, "sold": v["count"],
@@ -359,6 +369,7 @@ def build_investment(inv):
     res["warnings"] = warn
     apply_verify(inv, res)
     sales_model(inv, res)
+    res.pop("_sold_dates", None)
     return res
 
 
