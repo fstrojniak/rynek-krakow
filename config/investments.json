@@ -460,6 +460,21 @@
           "https://rynekpierwotny.pl/oferty/noho-investment-sp-z-oo/monument-krakow-pradnik-bialy-17463/"
         ]
       }
+    },
+    {
+      "id": "bryksy-gardenia",
+      "name": "Bryksy Gardenia (Na Błonie 2)",
+      "developer": "Bryksy Bronowice",
+      "own": false,
+      "source": "bryksy-bronowice",
+      "match": [],
+      "verify": {
+        "urls": [
+          "https://rynekpierwotny.pl/oferty/bryksy/gardenia-krakow-bronowice-20563/"
+        ]
+      },
+      "trust_file": true,
+      "group": "nowe-dabie"
     }
   ],
   "verify_patterns": [
