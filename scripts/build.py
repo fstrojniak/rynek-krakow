@@ -305,7 +305,10 @@ def build_investment(inv):
             hit = None
             for k in range(len(ledger) - 1, -1, -1):
                 d0, v = ledger[k]
-                if abs(v[0] - u[0]) < 0.011 and (date.fromisoformat(b) - date.fromisoformat(d0)).days <= 60:
+                dd_ = (date.fromisoformat(b) - date.fromisoformat(d0)).days
+                # do 60 dni wystarczy ten sam metraż; w 61–180 dni wymagamy też zbliżonej ceny lokalu (±8%),
+                # żeby nie mylić powrotu lokalu do oferty z nowym lokalem o takim samym metrażu
+                if abs(v[0] - u[0]) < 0.011 and (dd_ <= 60 or (dd_ <= 180 and abs(v[2] - u[2]) <= 0.08 * v[2])):
                     hit = k
                     break
             if hit is None:
