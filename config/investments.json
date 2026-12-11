@@ -474,7 +474,10 @@
         ]
       },
       "trust_file": true,
-      "group": "nowe-dabie"
+      "group": "nowe-dabie",
+      "total_units": 139,
+      "note": "Plik dewelopera (Bryksy Bronowice) jest nieaktualny: ostatnia migawka z 11.08.2026, wtedy 138 lokali bez śladu sprzedaży, a portal rynekpierwotny pokazuje 0 dostępnych. Liczba dostępnych i ceny mogą być nieaktualne; łącznie 139 lokali.",
+      "no_estimate": true
     }
   ],
   "verify_patterns": [
