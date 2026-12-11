@@ -1,68 +1,12 @@
-## bryksy-bronowice 2026-08-11 https://workflow.bryksy.pl/api/fis/v1/gov/58/2026-08-11/ceny-ofertowe-mieszkan-dewelopera.csv HTTP 200 bytes 222265
-rows 418
-0 Nazwa dewelopera
-1 Forma prawna dewelopera
-2 Nr KRS
-3 Nr wpisu do CEiDG
-4 Nr NIP
-5 Nr REGON
-6 Nr telefonu
-7 Adres poczty elektronicznej
-8 Nr faxu
-9 Adres strony internetowej dewelopera
-10 Województwo adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-11 Powiat adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-12 Gmina adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-13 Miejscowość adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-14 Ulica adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-15 Nr nieruchomości adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-16 Nr lokalu adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-17 Kod pocztowy adresu siedziby/głównego miejsca wykonywania działalności gospodarczej dewelopera
-18 Województwo adresu lokalu, w którym prowadzona jest sprzedaż
-19 Powiat adresu lokalu, w którym prowadzona jest sprzedaż
-20 Gmina adresu lokalu, w którym prowadzona jest sprzedaż
-21 Miejscowość adresu lokalu, w którym prowadzona jest sprzedaż
-22 Ulica adresu lokalu, w którym prowadzona jest sprzedaż
-23 Nr nieruchomości adresu lokalu, w którym prowadzona jest sprzedaż
-24 Nr lokalu adresu lokalu, w którym prowadzona jest sprzedaż
-25 Kod pocztowy adresu lokalu, w którym prowadzona jest sprzedaż
-26 Dodatkowe lokalizacje, w których prowadzona jest sprzedaż
-27 Sposób kontaktu nabywcy z deweloperem
-28 Województwo lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-29 Powiat lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-30 Gmina lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-31 Miejscowość lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-32 Ulica lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-33 Nr nieruchomości lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-34 Kod pocztowy lokalizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego
-35 Rodzaj nieruchomości: lokal mieszkalny, dom jednorodzinny
-36 Nr lokalu lub domu jednorodzinnego nadany przez dewelopera 
-37 Cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego [zł]
-38 Data od której cena obowiązuje cena m 2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego
-39 Cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca iloczyn ceny m2 oraz powierzchni
-40 Data od której cena obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego będących przedmiotem umowy stanowiąca i
-41 Cena m2 powierzchni użytkowej lokalu mieszkalnego / domu jednorodzinnego [zł] uwzględniająca cenę lokalu i innych składo
-42 Data od której obowiązuje cena m2 powierzchni użytkowej lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę
-43 Cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczyn powierzchni oraz metrażu
-44 Data od której obowiązuje cena lokalu mieszkalnego lub domu jednorodzinnego uwzględniająca cenę lokalu stanowiącą iloczy
-45 Rodzaj części nieruchomości będących przedmiotem umowy
-46 Oznaczenie części nieruchomości nadane przez dewelopera
-47 Cena części nieruchomości, będących przedmiotem umowy [zł] 
-48 Data od której obowiązuje cena części nieruchomości, będących przedmiotem umowy
-49 Rodzaj pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-50 Oznaczenie pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali
-51 Wyszczególnienie cen pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własno
-52 Data od której obowiązuje cena wyszczególnionych pomieszczeń przynależnych, o których mowa w art. 2 ust. 4 ustawy z dnia
-53 Wyszczególnienie praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-54 Wartość praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego [zł]
-55 Data od której obowiązuje cena wartości praw niezbędnych do korzystania z lokalu mieszkalnego lub domu jednorodzinnego
-56 Wyszczególnienie rodzajów innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wyk
-57 Wartość innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz dewelopera w wykonaniu umowy przen
-58 Data od której obowiązuje cena wartości innych świadczeń pieniężnych, które nabywca zobowiązany jest spełnić na rzecz de
-59 Adres strony internetowej, pod którym dostępny jest prospekt informacyjny
-60 
-['BRYKSY BRONOWICE sp. z o.o.', 'spółka z ograniczoną odpowiedz', '0000902832', 'X', '6793217682', '389123830', '126534050', 'biuro@bryksy.pl', '126534144', 'https://www.bryksy.pl', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'X', 'telefon, e-mail, spotkanie w B', 'Małopolskie', 'Krakowski', 'Kraków', 'Kraków', 'Na Błonie', '2', '30-147', 'Mieszkanie', 'M1', '17300,00', '2026-07-24 11:54:11', '1256153,00', '2026-07-24 11:54:11', '17300,00', '2026-07-24 11:54:11', '1256153,00', '2026-07-24 11:54:11', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'bryksy.pl']
-['BRYKSY BRONOWICE sp. z o.o.', 'spółka z ograniczoną odpowiedz', '0000902832', 'X', '6793217682', '389123830', '126534050', 'biuro@bryksy.pl', '126534144', 'https://www.bryksy.pl', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'X', 'telefon, e-mail, spotkanie w B', 'Małopolskie', 'Krakowski', 'Kraków', 'Kraków', 'Na Błonie', '2', '30-147', 'Mieszkanie', 'M10', '18000,00', '2026-07-24 11:54:11', '1553040,00', '2026-07-24 11:54:11', '18000,00', '2026-07-24 11:54:11', '1553040,00', '2026-07-24 11:54:11', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'bryksy.pl']
-['BRYKSY BRONOWICE sp. z o.o.', 'spółka z ograniczoną odpowiedz', '0000902832', 'X', '6793217682', '389123830', '126534050', 'biuro@bryksy.pl', '126534144', 'https://www.bryksy.pl', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'małopolskie', 'm. Kraków', 'm. Kraków', 'Kraków', 'Lipska', '8', 'X', '30-721', 'X', 'telefon, e-mail, spotkanie w B', 'Małopolskie', 'Krakowski', 'Kraków', 'Kraków', 'Na Błonie', '2', '30-147', 'Mieszkanie', 'M100', '18500,00', '2026-07-24 11:54:11', '879490,00', '2026-07-24 11:54:11', '18500,00', '2026-07-24 11:54:11', '879490,00', '2026-07-24 11:54:11', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'X', 'bryksy.pl']
-unikalne nr lokalu lub domu jednorodzin 139
-parsed units: 138
+##### https://workflow.bryksy.pl/api/fis/v1/gov/58/otwartedane.xml
+LEN 251031
+COUNT 2026-12 0
+COUNT 2026-11 0
+COUNT 2026-10 0
+COUNT 2026-09 0
+COUNT 2026-08-1 12
+## 2026-08-1 :: false false false otwartedane_58Sawc7Tl8OpEbw_20260810 https://workflow.bryksy.pl/api/fis/v1/gov/58/2026-08-10/ceny-ofertowe-mieszkan-dewelopera.csv Ceny ofertowe mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. 2026-08-10 Offer prices for developer'
+## 2026-08-1 :: ceny-ofertowe-mieszkan-dewelopera.csv Ceny ofertowe mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. 2026-08-10 Offer prices for developer's apartments BRYKSY BRONOWICE sp. z o.o. 2026-08-10 Dane dotyczące cen ofertowych mieszkań dewelopera BRYKSY BR
+## 2026-08-1 :: BRONOWICE sp. z o.o. 2026-08-10 Offer prices for developer's apartments BRYKSY BRONOWICE sp. z o.o. 2026-08-10 Dane dotyczące cen ofertowych mieszkań dewelopera BRYKSY BRONOWICE sp. z o.o. udostępnione 2026-08-10 zgodnie z art. 19b. ust. 1 Ustawy z 
+COUNT 2026-08-2 0
+COUNT 2026-08-3 0
